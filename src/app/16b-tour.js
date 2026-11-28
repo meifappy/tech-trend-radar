@@ -7,7 +7,7 @@ const tourSteps = () => [
   { sel: '.quad', text: 'The four corners group related trends, from using AI for business to technology still in the lab.' },
   { sel: '.blip.has-new .dot, .blip .dot', text: 'Orange means news you have not opened yet; grey means nothing new. Tap a dot for the trend.' },
   { sel: '.fc', text: 'The latest stories. Tap one for the key points and the source.' },
-  { sel: '.chip-play', text: 'Briefing plays the news in one minute, stop by stop on the radar.' },
+  { sel: '.chip-play', text: 'The Morning Briefing reads you the day\u2019s tech news. The radar follows along.' },
   { sel: '.chip-focus', text: 'Focus: add your industry or priorities, and everything filters to them.' },
   { sel: '#t-info', text: 'Everything else, and this tour again, is under How it works.' }
 ];

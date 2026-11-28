@@ -2,12 +2,12 @@
 function paintRadar() {
   syncTrails();
   for (const n of RD.nodes.values()) {
-    const t = n.t, c = D.newBy.get(n.id) || 0, mv = D.moved.get(n.id), sel = S.sel === n.id || (B.on && B.focus === n.id);
+    const t = n.t, c = D.newBy.get(n.id) || 0, mv = D.moved.get(n.id), sel = S.sel === n.id || (B.on && B.focus === n.id) || MB.spot === n.id;
     n.el.classList.toggle('has-new', c > 0);
     n.lbl.classList.toggle('new', c > 0 || !!mv);
     n.el.classList.toggle('sel', sel);
     n.lbl.classList.toggle('sel', sel);
-    const dim = (S.ring && t.ring !== S.ring) || (B.on && B.focus && B.focus !== n.id) || (!B.on && focusDim(n.id));
+    const dim = (S.ring && t.ring !== S.ring) || (B.on && B.focus && B.focus !== n.id) || (MB.spot && MB.spot !== n.id) || (!B.on && !MB.spot && focusDim(n.id));
     n.el.classList.toggle('dim', !!dim);
     n.lbl.classList.toggle('dim', !!dim);
     n.ping.style.visibility = dim ? 'hidden' : '';

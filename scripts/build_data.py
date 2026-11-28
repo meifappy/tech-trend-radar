@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Build the website data from an ArtifactData export folder.
 
-Writes public/radar-data.json (trends, sources, scans and the two most recent months of news)
+Writes public/radar-data.json (trends, sources, scans, the two most recent months of news and the last seven
+Morning Briefings, each with its recording from data/audio/ when public/briefing/<date>.mp3 exists)
 and public/archive/<YYYY-MM>.json (every month of news, the archive). Nothing is ever deleted:
 each run rewrites the files from the full database, so new stories appear and old ones stay.
 
@@ -50,7 +51,22 @@ def main():
             meta = json.load(fh)
     meta['months'] = months or meta.get('months', [])
     scans = sorted(load_dir(os.path.join(src, 'scans')), key=lambda s: str(s.get('at', '')), reverse=True)[:8]
-    data = {'meta': meta, 'trends': trends, 'news': news, 'recentMonths': recent, 'sources': load_dir(os.path.join(src, 'sources')), 'scans': scans}
+    # Morning Briefings: the last seven editions. A recording is attached only when its file is really there.
+    pub = os.path.dirname(os.path.abspath(dst))
+    audio_dir = os.path.join(os.path.dirname(os.path.abspath(src)), 'audio')
+    briefings = sorted(load_dir(os.path.join(src, 'briefings')), key=lambda b: b['id'], reverse=True)[:7]
+    for b in briefings:
+        a = os.path.join(audio_dir, b['id'] + '.json')
+        if os.path.exists(a) and os.path.exists(os.path.join(pub, 'briefing', b['id'] + '.mp3')):
+            with open(a, encoding='utf-8') as fh:
+                info = json.load(fh)
+            b['audio'] = {k: info[k] for k in ('file', 'seconds', 'bytes', 'marks') if k in info}
+    site = os.environ.get('SITE_URL', '').strip().rstrip('/')
+    if site.startswith('https://') and os.path.exists(os.path.join(pub, 'briefing', 'feed.xml')):
+        meta['podcast'] = site + '/briefing/feed.xml'
+    else:
+        meta.pop('podcast', None)
+    data = {'meta': meta, 'trends': trends, 'news': news, 'recentMonths': recent, 'sources': load_dir(os.path.join(src, 'sources')), 'scans': scans, 'briefings': briefings}
     if len(trends) < 10 or not news:
         sys.exit('Refusing to write: export looks incomplete (%d trends, %d news).' % (len(trends), len(news)))
     def write(path, obj):
@@ -63,7 +79,7 @@ def main():
     os.makedirs(arch, exist_ok=True)
     for m, items in by_month.items():
         write(os.path.join(arch, m + '.json'), {'month': m, 'news': items})
-    print('Wrote %s: %d trends, %d recent news, %d archive months, %d sources, last scan %s' % (dst, len(trends), len(news), len(by_month), len(data['sources']), meta.get('lastScan')))
+    print('Wrote %s: %d trends, %d recent news, %d archive months, %d sources, %d briefings (%d recorded), last scan %s' % (dst, len(trends), len(news), len(by_month), len(data['sources']), len(briefings), sum(1 for b in briefings if b.get('audio')), meta.get('lastScan')))
 
 if __name__ == '__main__':
     main()

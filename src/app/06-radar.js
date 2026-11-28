@@ -127,7 +127,7 @@ function fxRings() {
     el.classList.toggle('on', !!n && !RD.box.classList.contains('moving'));
     if (n) el.style.translate = n.sx.toFixed(1) + 'px ' + n.sy.toFixed(1) + 'px';
   };
-  set(RD.fxSel, S.sel || (B.on ? B.focus : null));
+  set(RD.fxSel, S.sel || (B.on ? B.focus : MB.spot));
   set(RD.fxCue, RD.cue);
 }
 function qboxes() {

@@ -65,7 +65,7 @@ function placeLabels() {
   for (const n of RD.nodes.values()) {
     const inView = n.sx > 0 && n.sx < W && n.sy > 0 && n.sy < W;
     if (inView) dots.push(n);
-    if (inView && (named(n) || RD.cam.k >= 1.4 || n.id === S.sel || n.id === B.focus || n.id === RD.cue)) vis.push(n);
+    if (inView && (named(n) || RD.cam.k >= 1.4 || n.id === S.sel || n.id === B.focus || n.id === MB.spot || n.id === RD.cue)) vis.push(n);
     else hide(n);
   }
   for (const n of dots) {
@@ -73,7 +73,7 @@ function placeLabels() {
   }
   if (base) occ.push(...RD.qBoxes);
   else { const ab = $('#allbtn'), r0 = RD.box.getBoundingClientRect(), r1 = ab.getBoundingClientRect(); if (!ab.hidden && r1.width) occ.push({ x: r1.left - r0.left - 6, y: r1.top - r0.top - 4, w: r1.width + 12, h: r1.height + 8 }); }
-  const rank = n => (n.id === S.sel || n.id === B.focus ? -40 : 0) - weightOf(n.t) * 6 + RO.indexOf(n.t.ring) * 2 - (D.newBy.get(n.id) || D.moved.has(n.id) ? 1 : 0);
+  const rank = n => (n.id === S.sel || n.id === B.focus || n.id === MB.spot ? -40 : 0) - weightOf(n.t) * 6 + RO.indexOf(n.t.ring) * 2 - (D.newBy.get(n.id) || D.moved.has(n.id) ? 1 : 0);
   vis.sort((a, b) => rank(a) - rank(b));
   const room = base ? RD.room : 0;
   const hits = (r, id) => occ.some(o => o.own !== id && o.x < r.x + r.w && r.x < o.x + o.w && o.y < r.y + r.h && r.y < o.y + o.h);

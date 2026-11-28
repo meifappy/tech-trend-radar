@@ -17,7 +17,7 @@ function pageTrend(id) {
     momRow(t.id),
     mv ? h('p', { class: 'moved' }, ic(RO.indexOf(mv.ring) < RO.indexOf(mv.from) ? 'i-in' : 'i-outward'), h('span', { text: 'Moved from ' + RINGS[mv.from].label + ' to ' + RINGS[t.ring].label + ', ' + when(mv.at) + '. ' + str(mv.note) })) : null)];
   out.push(section('Latest news', nNew ? nNew + ' new' : items.length ? String(items.length) : '', lensNote,
-    items.length ? h('div', { class: 'feed' }, (all ? items : items.slice(0, 4)).map(n => feedCard(n, { chip: false }))) : h('p', { class: 'muted', text: lens ? 'No story on this trend matches your focus yet.' : 'No news yet. The radar scans every 12 hours.' }),
+    items.length ? h('div', { class: 'feed' }, (all ? items : items.slice(0, 4)).map(n => feedCard(n, { chip: false }))) : h('p', { class: 'muted', text: lens ? 'No story on this trend matches your focus yet.' : 'No news yet. The radar scans every morning.' }),
     items.length > 4 && !all ? h('button', { class: 'link', type: 'button', onclick: () => { S.open.add('all:' + id); renderPanel(false); } }, (items.length - 4) + ' more', ic('i-down')) : null));
   const ex = expertOf(t);
   if (ex.length) out.push(section('What experts say', null, h('ul', { class: 'quotes' }, ex.map(x => h('li', null,
@@ -125,9 +125,10 @@ function pageSearch() {
 
 function pageAbout() {
   const m = S.meta || {}, basis = Array.isArray(m.basis) ? m.basis : [];
-  const out = [h('p', { class: 'lead', style: 'margin:0', text: plural(S.trends.length, 'stable megatrend') + ', sorted by how soon management should act. Fresh news is added every 12 hours, from ' + S.sources.length + ' top-tier sources only.' })];
+  const out = [h('p', { class: 'lead', style: 'margin:0', text: plural(S.trends.length, 'stable megatrend') + ', sorted by how soon management should act. Fresh news is added every morning, from ' + S.sources.length + ' top-tier sources only.' })];
+  out.push(section('Morning Briefing', null, h('p', { class: 'muted', text: 'Every morning the scan writes one short edition from the stories it kept: what happened, why it matters, what to watch. Play it like a podcast: the website plays a recording (with lock-screen controls and chapters), elsewhere your device’s own voice reads it. The radar flies to the trend being talked about, and listening counts as reading. Speed and the place you stopped are remembered in this browser.' }), MB.list.length ? h('button', { class: 'link', type: 'button', onclick: () => nav('morning') }, ic('i-play'), 'Open the Morning Briefing') : null));
   out.push(h('button', { class: 'link', type: 'button', onclick: () => { nav('home'); setTimeout(tourStart, 450); } }, ic('i-play'), 'Take the 15-second tour'));
-  out.push(section('How long a rating holds', null, h('p', { class: 'muted', text: 'Each trend\u2019s ring is reviewed every quarter and stays valid until the date on the trend, so trends do not come and go with the news. A move between reviews needs two top-tier sources. News on each trend is added every 12 hours. The ' + S.trends.length + ' trends are defined so they do not overlap: each one says what it covers and what belongs elsewhere.' })));
+  out.push(section('How long a rating holds', null, h('p', { class: 'muted', text: 'Each trend\u2019s ring is reviewed every quarter and stays valid until the date on the trend, so trends do not come and go with the news. A move between reviews needs two top-tier sources. News on each trend is added every morning. The ' + S.trends.length + ' trends are defined so they do not overlap: each one says what it covers and what belongs elsewhere.' })));
   out.push(section('Movements', null, h('p', { class: 'muted', text: 'A small arrow next to a dot means its rating changed in the last 90 days: pointing to the centre, it became more urgent; pointing outward, less urgent. A dashed line shows a move since your last visit.' })));
   out.push(section('The rings', null, h('ul', { class: 'rings' }, RO.map(r => h('li', { class: 'c-' + r }, h('i'), h('b', { text: RINGS[r].label }), h('span', { text: RINGS[r].hint }))))));
   out.push(section('Reading the radar', null, h('ul', { class: 'bul' },
@@ -148,6 +149,6 @@ function pageAbout() {
   })));
   if (S.scans.length) out.push(section('Recent scans', null, h('ol', { class: 'scans' }, S.scans.slice(0, 6).map(s => h('li', null, h('time', { text: ts(s.at) ? F.scan.format(new Date(ts(s.at))) : '' }), h('span', { text: s.note }))))));
   out.push(section('Keyboard', null, h('ul', { class: 'keys' },
-    [['⌘K or /', 'Search'], ['L', 'All trends as a list'], ['N', 'News'], ['B', 'News briefing'], ['P', 'Pause or play motion'], ['+ and −', 'Zoom in or out (or scroll, pinch, double-click)'], ['0', 'Show the whole radar'], ['Arrow keys', 'Move between dots, news or trends'], ['Esc', 'Back']].map(([k, l]) => [h('kbd', { text: k }), h('span', { text: l })]))));
+    [['⌘K or /', 'Search'], ['L', 'All trends as a list'], ['N', 'News'], ['B', 'Morning Briefing'], ['Space', 'Play or pause the briefing'], ['P', 'Pause or play motion'], ['+ and −', 'Zoom in or out (or scroll, pinch, double-click)'], ['0', 'Show the whole radar'], ['Arrow keys', 'Move between dots, news or trends'], ['Esc', 'Back']].map(([k, l]) => [h('kbd', { text: k }), h('span', { text: l })]))));
   return out;
 }

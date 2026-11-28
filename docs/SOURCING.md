@@ -1,6 +1,6 @@
 # How the radar finds its news
 
-Goal: each run should be worth more than an hour of searching. Five discovery channels feed one candidate list;
+Goal: the one run each morning should be worth more than an hour of searching. Five discovery channels feed one candidate list;
 every candidate is read at the source, scored, and only the best eight survive under fixed diversity rules.
 The source registry (database collection `sources`, about 150 entries) records for each source its `watch` URL
 (newsroom, list or feed), `type`, `lang` (de or en), `tier` and `paywall`.
@@ -9,7 +9,7 @@ The source registry (database collection `sources`, about 150 entries) records f
 
 | Channel | What | How |
 |---|---|---|
-| Watchlist sweep | Newsrooms, publication lists, feeds | Every run: all tier-1 regulators and security bodies (BSI, BMDS, Bundesnetzagentur, ENISA, CISA, NCSC, NIST, EU Commission). Plus a rotating quarter of all other sources (`meta/status.sweep` cursor), so every source is checked every two days. |
+| Watchlist sweep | Newsrooms, publication lists, feeds | Every run (once a day): all tier-1 regulators and security bodies (BSI, BMDS, Bundesnetzagentur, ENISA, CISA, NCSC, NIST, EU Commission). Plus a rotating quarter of all other sources (`meta/status.sweep` cursor), so every source is checked every four days. |
 | Trend queries | Fresh coverage per trend | Six trends per run, chosen by: fewest stories in the last 14 days, then weight 3, then oldest search. Two searches each, one in English and one in German (e.g. "agentic AI enterprise 2026" and "KI-Agenten Unternehmen 2026"), limited to the past week. |
 | Deep documents | Reports and papers that rarely reach the news | One trend per run: `filetype:pdf` searches for studies, surveys and reports (English and German: "Studie", "Umfrage", "Lagebild") on tier-1/2 domains; journal searches on nature.com, science.org, pnas.org, nber.org, arxiv.org (named labs), MIS Quarterly Executive, IEEE. |
 | Audio and video | Podcasts, keynotes, lectures | Episode lists of the registry's podcasts and video channels. Only items with show notes or a transcript are used, and only what those texts say. |

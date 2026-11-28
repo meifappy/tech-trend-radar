@@ -9,3 +9,9 @@
 
 /index.html
   Cache-Control: public, max-age=300
+
+/briefing/*.mp3
+  Cache-Control: public, max-age=604800
+
+/briefing/feed.xml
+  Cache-Control: public, max-age=900

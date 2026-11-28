@@ -1,12 +1,14 @@
-# Publishes new scan results. The scheduled scan pushes one small delta file per run to data/inbox/ (or, as a
-# fallback, a full export to data/export/). This job merges the inbox into data/export/ (scripts/merge_inbox.py),
-# builds the site data (scripts/build_data.py) and commits data/export/, public/radar-data.json and
-# public/archive/. Cloudflare redeploys on that commit. Both scripts only read and write JSON.
+# Publishes new scan results. The daily scan pushes one small delta file to data/inbox/ (or, as a fallback, a full
+# export to data/export/). This job merges the inbox into data/export/ (scripts/merge_inbox.py), records the
+# Morning Briefing as an MP3 (scripts/make_audio.py, open-source Piper voice, no account or key), builds the site
+# data (scripts/build_data.py) and commits the results. Cloudflare redeploys on that commit. The scripts only
+# read JSON and write JSON and audio. If the recording fails, the site data is still published and the page reads
+# the briefing with the device's own voice.
 name: publish-data
 on:
   push:
     branches: [main]
-    paths: ['data/inbox/**', 'data/export/**', 'scripts/build_data.py', 'scripts/merge_inbox.py']
+    paths: ['data/inbox/**', 'data/export/**', 'scripts/build_data.py', 'scripts/merge_inbox.py', 'scripts/make_audio.py']
   workflow_dispatch:
 permissions:
   contents: write
@@ -16,7 +18,9 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 20
+    env:
+      SITE_URL: ${{ vars.SITE_URL }}   # optional repository variable, e.g. https://radar.example.com: turns on the podcast feed
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -24,11 +28,28 @@ jobs:
           python-version: '3.12'
       - name: Merge scan deltas from data/inbox
         run: python3 -I scripts/merge_inbox.py data/inbox data/export
+      - name: Is there a Morning Briefing to record?
+        id: need
+        run: echo "audio=$(python3 -I scripts/make_audio.py --needed data/export public)" >> "$GITHUB_OUTPUT"
+      - name: Cache the voice model
+        if: steps.need.outputs.audio == 'yes'
+        uses: actions/cache@v4
+        with:
+          path: .voices
+          key: piper-voices-v1
+      - name: Record the Morning Briefing
+        if: steps.need.outputs.audio == 'yes'
+        continue-on-error: true
+        timeout-minutes: 12
+        run: |
+          python3 -m pip install --quiet --disable-pip-version-check piper-tts
+          command -v ffmpeg >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends ffmpeg; }
+          python3 -I scripts/make_audio.py data/export public --voices .voices --keep 14
       - name: Build the site data
         run: python3 -I scripts/build_data.py data/export public/radar-data.json
       - name: Commit if anything changed
         run: |
-          git add -A data/inbox data/export public/radar-data.json public/archive
+          git add -A data/inbox data/export data/audio public/radar-data.json public/archive public/briefing
           if git diff --cached --quiet; then echo "No change"; exit 0; fi
           git config user.name "radar-bot"
           git config user.email "radar-bot@users.noreply.github.com"

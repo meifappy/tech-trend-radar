@@ -1,0 +1,306 @@
+{
+ "scan": {
+  "id": "2026-11-28T10-45Z",
+  "at": "2026-11-28T10:45:00Z",
+  "news": 3,
+  "note": "First run of the new daily cycle, done by hand after a ten-day pause (last scan 18 November). 3 new stories (search 3; 1 German, 2 English): BSI warning on Danfoss refrigeration controllers 70, AI Act date 2 December 72, LiteLLM in CISA KEV 63. The CISA catalogue page and the BSI press release could not be opened, so two stories cite the report that was read. Black Friday 2026 results were not out yet. First Morning Briefing written (7 chapters); it also draws on six stories from the scans of 15 to 18 November. Repository gap: stories found between 24 October and 18 November are in the database but not yet on the website; they follow in daily batches.",
+  "push": "ok",
+  "trendsChanged": []
+ },
+ "meta": {
+  "lastScan": "2026-11-28T10:45:00Z",
+  "cadence": "News and a spoken Morning Briefing every morning. Ratings reviewed every quarter.",
+  "months": [
+   "2026-11",
+   "2026-10"
+  ],
+  "syncedThrough": "2026-10-24T00:34:49Z"
+ },
+ "news": [
+  {
+   "id": "bsi-danfoss-ak-sm-800a-zero-days",
+   "month": "2026-11",
+   "at": "2026-11-13",
+   "kind": "advisory",
+   "lang": "de",
+   "score": 70,
+   "seen": "2026-11-28T10:45:00Z",
+   "via": "search",
+   "read": "3 min",
+   "src": {
+    "name": "BSI (reported by it-daily)",
+    "type": "media",
+    "url": "https://www.it-daily.net/?p=193874"
+   },
+   "t": "preemptive-defence",
+   "title": "BSI: further zero-days in Danfoss supermarket refrigeration controllers",
+   "take": "Store refrigeration was already manipulated in two attack waves; BSI now warns of more public zero-days. Retailers should take AK-SM 800A units off the internet and update to 5.4.0.",
+   "points": [
+    "Danfoss AK-SM 800A firmware up to 5.3.2 is affected; software package 5.4.0 (November 2026) is not.",
+    "October: controllers manipulated in numerous French supermarkets; early November: more than 115 stores in Belgium, the Netherlands, Sweden, Luxembourg, Ireland and Estonia.",
+    "No known exploitation of the new flaws yet. BSI: no direct internet access, remote maintenance only via VPN with multi-factor authentication."
+   ]
+  },
+  {
+   "id": "cisa-kev-litellm-cve-2026-40217",
+   "month": "2026-11",
+   "at": "2026-11-18",
+   "kind": "advisory",
+   "lang": "en",
+   "score": 63,
+   "seen": "2026-11-28T10:45:00Z",
+   "via": "search",
+   "read": "3 min",
+   "src": {
+    "name": "CISA KEV (reported by Let's Data Science)",
+    "type": "media",
+    "url": "https://letsdatascience.com/news/cisa-adds-four-exploited-flaws-including-litellm-to-kev-cata-4eb52bab"
+   },
+   "t": "agent-security",
+   "t2": "preemptive-defence",
+   "title": "CISA: exploited LiteLLM flaw added to KEV, deadline 2 December",
+   "take": "A gateway many firms put in front of their AI models is now an attack path: limited keys were turned into admin access. Inventory LiteLLM instances and patch before 2 December.",
+   "points": [
+    "CVE-2026-40217 (CVSS 8.8): remote code execution through the custom-guardrail test endpoint.",
+    "Google threat researchers, as cited by The Hacker News, saw limited inference keys turned into full admin credentials; targets included retail and financial services.",
+    "Added on 18 November together with Apache Axis, REDCap and Synology DSM flaws (those were due 21 November)."
+   ]
+  },
+  {
+   "id": "ai-act-2-dec-2026-labelling-and-bans",
+   "month": "2026-11",
+   "at": "2026-11",
+   "kind": "rule",
+   "lang": "en",
+   "score": 72,
+   "seen": "2026-11-28T10:45:00Z",
+   "via": "search",
+   "read": "4 min",
+   "src": {
+    "name": "AKOS (Slovenian regulator)",
+    "type": "public",
+    "url": "https://www.akos-rs.si/en/umetna-inteligenca/explore/frequently-asked-questions-and-answers/digital-omnibus-on-artificial-intelligence"
+   },
+   "t": "ai-governance",
+   "t2": "provenance",
+   "title": "AI Act: generative-AI labelling duty and new bans apply from 2 December",
+   "take": "The next AI Act date after the omnibus: generative systems already on the market must mark their output from 2 December. Deployers should get written confirmation from their vendors now.",
+   "points": [
+    "Providers of generative AI systems placed on the market before 2 August 2026 must meet the Article 50(2) labelling obligations from 2 December 2026.",
+    "New prohibitions apply the same day: AI that generates intimate images without consent, or child sexual abuse material.",
+    "Annex III high-risk obligations apply from 2 December 2027, Annex I from 2 August 2028 (Digital Omnibus on AI, in force since 27 July 2026)."
+   ]
+  },
+  {
+   "id": "gtig-ai-threat-tracker-agentic-threshold",
+   "at": "2026-11-16",
+   "kind": "report",
+   "lang": "en",
+   "points": [
+    "exploit_agent framework found on a staging server analysed patches, wrote and ran exploits without humans",
+    "Zero-day exploits rose from 8 a month (2025) to 11 a month in 2026, peaking at 22 in August",
+    "Multi-agent attack frameworks CAIRN and PentAGI observed in real intrusions, incl. US aerospace targets"
+   ],
+   "read": "GTIG AI Threat Tracker report",
+   "score": 79,
+   "seen": "2026-11-18T00:34:40Z",
+   "src": {
+    "name": "Google Threat Intelligence",
+    "type": "vendor",
+    "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold/"
+   },
+   "t": "preemptive-defence",
+   "t2": "agent-security",
+   "take": "Google saw the first fully automated patch-to-exploit framework in the wild and zero-days doubling; patch windows shrink further, so exposure management must run at machine speed.",
+   "title": "Google GTIG: attacker AI agents now run exploits end to end",
+   "via": "watch",
+   "month": "2026-11"
+  },
+  {
+   "id": "ms-ignite-2026-agent365-autopilot",
+   "at": "2026-11-17",
+   "img": "https://news.microsoft.com/events/wp-content/uploads/2026/09/5c5ec71f-d5be-4ab1-8798-372c8d282e3a.jpg",
+   "kind": "announcement",
+   "lang": "en",
+   "points": [
+    "Autopilot: long-running personal agent with own identity, memory and tools, rolling out to Frontier customers",
+    "Agent 365 adds cost management (preview), business analytics and MCP-server governance via Azure AI Gateway and LiteLLM",
+    "Action centre for inactive and ownerless agents in private preview in December; Copilot Code GA planned for December"
+   ],
+   "read": "Microsoft Ignite Book of News",
+   "score": 68,
+   "seen": "2026-11-18T00:34:40Z",
+   "src": {
+    "name": "Microsoft",
+    "type": "vendor",
+    "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/"
+   },
+   "t": "agentic-ai",
+   "take": "Microsoft turns M365 agents into long-running workers with their own IDs and adds cost and risk controls; licence and governance planning for agent fleets becomes a 2027 budget item.",
+   "title": "Microsoft Ignite 2026: Autopilot agents with own identity, Agent 365 governance",
+   "via": "search",
+   "month": "2026-11"
+  },
+  {
+   "id": "ec-ai-act-fria-template-draft",
+   "at": "2026-11-16",
+   "kind": "rule",
+   "lang": "en",
+   "points": [
+    "Draft template and explanatory notice under Article 27(5), built with the EU Fundamental Rights Agency",
+    "Volunteers to test it on own systems by 4 December 2026; public feedback until 15 January 2027",
+    "Final version becomes an automated tool on the AI Act Single Information Platform"
+   ],
+   "read": "European Commission AI Office notice",
+   "score": 80,
+   "seen": "2026-11-18T00:34:40Z",
+   "src": {
+    "name": "European Commission",
+    "type": "public",
+    "url": "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act"
+   },
+   "t": "ai-governance",
+   "take": "Deployers of Annex III high-risk AI get the official FRIA questionnaire to test now; the duty applies from 2 December 2027, so assessments can be planned against a fixed format.",
+   "title": "EU Commission: draft AI Act fundamental-rights impact assessment template",
+   "via": "watch",
+   "month": "2026-11"
+  },
+  {
+   "id": "bitkom-speicherpreise-it-investitionen",
+   "at": "2026-11-16",
+   "img": "https://www.bitkom.org/sites/main/files/styles/facebook/public/2024-04/adi-goldstein-EUsVwEOsblE-unsplash.jpg?itok=Ye0Nv3Ah",
+   "kind": "report",
+   "lang": "de",
+   "points": [
+    "75% of 603 companies (20+ staff) paid more for IT equipment in the past 12 months; 38% report significant increases.",
+    "Of those affected, 69% keep devices longer, 48% postpone and 42% cut purchases, 23% put projects on hold.",
+    "54% spend more on servers and data-centre services; 90% want to end one-sided chip dependencies."
+   ],
+   "read": "https://www.bitkom.org/Presse/Presseinformation/Steigende-Speicherpreise-treffen-deutschen-Wirtschaft",
+   "score": 74,
+   "seen": "2026-11-17T00:34:14Z",
+   "src": {
+    "name": "Bitkom",
+    "type": "association",
+    "url": "https://www.bitkom.org/Presse/Presseinformation/Steigende-Speicherpreise-treffen-deutschen-Wirtschaft"
+   },
+   "t": "ai-compute",
+   "take": "AI-driven memory demand is now visible in German IT budgets: device lifecycles stretch and projects slip, so 2027 hardware plans need price buffers.",
+   "title": "Bitkom: memory price surge hits 75% of German companies",
+   "via": "search",
+   "month": "2026-11"
+  },
+  {
+   "id": "bearingpoint-scaling-ai-11pct",
+   "at": "2026-11-12",
+   "kind": "report",
+   "lang": "de",
+   "points": [
+    "Survey of 1,050 executives in 13 countries, August 2026; 58% of German organisations have implemented AI.",
+    "46% in Germany (54% globally) rank trustworthy, high-quality data as the main factor for scaling.",
+    "34% of German firms pilot agentic AI; only 10% scale it enterprise-wide."
+   ],
+   "read": "3 min",
+   "score": 64,
+   "seen": "2026-11-15T00:35:29Z",
+   "src": {
+    "name": "BearingPoint",
+    "type": "consultancy",
+    "url": "https://www.presseportal.de/pm/68073/6388895"
+   },
+   "t": "ai-value",
+   "t2": "ai-ready-data",
+   "take": "Most AI projects in Germany miss their business case at scale, and data quality is named the top success factor. A benchmark for CIOs defending AI budgets.",
+   "title": "BearingPoint: only 11% of German firms scale AI as planned",
+   "via": "search",
+   "month": "2026-11"
+  },
+  {
+   "id": "bundestag-cybersicherheitsgesetz-beschlossen",
+   "at": "2026-11-12",
+   "kind": "rule",
+   "lang": "de",
+   "points": [
+    "Adopted 12 November by CDU/CSU and SPD; AfD, Greens and Left voted against (Drucksache 21/6585, 21/9159).",
+    "BKA and federal police may disrupt attacker infrastructure and delete or alter exfiltrated data; BSI gets more detection powers.",
+    "Bitkom criticises missing court review for all interventions and broad access to operators' data."
+   ],
+   "read": "3 min",
+   "score": 80,
+   "seen": "2026-11-15T00:35:29Z",
+   "src": {
+    "name": "Deutscher Bundestag",
+    "type": "public",
+    "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw46-de-cybersicherheit-1231534"
+   },
+   "t": "cyber-rules",
+   "t2": "preemptive-defence",
+   "take": "BKA and federal police may now disrupt attacker infrastructure, and providers face new cooperation duties. Operators and hosting firms should check obligations before the Bundesrat round.",
+   "title": "Bundestag: Germany passes cybersecurity law with active cyber defence",
+   "via": "search",
+   "month": "2026-11"
+  }
+ ],
+ "briefing": {
+  "date": "2026-11-28",
+  "at": "2026-11-28T10:45:00Z",
+  "lang": "de",
+  "title": "Kühltruhen, KI-Gateways und ein Stichtag am 2. Dezember",
+  "segments": [
+   {
+    "kind": "intro",
+    "text": "Guten Morgen. Es ist Samstag, der 28. November, und das ist die erste Ausgabe Ihres Morning Briefings aus dem Tech Trend Radar. Weil der Radar zehn Tage Pause hatte, holen wir heute etwas weiter aus. Drei Themen: Angriffe auf Kühlanlagen im Handel, eine Schwachstelle mitten in der KI-Infrastruktur und ein Stichtag der KI-Verordnung, der schon am Mittwoch fällig wird. Danach kurz notiert, was sonst liegen geblieben ist, und der Blick auf die kommende Woche."
+   },
+   {
+    "kind": "story",
+    "head": "Wenn die Kühltruhe gehackt wird",
+    "t": "preemptive-defence",
+    "news": [
+     "bsi-danfoss-ak-sm-800a-zero-days"
+    ],
+    "text": "Das wichtigste Thema für den Handel zuerst. Das Bundesamt für Sicherheit in der Informationstechnik warnt vor weiteren Sicherheitslücken in Kühlsteuerungen des Herstellers Danfoss, genauer im Modell AK-SM 800A. Das sind die Regler, die in Supermärkten Kühlmöbel und Kühlräume steuern.\n\nDer Hintergrund ist ernst: Im Oktober haben Angreifer solche Steuerungen in zahlreichen französischen Supermärkten manipuliert. Die Geräte liefen mit alter Software, und ihr Wartungszugang war direkt aus dem Internet erreichbar. Anfang November folgte eine zweite Welle mit mehr als 115 Filialen in sechs Ländern, darunter Belgien und die Niederlande.\n\nFür die neuen Lücken kennt das BSI bisher keine Angriffe. Betroffen sind alle Firmware-Stände bis 5.3.2, die Version 5.4.0 ist es nicht. Wer Filialen betreibt, sollte jetzt drei Dinge wissen: welche Steuerungen im Einsatz sind, ob sie aus dem Internet erreichbar sind, und wer die Fernwartung macht. Die Empfehlung des BSI ist schlicht: Geräte vom Internet nehmen, Fernzugriff nur über ein VPN mit zweitem Faktor, und das Update einspielen."
+   },
+   {
+    "kind": "story",
+    "head": "Die Schwachstelle sitzt im KI-Gateway",
+    "t": "agent-security",
+    "news": [
+     "cisa-kev-litellm-cve-2026-40217",
+     "gtig-ai-threat-tracker-agentic-threshold",
+     "ms-ignite-2026-agent365-autopilot"
+    ],
+    "text": "Thema zwei betrifft alle, die KI-Modelle zentral bereitstellen. Die amerikanische Cyberbehörde CISA hat eine Lücke in LiteLLM in ihren Katalog der aktiv ausgenutzten Schwachstellen aufgenommen. LiteLLM ist ein verbreitetes Gateway: Es bündelt Anfragen an Sprachmodelle, verwaltet Schlüssel und zählt Kosten. US-Behörden müssen bis Mittwoch, den 2. Dezember, patchen.\n\nNach Berichten über eine Analyse von Googles Sicherheitsforschern haben Angreifer über die Lücke einfache Zugangsschlüssel in volle Administratorrechte verwandelt. Unter den Zielen waren Finanzdienstleister und Händler.\n\nWarum das mehr ist als ein Patch-Hinweis: Im Gateway laufen alle Modellzugänge, alle Schlüssel und bald auch die Werkzeuge der KI-Agenten zusammen. Microsoft hat auf seiner Hausmesse Ignite gerade angekündigt, die Steuerung solcher Agenten-Werkzeuge unter anderem über LiteLLM anzubieten. Und Google beobachtet inzwischen Angriffswerkzeuge, die Patches selbstständig analysieren und daraus Exploits bauen. Die Frage für Montag lautet also: Wo läuft bei Ihnen LiteLLM, in welcher Version, und wer ist dafür zuständig?"
+   },
+   {
+    "kind": "story",
+    "head": "KI-Verordnung: Am 2. Dezember wird es konkret",
+    "t": "ai-governance",
+    "news": [
+     "ai-act-2-dec-2026-labelling-and-bans",
+     "ec-ai-act-fria-template-draft"
+    ],
+    "text": "Thema drei: die KI-Verordnung der EU. Mit dem Digital-Omnibus vom Sommer haben sich die Fristen verschoben, und die nächste fällt auf den kommenden Mittwoch. Ab dem 2. Dezember müssen Anbieter generativer KI-Systeme, die schon vor August auf dem Markt waren, die Kennzeichnungspflichten erfüllen: Was eine KI erzeugt, muss maschinenlesbar als KI-Inhalt markiert sein. Am selben Tag greifen zwei neue Verbote, nämlich für Systeme, die intime Bilder ohne Einwilligung oder Missbrauchsdarstellungen erzeugen.\n\nDie Pflicht trifft die Anbieter, nicht die Anwender. Trotzdem lohnt die Nachfrage beim eigenen Lieferanten: Wer Texte, Bilder oder Videos für Werbung und Kommunikation erzeugen lässt, sollte sich die Kennzeichnung schriftlich bestätigen lassen.\n\nUnd noch ein Termin: Die Kommission hat den Entwurf ihrer Vorlage für die Grundrechte-Folgenabschätzung veröffentlicht. Freiwillige können sie bis zum 4. Dezember an eigenen Systemen testen, Rückmeldungen sind bis Mitte Januar möglich. Die Pflicht selbst gilt für Hochrisiko-Systeme ab Dezember 2027. Wer früh übt, plant gegen ein festes Format."
+   },
+   {
+    "kind": "short",
+    "head": "Kurz notiert",
+    "news": [
+     "bitkom-speicherpreise-it-investitionen",
+     "bearingpoint-scaling-ai-11pct",
+     "bundestag-cybersicherheitsgesetz-beschlossen"
+    ],
+    "text": "Kurz notiert. Erstens: Die Speicherpreise schlagen in den IT-Budgets durch. Laut Bitkom haben drei von vier Unternehmen in den vergangenen zwölf Monaten mehr für IT-Ausstattung bezahlt, und fast jedes vierte betroffene Unternehmen hat deshalb Projekte auf Eis gelegt. Für die Hardware-Planung 2027 heißt das: Puffer einbauen.\n\nZweitens: Nur elf Prozent der deutschen Unternehmen skalieren KI so wie geplant, sagt eine Umfrage von BearingPoint. Als wichtigsten Erfolgsfaktor nennen die Befragten verlässliche Daten.\n\nDrittens: Der Bundestag hat das Cybersicherheitsgesetz mit aktiver Cyberabwehr beschlossen. Bundeskriminalamt und Bundespolizei dürfen künftig die Infrastruktur von Angreifern stören. Der Bundesrat steht noch aus."
+   },
+   {
+    "kind": "outlook",
+    "head": "Der Blick nach vorn",
+    "t": "agentic-commerce",
+    "text": "Zum Schluss der Blick nach vorn. In den nächsten Tagen kommen die Auswertungen zum Black Friday. Spannend ist weniger der Umsatz als der Weg dorthin: Adobe hat für den gestrigen Tag fast eine Verdopplung der Besuche vorhergesagt, die über KI-Assistenten in amerikanischen Onlineshops landen, und für die gesamte Saison ein Plus von 130 Prozent. Trifft das ein, wird die Frage dringlicher, wie gut das eigene Sortiment für einkaufende KI-Agenten lesbar ist.\n\nUnd merken Sie sich den Mittwoch: Am 2. Dezember fallen die Frist für LiteLLM und der Stichtag der KI-Verordnung zusammen."
+   },
+   {
+    "kind": "outro",
+    "text": "Das war Ihr Morning Briefing. Die Quellen zu jedem Kapitel finden Sie direkt darunter im Radar. Morgen früh gibt es die nächste Ausgabe. Ein schönes Wochenende."
+   }
+  ]
+ }
+}

@@ -81,6 +81,8 @@ for (const dpr of [1.25, 1.5]) {
   check(!hots.length || hot[0].hot, tag + 'Top does not start with a hot story');
 
   // My focus: add topics one by one (Enter), with suggestions; non-matching trends dim on the radar.
+  await page.locator('.chip', { hasText: /^All$/ }).click(); // Top only spans 30 days; the focus check needs the whole feed
+  await page.waitForTimeout(250);
   await page.locator('.chip-focus').click();
   check(await page.locator('.sug').count() > 3, tag + 'no focus suggestions');
   for (const t of ['NIS2', 'bank', 'quantum']) { await page.locator('.focus-add').fill(t); await page.locator('.focus-add').press('Enter'); await page.waitForTimeout(250); }

@@ -37,7 +37,7 @@ function renderDock(mode) {
   if (AP.busy || PHONE || WIDE) return;
   if (!S.ok.trends || !S.ok.news || !S.ok.me) { put(el, h('p', { class: 'dk-meta', text: S.problem || 'Loading…' })); return; }
   const list = dockList(), fresh = list.filter(n => n._new).length;
-  if (!list.length) { put(el, h('p', { class: 'dk-meta', text: 'No news yet. The radar scans every 12 hours.' })); return; }
+  if (!list.length) { put(el, h('p', { class: 'dk-meta', text: 'No news yet. The radar scans every morning.' })); return; }
   const at = RD.dockId ? list.findIndex(x => x.id === RD.dockId) : -1;
   dockI = at >= 0 ? at : clamp(dockI, 0, list.length - 1);
   const n = list[dockI], t = S.byId.get(n.t);
@@ -65,7 +65,7 @@ function renderDock(mode) {
   put(el, body, h('div', { class: 'dk-ctl' },
     h('button', { class: 'iconbtn', type: 'button', 'aria-label': 'Previous news', disabled: list.length < 2, onclick: () => dockGo(-1) }, ic('i-back')),
     h('button', { class: 'iconbtn', type: 'button', 'aria-label': 'Next news', disabled: list.length < 2, onclick: () => dockGo(1) }, ic('i-chev')),
-    h('button', { class: 'primary', type: 'button', 'aria-label': 'Play the news briefing', onclick: () => briefStart() }, ic('i-play'))), ...kids);
+    h('button', { class: 'primary', type: 'button', 'aria-label': MB.list.length ? 'Open the Morning Briefing' : 'Play the radar tour', onclick: () => (MB.list.length ? nav('morning') : briefStart()) }, ic('i-play'))), ...kids);
   if (keep != null) { const f = keep ? $$('[aria-label]', el).find(x => x.getAttribute('aria-label') === keep) : body; (f || body).focus({ preventScroll: true }); }
   AP.busy = false;
   if (!CALM && mode !== 'quiet') {
@@ -116,3 +116,4 @@ $('#t-info').addEventListener('click', () => nav('about'));
 $('#t-list').addEventListener('click', () => nav('list'));
 $('#skip').addEventListener('click', e => { e.preventDefault(); nav('list'); setTimeout(() => { const r = $('.trow', P.body); if (r) r.focus(); }, 80); });
 $('#t-motion').addEventListener('click', () => setMotion(!MO.on));
+$('#t-brief').addEventListener('click', () => mbToggle());

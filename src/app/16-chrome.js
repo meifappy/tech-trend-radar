@@ -1,15 +1,22 @@
 /* Top bar, toast, URL hash and keyboard shortcuts. */
 function paintChrome() {
-  const m = S.meta, txt = S.problem ? '' : m && m.lastScan ? 'Updated ' + ago(m.lastScan) : S.ok.trends ? '' : 'Loading…';
+  // One scan a day: after 40 hours without one, say so instead of looking current.
+  const m = S.meta, late = m && ts(m.lastScan) && Date.now() - ts(m.lastScan) > 40 * 36e5;
+  const txt = S.problem ? '' : m && m.lastScan ? (late ? 'Last update ' + ago(m.lastScan) + ', next scan overdue' : 'Updated ' + ago(m.lastScan)) : S.ok.trends ? '' : 'Loading…';
   $$('.upd').forEach(el => { el.textContent = txt; });
   $('#r-sum').textContent = S.trends.length ? RO.map(r => S.trends.filter(t => t.ring === r).length + ' ' + RINGS[r].label.toLowerCase()).join(', ') + '. ' + (D.total ? plural(D.total, 'update') + ' new for you.' : 'Nothing new for you.') : '';
+  const tb = $('#t-brief');
+  tb.hidden = !MB.started;
+  tb.parentNode.classList.toggle('np', MB.started);
+  tb.setAttribute('aria-label', MB.playing ? 'Pause the Morning Briefing' : 'Play the Morning Briefing');
+  $('use', tb).setAttribute('href', MB.playing ? '#i-pause' : '#i-play');
   const tc = $('#t-count'); tc.hidden = !D.total; tc.textContent = D.total > 9 ? '9+' : String(D.total); tc.setAttribute('aria-label', D.total + ' unread');
 }
 let toastT = 0;
 function toast(msg, ms) { const el = $('#toast'); el.textContent = msg; el.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(() => el.classList.remove('on'), ms || 2600); }
 // History: state.ttr is the depth of the panel stack for that entry. Runs inside iframes and sandboxes too;
 // if the History API is unavailable, navigation simply stays inside the page.
-const hashFor = c => (c.page === 'trend' ? '#t-' + c.arg : /^(news|about|list)$/.test(c.page) ? '#' + c.page : '');
+const hashFor = c => (c.page === 'trend' ? '#t-' + c.arg : /^(news|about|list|morning)$/.test(c.page) ? '#' + c.page : '');
 const histDepth = () => { try { return (history.state && history.state.ttr) || 0; } catch (e) { return 0; } };
 let popping = false;
 function histSync(push) {
@@ -28,7 +35,7 @@ function readHash() {
   let x = '';
   try { x = decodeURIComponent((location.hash || '').slice(1)); } catch (e) { x = ''; }
   if (x.slice(0, 2) === 't-') return { page: 'trend', arg: x.slice(2) };
-  return /^(news|about|list)$/.test(x) ? { page: x } : null;
+  return /^(news|about|list|morning)$/.test(x) ? { page: x } : null;
 }
 let wanted = readHash();
 function useWanted() {
@@ -68,12 +75,16 @@ document.addEventListener('keydown', e => {
     else if (e.key === 'ArrowLeft') { e.preventDefault(); showSlide(B.i - 1); }
     return;
   }
+  if (cur().page === 'morning' && MB.list.length) {
+    if (e.key === ' ' && !(e.target.closest && e.target.closest('button, a'))) { e.preventDefault(); mbToggle(); return; }
+    if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); mbGo(MB.i + (e.key === 'ArrowRight' ? 1 : -1)); return; }
+  }
   const onBlip = e.target.closest && e.target.closest('.blip');
   if (cur().page === 'trend' && !onBlip && (e.key === 'ArrowRight' || e.key === 'ArrowLeft')) { e.preventDefault(); step(e.key === 'ArrowRight' ? 1 : -1); return; }
   if (cur().page === 'home' && !onBlip && (e.key === 'ArrowRight' || e.key === 'ArrowLeft')) { e.preventDefault(); const l = dockList(); if (l.length) dockGo(e.key === 'ArrowRight' ? 1 : -1); return; }
   if (e.key === '/') { e.preventDefault(); focusSearch(); }
   else if ((e.key === 'j' || e.key === 'k') && cur().page === 'home' && (PHONE || WIDE)) { e.preventDefault(); feedStep(e.key === 'j' ? 1 : -1); }
-  else if (e.key === 'b') briefStart();
+  else if (e.key === 'b') { if (MB.list.length) nav('morning'); else briefStart(); }
   else if (e.key === 'n') nav('news');
   else if (e.key === 'l') nav('list');
   else if (e.key === 'p') setMotion(!MO.on);

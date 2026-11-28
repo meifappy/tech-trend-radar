@@ -13,7 +13,7 @@ const read = p => readFileSync(join(root, p), 'utf8');
 const list = (dir, ext) => readdirSync(join(root, dir)).filter(f => f.endsWith(ext)).sort().map(f => join(dir, f));
 
 const TITLE = 'Tech Trend Radar';
-const DESCRIPTION = 'A radar of technology megatrends for technology leaders, with news from top-tier sources every 12 hours.';
+const DESCRIPTION = 'A radar of technology megatrends for technology leaders, with news from top-tier sources and a spoken Morning Briefing every day.';
 const FAVICON = 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#0b0b0d"/><circle cx="16" cy="16" r="11" fill="none" stroke="#ffffff66" stroke-width="2"/><path d="M16 16V5a11 11 0 0 1 10.5 7.6z" fill="#ff9f0a"/><circle cx="16" cy="16" r="2.5" fill="#fff"/></svg>');
 
 const css = list('src/styles', '.css').map(f => read(f).trim()).join('\n\n');

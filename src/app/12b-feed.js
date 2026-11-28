@@ -96,9 +96,11 @@ function feedCount() { const el = $('.feed-left', P.body); if (el) el.textConten
 function pageFeed() {
   const list = feedList(), shown = list.slice(0, FEED.n), nFresh = ranked() ? 0 : list.filter(fresh).length;
   const out = [];
-  // One row: play the one-minute briefing, then the filters. Keeps the first story above the fold on phones.
+  // One row: the Morning Briefing (or, before the first edition, the radar tour), then the filters.
   out.push(h('div', { class: 'chips', role: 'toolbar', 'aria-label': 'Briefing and news filters' },
-    h('button', { class: 'chip chip-play', type: 'button', 'aria-label': 'Play the one-minute news briefing', onclick: () => briefStart() }, ic('i-play'), 'Briefing'),
+    MB.list.length
+      ? h('button', { class: 'chip chip-play' + (mbFresh() ? ' fresh' : ''), type: 'button', 'aria-label': 'Morning Briefing' + (mbFresh() ? ', new edition' : ''), onclick: () => nav('morning') }, ic('i-play'), 'Morning Briefing')
+      : h('button', { class: 'chip chip-play', type: 'button', 'aria-label': 'Play the radar tour of the latest news', onclick: () => briefStart() }, ic('i-play'), 'Briefing'),
     FILTERS.map(([k, l]) => h('button', { class: 'chip', type: 'button', 'aria-pressed': String(FEED.f === k), onclick: () => setFilter(k) }, l)),
     // My focus is not one more filter but a lens over all of them, so it sits apart and shows when it is on.
     h('button', { class: 'chip chip-focus', type: 'button', 'aria-pressed': String(focusActive()), 'aria-expanded': String(FOCUS.edit), 'aria-label': FOCUS.terms.length ? 'My focus: ' + (focusActive() ? 'on' : 'off') : 'Add my focus', onclick: focusToggle }, FOCUS.terms.length ? 'Focus' : '+ Focus')));

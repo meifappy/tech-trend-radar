@@ -2,7 +2,7 @@
 const P = { el: $('#panel'), body: $('#p-body'), head: $('#p-head'), q: $('#q'), stack: [{ page: 'home' }] };
 P.body.addEventListener('scroll', () => { P.scrolled = true; }, { passive: true });
 const cur = () => P.stack[P.stack.length - 1];
-const DET = { home: 'mid', trend: 'mid', news: 'full', about: 'full', search: 'full', brief: 'mid', list: 'full' };
+const DET = { home: 'mid', trend: 'mid', news: 'full', about: 'full', search: 'full', brief: 'mid', morning: 'full', list: 'full' };
 // Every page you open is a browser history entry, so Back (browser button, Android gesture, Esc) steps back
 // inside the radar instead of leaving it. Each entry remembers its scroll position.
 function nav(page, arg, mode) {
@@ -49,6 +49,7 @@ function afterNav() {
   if (PHONE && open) sheetTo(DET[c.page] || 'mid');
   if (c.page === 'search') setTimeout(() => P.q.focus(), 60);
   if (c.page === 'trend') scheduleMark(c.arg);
+  mbNav(c);
 }
 function openTrend(id, focusPanel) {
   if (!S.byId.has(id)) return;
@@ -76,6 +77,7 @@ function renderPanel(anim) {
     case 'list': kids = pageList(); break;
     case 'search': kids = pageSearch(); break;
     case 'brief': kids = pageBrief(); break;
+    case 'morning': kids = pageMorning(); break;
     default: kids = WIDE || PHONE ? pageFeed() : [];
   }
   renderHead(c);
@@ -92,7 +94,7 @@ function renderHead(c) {
   if (c.page === 'home') { P.head.hidden = true; return; }
   P.head.hidden = false;
   const t = c.page === 'trend' ? S.byId.get(c.arg) : null;
-  const title = c.page === 'trend' ? (t ? t.short || t.title : '') : { news: 'News', about: 'How it works', search: 'Search', brief: 'News briefing', list: 'All trends' }[c.page] || '';
+  const title = c.page === 'trend' ? (t ? t.short || t.title : '') : { news: 'News', about: 'How it works', search: 'Search', brief: 'Radar tour', morning: 'Morning Briefing', list: 'All trends' }[c.page] || '';
   const kids = [
     h('button', { class: 'iconbtn', type: 'button', 'aria-label': 'Back', onclick: back }, ic('i-back')),
     h('span', { class: 'ht' + (c.page === 'trend' ? ' collapse' : ''), text: title })

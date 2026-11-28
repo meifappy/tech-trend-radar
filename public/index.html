@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
 <meta name="referrer" content="no-referrer">
-<meta name="description" content="A radar of technology megatrends for technology leaders, with news from top-tier sources every 12 hours.">
+<meta name="description" content="A radar of technology megatrends for technology leaders, with news from top-tier sources and a spoken Morning Briefing every day.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%230b0b0d%22%2F%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%2211%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff66%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M16%2016V5a11%2011%200%200%201%2010.5%207.6z%22%20fill%3D%22%23ff9f0a%22%2F%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%222.5%22%20fill%3D%22%23fff%22%2F%3E%3C%2Fsvg%3E">
 <title>Tech Trend Radar</title>
 <style>
@@ -547,6 +547,44 @@ q.qt { quotes: "“" "”"; }
 .bsrc { margin: 6px 0 0; font-size: var(--fs-foot); color: var(--t3); }
 .bctl { display: flex; align-items: center; justify-content: center; gap: 14px; }
 
+/* Morning Briefing: the daily spoken edition. The player bar stays in view; the chapter being read is lit. */
+.mb-hero { display: flex; flex-direction: column; gap: 6px; }
+.mb-hero .kicker { text-transform: none; }
+.mb-bar { position: sticky; top: -4px; z-index: 2; display: flex; flex-direction: column; gap: 8px; margin: -6px -22px -8px; padding: 8px 22px 14px; background: linear-gradient(var(--panel-solid) 86%, transparent); }
+.mb-bar .bctl { gap: 12px; }
+.mb-rate { min-width: 56px; padding: 0 10px; font-variant-numeric: tabular-nums; }
+.mb-time { min-width: 56px; text-align: right; font-size: var(--fs-cap); color: var(--t3); font-variant-numeric: tabular-nums; }
+.mb-note { margin: 0; font-size: var(--fs-cap); color: var(--t3); text-align: center; text-wrap: balance; }
+.mb-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+.mb-chap { display: grid; grid-template-columns: 32px minmax(0, 1fr); gap: 12px; padding: 16px 0 10px; border-top: 1px solid var(--line); }
+.mb-chap:first-child { border-top: 0; padding-top: 2px; }
+.mb-go { width: 32px; height: 32px; display: grid; place-items: center; border: 0; border-radius: 50%; background: var(--fill-1); color: var(--t2); cursor: pointer; transition: background .2s, color .2s, transform .15s; }
+.mb-go:hover { background: var(--fill-2); color: var(--t1); }
+.mb-go:active { transform: scale(.92); }
+.mb-go .ic { width: 13px; height: 13px; fill: currentColor; stroke: none; }
+.mb-chap.on .mb-go { background: var(--t1); color: var(--ink); }
+.mb-tx { min-width: 0; }
+.mb-tx h3 { margin: 5px 0 6px; font-size: var(--fs-body); font-weight: 600; line-height: 1.3; color: var(--t1); text-wrap: balance; }
+.mb-tx p { margin: 0 0 8px; font-size: var(--fs-body); line-height: 1.5; color: var(--t3); text-wrap: pretty; transition: color .3s; }
+.mb-tx > p:first-child { margin-top: 5px; }
+.mb-chap.on .mb-tx p { color: var(--t1); }
+.mb-refs { display: flex; flex-wrap: wrap; gap: 6px; margin: 2px 0 6px; }
+.mb-refs .link.sm { min-height: 26px; max-width: 100%; }
+.mb-old { display: flex; flex-direction: column; }
+.mb-old button { display: grid; grid-template-columns: minmax(0, 1fr) 16px; align-items: center; column-gap: 10px; padding: 10px 0; border: 0; border-top: 1px solid var(--line); background: none; color: var(--t1); text-align: left; cursor: pointer; }
+.mb-old button:first-child { border-top: 0; }
+.mb-old b { grid-column: 1; font-size: var(--fs-body); font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.mb-old small { grid-column: 1; font-size: var(--fs-cap); color: var(--t3); }
+.mb-old .chev { grid-column: 2; grid-row: 1 / span 2; width: 16px; height: 16px; color: var(--t3); }
+.mb-old button:hover b { text-decoration: underline; text-underline-offset: 3px; }
+.mb-foot { display: flex; flex-direction: column; gap: 4px; }
+/* An unheard edition: the same orange dot as unread news. */
+.chip-play.fresh::after { content: ""; width: 7px; height: 7px; margin-left: 2px; border-radius: 50%; background: var(--orange); }
+/* While an edition is playing, the top bar offers play and pause from every page. */
+#t-brief .ic { fill: currentColor; stroke: none; width: 17px; height: 17px; }
+#t-brief { color: var(--t1); }
+@media (max-width: 420px) { .tools.np #t-motion { display: none; } }
+
 /* Breakpoints. Keep these four queries in sync with mqPhone and mqWide in app/01-helpers.js. */
 
 /* tablets and small laptops */
@@ -693,6 +731,7 @@ q.qt { quotes: "“" "”"; }
       <div><b>Tech Trend Radar</b><small class="upd">Loading…</small></div>
     </div>
     <nav class="tools" aria-label="Tools">
+      <button class="tool" id="t-brief" type="button" aria-label="Pause the Morning Briefing" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pause"/></svg></button>
       <button class="tool" id="t-motion" type="button" aria-label="Pause motion"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mpause"/></svg></button>
       <button class="tool" id="t-list" type="button" aria-label="All trends as a list"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-list"/></svg></button>
       <button class="tool" id="t-search" type="button" aria-label="Search"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-search"/></svg></button>
@@ -1250,7 +1289,7 @@ function fxRings() {
     el.classList.toggle('on', !!n && !RD.box.classList.contains('moving'));
     if (n) el.style.translate = n.sx.toFixed(1) + 'px ' + n.sy.toFixed(1) + 'px';
   };
-  set(RD.fxSel, S.sel || (B.on ? B.focus : null));
+  set(RD.fxSel, S.sel || (B.on ? B.focus : MB.spot));
   set(RD.fxCue, RD.cue);
 }
 function qboxes() {
@@ -1326,7 +1365,7 @@ function placeLabels() {
   for (const n of RD.nodes.values()) {
     const inView = n.sx > 0 && n.sx < W && n.sy > 0 && n.sy < W;
     if (inView) dots.push(n);
-    if (inView && (named(n) || RD.cam.k >= 1.4 || n.id === S.sel || n.id === B.focus || n.id === RD.cue)) vis.push(n);
+    if (inView && (named(n) || RD.cam.k >= 1.4 || n.id === S.sel || n.id === B.focus || n.id === MB.spot || n.id === RD.cue)) vis.push(n);
     else hide(n);
   }
   for (const n of dots) {
@@ -1334,7 +1373,7 @@ function placeLabels() {
   }
   if (base) occ.push(...RD.qBoxes);
   else { const ab = $('#allbtn'), r0 = RD.box.getBoundingClientRect(), r1 = ab.getBoundingClientRect(); if (!ab.hidden && r1.width) occ.push({ x: r1.left - r0.left - 6, y: r1.top - r0.top - 4, w: r1.width + 12, h: r1.height + 8 }); }
-  const rank = n => (n.id === S.sel || n.id === B.focus ? -40 : 0) - weightOf(n.t) * 6 + RO.indexOf(n.t.ring) * 2 - (D.newBy.get(n.id) || D.moved.has(n.id) ? 1 : 0);
+  const rank = n => (n.id === S.sel || n.id === B.focus || n.id === MB.spot ? -40 : 0) - weightOf(n.t) * 6 + RO.indexOf(n.t.ring) * 2 - (D.newBy.get(n.id) || D.moved.has(n.id) ? 1 : 0);
   vis.sort((a, b) => rank(a) - rank(b));
   const room = base ? RD.room : 0;
   const hits = (r, id) => occ.some(o => o.own !== id && o.x < r.x + r.w && r.x < o.x + o.w && o.y < r.y + r.h && r.y < o.y + o.h);
@@ -1415,12 +1454,12 @@ function syncTrails() {
 function paintRadar() {
   syncTrails();
   for (const n of RD.nodes.values()) {
-    const t = n.t, c = D.newBy.get(n.id) || 0, mv = D.moved.get(n.id), sel = S.sel === n.id || (B.on && B.focus === n.id);
+    const t = n.t, c = D.newBy.get(n.id) || 0, mv = D.moved.get(n.id), sel = S.sel === n.id || (B.on && B.focus === n.id) || MB.spot === n.id;
     n.el.classList.toggle('has-new', c > 0);
     n.lbl.classList.toggle('new', c > 0 || !!mv);
     n.el.classList.toggle('sel', sel);
     n.lbl.classList.toggle('sel', sel);
-    const dim = (S.ring && t.ring !== S.ring) || (B.on && B.focus && B.focus !== n.id) || (!B.on && focusDim(n.id));
+    const dim = (S.ring && t.ring !== S.ring) || (B.on && B.focus && B.focus !== n.id) || (MB.spot && MB.spot !== n.id) || (!B.on && !MB.spot && focusDim(n.id));
     n.el.classList.toggle('dim', !!dim);
     n.lbl.classList.toggle('dim', !!dim);
     n.ping.style.visibility = dim ? 'hidden' : '';
@@ -1740,7 +1779,7 @@ RD.box.addEventListener('transitionend', e => { if (e.target === RD.box) snapBox
 const P = { el: $('#panel'), body: $('#p-body'), head: $('#p-head'), q: $('#q'), stack: [{ page: 'home' }] };
 P.body.addEventListener('scroll', () => { P.scrolled = true; }, { passive: true });
 const cur = () => P.stack[P.stack.length - 1];
-const DET = { home: 'mid', trend: 'mid', news: 'full', about: 'full', search: 'full', brief: 'mid', list: 'full' };
+const DET = { home: 'mid', trend: 'mid', news: 'full', about: 'full', search: 'full', brief: 'mid', morning: 'full', list: 'full' };
 // Every page you open is a browser history entry, so Back (browser button, Android gesture, Esc) steps back
 // inside the radar instead of leaving it. Each entry remembers its scroll position.
 function nav(page, arg, mode) {
@@ -1787,6 +1826,7 @@ function afterNav() {
   if (PHONE && open) sheetTo(DET[c.page] || 'mid');
   if (c.page === 'search') setTimeout(() => P.q.focus(), 60);
   if (c.page === 'trend') scheduleMark(c.arg);
+  mbNav(c);
 }
 function openTrend(id, focusPanel) {
   if (!S.byId.has(id)) return;
@@ -1814,6 +1854,7 @@ function renderPanel(anim) {
     case 'list': kids = pageList(); break;
     case 'search': kids = pageSearch(); break;
     case 'brief': kids = pageBrief(); break;
+    case 'morning': kids = pageMorning(); break;
     default: kids = WIDE || PHONE ? pageFeed() : [];
   }
   renderHead(c);
@@ -1830,7 +1871,7 @@ function renderHead(c) {
   if (c.page === 'home') { P.head.hidden = true; return; }
   P.head.hidden = false;
   const t = c.page === 'trend' ? S.byId.get(c.arg) : null;
-  const title = c.page === 'trend' ? (t ? t.short || t.title : '') : { news: 'News', about: 'How it works', search: 'Search', brief: 'News briefing', list: 'All trends' }[c.page] || '';
+  const title = c.page === 'trend' ? (t ? t.short || t.title : '') : { news: 'News', about: 'How it works', search: 'Search', brief: 'Radar tour', morning: 'Morning Briefing', list: 'All trends' }[c.page] || '';
   const kids = [
     h('button', { class: 'iconbtn', type: 'button', 'aria-label': 'Back', onclick: back }, ic('i-back')),
     h('span', { class: 'ht' + (c.page === 'trend' ? ' collapse' : ''), text: title })
@@ -1878,7 +1919,7 @@ function pageTrend(id) {
     momRow(t.id),
     mv ? h('p', { class: 'moved' }, ic(RO.indexOf(mv.ring) < RO.indexOf(mv.from) ? 'i-in' : 'i-outward'), h('span', { text: 'Moved from ' + RINGS[mv.from].label + ' to ' + RINGS[t.ring].label + ', ' + when(mv.at) + '. ' + str(mv.note) })) : null)];
   out.push(section('Latest news', nNew ? nNew + ' new' : items.length ? String(items.length) : '', lensNote,
-    items.length ? h('div', { class: 'feed' }, (all ? items : items.slice(0, 4)).map(n => feedCard(n, { chip: false }))) : h('p', { class: 'muted', text: lens ? 'No story on this trend matches your focus yet.' : 'No news yet. The radar scans every 12 hours.' }),
+    items.length ? h('div', { class: 'feed' }, (all ? items : items.slice(0, 4)).map(n => feedCard(n, { chip: false }))) : h('p', { class: 'muted', text: lens ? 'No story on this trend matches your focus yet.' : 'No news yet. The radar scans every morning.' }),
     items.length > 4 && !all ? h('button', { class: 'link', type: 'button', onclick: () => { S.open.add('all:' + id); renderPanel(false); } }, (items.length - 4) + ' more', ic('i-down')) : null));
   const ex = expertOf(t);
   if (ex.length) out.push(section('What experts say', null, h('ul', { class: 'quotes' }, ex.map(x => h('li', null,
@@ -1986,9 +2027,10 @@ function pageSearch() {
 
 function pageAbout() {
   const m = S.meta || {}, basis = Array.isArray(m.basis) ? m.basis : [];
-  const out = [h('p', { class: 'lead', style: 'margin:0', text: plural(S.trends.length, 'stable megatrend') + ', sorted by how soon management should act. Fresh news is added every 12 hours, from ' + S.sources.length + ' top-tier sources only.' })];
+  const out = [h('p', { class: 'lead', style: 'margin:0', text: plural(S.trends.length, 'stable megatrend') + ', sorted by how soon management should act. Fresh news is added every morning, from ' + S.sources.length + ' top-tier sources only.' })];
+  out.push(section('Morning Briefing', null, h('p', { class: 'muted', text: 'Every morning the scan writes one short edition from the stories it kept: what happened, why it matters, what to watch. Play it like a podcast: the website plays a recording (with lock-screen controls and chapters), elsewhere your device’s own voice reads it. The radar flies to the trend being talked about, and listening counts as reading. Speed and the place you stopped are remembered in this browser.' }), MB.list.length ? h('button', { class: 'link', type: 'button', onclick: () => nav('morning') }, ic('i-play'), 'Open the Morning Briefing') : null));
   out.push(h('button', { class: 'link', type: 'button', onclick: () => { nav('home'); setTimeout(tourStart, 450); } }, ic('i-play'), 'Take the 15-second tour'));
-  out.push(section('How long a rating holds', null, h('p', { class: 'muted', text: 'Each trend\u2019s ring is reviewed every quarter and stays valid until the date on the trend, so trends do not come and go with the news. A move between reviews needs two top-tier sources. News on each trend is added every 12 hours. The ' + S.trends.length + ' trends are defined so they do not overlap: each one says what it covers and what belongs elsewhere.' })));
+  out.push(section('How long a rating holds', null, h('p', { class: 'muted', text: 'Each trend\u2019s ring is reviewed every quarter and stays valid until the date on the trend, so trends do not come and go with the news. A move between reviews needs two top-tier sources. News on each trend is added every morning. The ' + S.trends.length + ' trends are defined so they do not overlap: each one says what it covers and what belongs elsewhere.' })));
   out.push(section('Movements', null, h('p', { class: 'muted', text: 'A small arrow next to a dot means its rating changed in the last 90 days: pointing to the centre, it became more urgent; pointing outward, less urgent. A dashed line shows a move since your last visit.' })));
   out.push(section('The rings', null, h('ul', { class: 'rings' }, RO.map(r => h('li', { class: 'c-' + r }, h('i'), h('b', { text: RINGS[r].label }), h('span', { text: RINGS[r].hint }))))));
   out.push(section('Reading the radar', null, h('ul', { class: 'bul' },
@@ -2009,7 +2051,7 @@ function pageAbout() {
   })));
   if (S.scans.length) out.push(section('Recent scans', null, h('ol', { class: 'scans' }, S.scans.slice(0, 6).map(s => h('li', null, h('time', { text: ts(s.at) ? F.scan.format(new Date(ts(s.at))) : '' }), h('span', { text: s.note }))))));
   out.push(section('Keyboard', null, h('ul', { class: 'keys' },
-    [['⌘K or /', 'Search'], ['L', 'All trends as a list'], ['N', 'News'], ['B', 'News briefing'], ['P', 'Pause or play motion'], ['+ and −', 'Zoom in or out (or scroll, pinch, double-click)'], ['0', 'Show the whole radar'], ['Arrow keys', 'Move between dots, news or trends'], ['Esc', 'Back']].map(([k, l]) => [h('kbd', { text: k }), h('span', { text: l })]))));
+    [['⌘K or /', 'Search'], ['L', 'All trends as a list'], ['N', 'News'], ['B', 'Morning Briefing'], ['Space', 'Play or pause the briefing'], ['P', 'Pause or play motion'], ['+ and −', 'Zoom in or out (or scroll, pinch, double-click)'], ['0', 'Show the whole radar'], ['Arrow keys', 'Move between dots, news or trends'], ['Esc', 'Back']].map(([k, l]) => [h('kbd', { text: k }), h('span', { text: l })]))));
   return out;
 }
 
@@ -2112,9 +2154,11 @@ function feedCount() { const el = $('.feed-left', P.body); if (el) el.textConten
 function pageFeed() {
   const list = feedList(), shown = list.slice(0, FEED.n), nFresh = ranked() ? 0 : list.filter(fresh).length;
   const out = [];
-  // One row: play the one-minute briefing, then the filters. Keeps the first story above the fold on phones.
+  // One row: the Morning Briefing (or, before the first edition, the radar tour), then the filters.
   out.push(h('div', { class: 'chips', role: 'toolbar', 'aria-label': 'Briefing and news filters' },
-    h('button', { class: 'chip chip-play', type: 'button', 'aria-label': 'Play the one-minute news briefing', onclick: () => briefStart() }, ic('i-play'), 'Briefing'),
+    MB.list.length
+      ? h('button', { class: 'chip chip-play' + (mbFresh() ? ' fresh' : ''), type: 'button', 'aria-label': 'Morning Briefing' + (mbFresh() ? ', new edition' : ''), onclick: () => nav('morning') }, ic('i-play'), 'Morning Briefing')
+      : h('button', { class: 'chip chip-play', type: 'button', 'aria-label': 'Play the radar tour of the latest news', onclick: () => briefStart() }, ic('i-play'), 'Briefing'),
     FILTERS.map(([k, l]) => h('button', { class: 'chip', type: 'button', 'aria-pressed': String(FEED.f === k), onclick: () => setFilter(k) }, l)),
     // My focus is not one more filter but a lens over all of them, so it sits apart and shows when it is on.
     h('button', { class: 'chip chip-focus', type: 'button', 'aria-pressed': String(focusActive()), 'aria-expanded': String(FOCUS.edit), 'aria-label': FOCUS.terms.length ? 'My focus: ' + (focusActive() ? 'on' : 'off') : 'Add my focus', onclick: focusToggle }, FOCUS.terms.length ? 'Focus' : '+ Focus')));
@@ -2501,6 +2545,290 @@ const autoCancel = () => { if (!AUTO.off) { AUTO.off = true; clearTimeout(AUTO.t
 ['pointerdown', 'keydown', 'wheel', 'touchstart'].forEach(ev => addEventListener(ev, autoCancel, { capture: true, passive: true }));
 P.body.addEventListener('scroll', () => { if (P.scrolled) autoCancel(); }, { passive: true });
 
+// ---- 13b-morning.js
+/* Morning Briefing: the daily spoken edition (collection briefings/<YYYY-MM-DD>). It plays the MP3 the publish job
+   recorded, or reads the text with the device's own voice when there is no file (inside the Claude artifact, or on a
+   day the recording failed). Chapters follow the radar: the camera flies to the trend being talked about. */
+const MB = { list: [], id: null, i: 0, playing: false, started: false, mode: '', el: null, bad: {}, frac: 0, sent: 0, parts: null, tok: 0, u: null, seek: null, base: null, cam: false, spot: null, rate: +ls.get('mbrate', 1) || 1 };
+const TTS = (() => { try { return typeof SpeechSynthesisUtterance === 'function' && window.speechSynthesis ? window.speechSynthesis : null; } catch (e) { return null; } })();
+const RATES = [1, 1.15, 1.3, 1.5];
+if (TTS) { try { TTS.getVoices(); } catch (e) { /* voices load lazily */ } }
+const mbCur = () => MB.list.find(b => b.id === MB.id) || null;
+const mbMem = () => { const m = ls.get('mb', null); return m && typeof m === 'object' ? m : {}; };
+const mbHeard = id => (Array.isArray(mbMem().done) ? mbMem().done : []).includes(id);
+// Fresh: today's or yesterday's edition that has not been played to the end. Shown as an orange dot, like unread news.
+const mbFresh = () => { const b = MB.list[0]; return !!b && dayDiff(ts(b.id)) <= 1 && !mbHeard(b.id); };
+function mbSave(done) {
+  const b = mbCur();
+  if (!b) return;
+  const d = (Array.isArray(mbMem().done) ? mbMem().done : []).filter(x => x !== b.id);
+  if (done) d.unshift(b.id);
+  ls.set('mb', { id: b.id, i: done ? 0 : MB.i, done: d.slice(0, 14) });
+}
+function setBriefings(docs) {
+  MB.list = docs.map(d => Object.assign({}, d.data(), { id: d.id }))
+    .filter(b => /^\d{4}-\d{2}-\d{2}$/.test(b.id) && Array.isArray(b.segments))
+    .map(b => Object.assign(b, { segments: b.segments.filter(s => s && typeof s === 'object' && str(s.text).trim()) }))
+    .filter(b => b.segments.length)
+    .sort((a, b) => (a.id < b.id ? 1 : -1)).slice(0, 7);
+  if (!MB.started || !mbCur()) {
+    // Resume the newest edition where it was left; a newer edition always starts at the top.
+    const m = mbMem(), top = MB.list[0];
+    MB.id = top ? top.id : null;
+    MB.i = top && m.id === top.id ? clamp(+m.i || 0, 0, top.segments.length - 1) : 0;
+    MB.frac = 0;
+  }
+  paintChrome();
+  if (/^(morning|home)$/.test(cur().page)) renderPanel(false);
+}
+
+/* ---------- sound: the recorded file, else the device's voice ---------- */
+const mbMark = (b, i) => { const m = b.audio && Array.isArray(b.audio.marks) ? b.audio.marks : []; return typeof m[i] === 'number' ? m[i] : 0; };
+function mbFile(b) {
+  const a = b && b.audio;
+  if (!a || typeof a !== 'object' || MB.bad[b.id]) return null;
+  const abs = safeUrl(a.url);
+  if (abs) return abs;
+  const f = str(a.file);
+  return MB.base != null && /^[\w./-]+\.mp3(\?[\w=.-]*)?$/.test(f) && f.indexOf('..') < 0 ? MB.base + f : null;
+}
+// Split into sentences so a pause resumes close to where it stopped (and long texts do not stall the voice).
+// Dates ("28. November") and short abbreviations ("z. B.") do not end a sentence.
+function sentences(text) {
+  const t = str(text).replace(/\s+/g, ' ').trim(), out = [], re = /[.!?…]["”»')]?\s+(?=[A-ZÄÖÜ„“"«(\d])/g;
+  let a = 0, m;
+  while ((m = re.exec(t))) {
+    const end = m.index + m[0].length, before = t.slice(Math.max(a, m.index - 3), m.index);
+    if (t[m.index] === '.' && (/\d$/.test(before) || /(^|\s)[A-Za-zÄÖÜäöü]$/.test(before))) continue;
+    if (end - a < 40) continue;
+    out.push(t.slice(a, end).trim());
+    a = end;
+  }
+  if (a < t.length) out.push(t.slice(a).trim());
+  return out.filter(Boolean);
+}
+function mbVoice(lang) {
+  let vs = [];
+  try { vs = TTS.getVoices() || []; } catch (e) { vs = []; }
+  const want = lang === 'en' ? 'en' : 'de', tag = v => str(v.lang).toLowerCase().replace('_', '-');
+  const score = v => (/natural|neural|premium|enhanced|erweitert|siri/i.test(v.name) ? 8 : 0) + (/online|google/i.test(v.name) ? 2 : 0) + (/^(de-de|en-gb)$/.test(tag(v)) ? 1 : 0) + (v.default ? 1 : 0) - (/compact|espeak/i.test(v.name) ? 4 : 0);
+  return vs.filter(v => tag(v).split('-')[0] === want).sort((a, b) => score(b) - score(a))[0] || null;
+}
+function mbEl() {
+  if (MB.el) return MB.el;
+  const el = MB.el = new Audio();
+  el.preload = 'auto';
+  el.addEventListener('loadedmetadata', () => { if (MB.seek != null) { try { el.currentTime = MB.seek; } catch (e) { /* starts at the top */ } MB.seek = null; } });
+  el.addEventListener('timeupdate', mbTick);
+  el.addEventListener('ended', mbDone);
+  // Paused or resumed from the lock screen, a headset or the car.
+  el.addEventListener('pause', () => { if (MB.mode === 'file' && MB.playing && !el.ended) { MB.playing = false; mbSeg(); } });
+  el.addEventListener('play', () => { if (MB.mode === 'file' && !MB.playing) { MB.playing = true; mbSeg(); } });
+  el.addEventListener('error', () => { const b = mbCur(); if (b && MB.mode === 'file' && el.dataset.id === b.id) mbFail(b); });
+  return el;
+}
+// No recording after all (not published yet, or blocked): read with the device's voice instead, once per edition.
+function mbFail(b) {
+  if (MB.bad[b.id]) return;
+  MB.bad[b.id] = true;
+  try { MB.el.pause(); MB.el.removeAttribute('src'); delete MB.el.dataset.id; } catch (e) { /* nothing loaded */ }
+  if (TTS) { MB.mode = 'voice'; MB.parts = null; MB.sent = 0; MB.playing = true; toast('No recording yet. Reading with this device’s voice.'); mbSpeak(); }
+  else { MB.mode = ''; MB.playing = false; toast('The recording could not be loaded. The full text is below.'); }
+  mbSeg();
+}
+function mbTick() {
+  const b = mbCur(), el = MB.el;
+  if (!b || MB.mode !== 'file' || !el || MB.seek != null || el.dataset.id !== b.id) return;
+  const t = el.currentTime, marks = b.audio && Array.isArray(b.audio.marks) ? b.audio.marks : [], n = b.segments.length;
+  let i = 0;
+  for (let k = 1; k < n; k++) if (typeof marks[k] === 'number' && t >= marks[k] - .05) i = k;
+  const a = mbMark(b, i), z = i + 1 < n && typeof marks[i + 1] === 'number' ? marks[i + 1] : el.duration || +b.audio.seconds || a + 1;
+  MB.frac = clamp((t - a) / Math.max(.5, z - a), 0, 1);
+  if (i !== MB.i) { if (i === MB.i + 1) mbRead(MB.i); MB.i = i; mbSeg(); } else mbFill();
+}
+function mbSpeak() {
+  const b = mbCur(), s = b && b.segments[MB.i];
+  if (!s || !MB.playing || !TTS) return;
+  if (!MB.parts) { MB.parts = sentences(s.say || s.text); MB.sent = 0; }
+  if (MB.sent >= MB.parts.length) {
+    mbRead(MB.i);
+    if (MB.i + 1 >= b.segments.length) { mbDone(); return; }
+    MB.i++; MB.parts = null; MB.frac = 0;
+    mbSeg();
+    mbSpeak();
+    return;
+  }
+  const u = new SpeechSynthesisUtterance(MB.parts[MB.sent]), v = mbVoice(b.lang), tok = ++MB.tok;
+  if (v) u.voice = v;
+  u.lang = v ? v.lang : b.lang === 'en' ? 'en-GB' : 'de-DE';
+  u.rate = MB.rate;
+  u.onend = () => { if (tok !== MB.tok || !MB.playing) return; MB.sent++; MB.frac = MB.sent / MB.parts.length; mbFill(); mbSpeak(); };
+  u.onerror = e => { if (tok !== MB.tok || /interrupted|canceled/.test(str(e && e.error))) return; MB.playing = false; toast('This device could not read aloud. The full text is below.'); mbSeg(); };
+  MB.u = u; // keep a reference: some browsers drop the end event of an utterance that was garbage-collected
+  try { TTS.speak(u); } catch (e) { MB.playing = false; }
+}
+function mbPlay() {
+  const b = mbCur();
+  if (!b) return;
+  if (B.on) briefStop(true);
+  const file = mbFile(b);
+  MB.mode = file ? 'file' : TTS ? 'voice' : '';
+  if (!MB.mode) { toast('This browser cannot read aloud here. The full text is below.'); return; }
+  MB.started = true;
+  MB.playing = true;
+  if (MB.mode === 'file') {
+    const el = mbEl();
+    if (el.dataset.id !== b.id) { el.src = file; el.dataset.id = b.id; MB.seek = mbMark(b, MB.i) || null; }
+    el.playbackRate = MB.rate;
+    const p = el.play();
+    if (p && p.catch) p.catch(e => { if (e && e.name === 'AbortError') return; if (e && e.name === 'NotAllowedError') { MB.playing = false; mbSeg(); return; } mbFail(b); });
+  } else {
+    try { TTS.cancel(); } catch (e) { /* nothing queued */ }
+    setTimeout(mbSpeak, 60); // a cancel right before speak swallows the new utterance on some browsers
+  }
+  mbSeg();
+}
+function mbPause() {
+  if (!MB.playing) return;
+  MB.playing = false;
+  if (MB.mode === 'file' && MB.el) MB.el.pause();
+  else { MB.tok++; try { TTS.cancel(); } catch (e) { /* silent already */ } }
+  mbSeg();
+}
+const mbToggle = () => (MB.playing ? mbPause() : mbPlay());
+function mbGo(i) {
+  const b = mbCur();
+  if (!b) return;
+  MB.i = clamp(i, 0, b.segments.length - 1);
+  MB.frac = 0; MB.parts = null; MB.sent = 0;
+  if (MB.el && MB.el.dataset.id === b.id) { MB.seek = null; try { MB.el.currentTime = mbMark(b, MB.i) + .01; } catch (e) { /* not seekable yet */ } }
+  if (MB.mode === 'voice' && MB.playing) { MB.tok++; try { TTS.cancel(); } catch (e) { /* silent already */ } setTimeout(mbSpeak, 60); }
+  if (!MB.playing) mbPlay(); else mbSeg();
+}
+function mbRate() {
+  MB.rate = RATES[(RATES.indexOf(MB.rate) + 1) % RATES.length] || 1;
+  ls.set('mbrate', MB.rate);
+  if (MB.el) MB.el.playbackRate = MB.rate;
+  if (cur().page === 'morning') renderPanel(false);
+}
+function mbOpen(id) {
+  if (MB.playing) mbPause();
+  MB.id = id; MB.i = 0; MB.frac = 0; MB.parts = null; MB.sent = 0; MB.mode = ''; MB.started = false;
+  if (MB.el) { try { MB.el.removeAttribute('src'); delete MB.el.dataset.id; } catch (e) { /* nothing loaded */ } }
+  paintChrome();
+  P.body.scrollTop = 0;
+  renderPanel(true);
+}
+// Listening counts as reading: the stories of a finished chapter are no longer new.
+function mbRead(i) {
+  const b = mbCur(), s = b && b.segments[i];
+  if (!s || !Array.isArray(s.news)) return;
+  const items = s.news.map(id => S.news.find(n => n.id === id)).filter(Boolean);
+  if (items.length) markNews(items);
+}
+function mbDone() {
+  const b = mbCur();
+  if (!b) return;
+  mbRead(b.segments.length - 1);
+  MB.playing = false;
+  mbSave(true);
+  MB.started = false; MB.i = 0; MB.frac = 0; MB.parts = null; MB.sent = 0;
+  toast('That was your Morning Briefing.');
+  mbSeg();
+}
+function mbFill() {
+  if (cur().page !== 'morning') return;
+  const f = $('.mb-bar .sc i', P.body);
+  if (f) f.style.transform = 'scaleX(' + MB.frac.toFixed(3) + ')';
+}
+// The radar follows the chapter: fly to its trend, light it and dim the rest (only while the briefing page is open).
+function mbLook() {
+  const b = mbCur(), s = b && b.segments[MB.i], on = cur().page === 'morning';
+  const t = on && MB.playing && s && S.byId.has(s.t) ? s.t : null, n = t && RD.nodes.get(t);
+  if (n) { camTo(n.wx * .72, n.wy * .72, PHONE ? 1.55 : 1.6); MB.cam = true; }
+  else if (MB.cam) { camTo(0, 0, 1); MB.cam = false; }
+  if (t !== MB.spot) { MB.spot = t; RD.sig = ''; paintRadar(); }
+}
+function mbSeg() {
+  if (MB.started) mbSave(false);
+  mbLook();
+  mbSession();
+  paintChrome();
+  if (cur().page !== 'morning') return;
+  renderPanel(false);
+  if (MB.playing) requestAnimationFrame(() => {
+    const el = $('.mb-chap.on', P.body), bar = $('.mb-bar', P.body);
+    if (!el) return;
+    const r = el.getBoundingClientRect(), p = P.body.getBoundingClientRect(), top = p.top + (bar ? bar.offsetHeight : 0) + 8;
+    if (r.top < top || r.top > p.bottom - 120) P.body.scrollTo({ top: P.body.scrollTop + r.top - top, behavior: CALM ? 'auto' : 'smooth' });
+  });
+}
+// Lock screen, headset and car controls (recorded file only; the device voice has no media session).
+function mbSession() {
+  const ms = navigator.mediaSession, b = mbCur();
+  if (!ms || !b || MB.mode !== 'file') return;
+  try {
+    if (typeof MediaMetadata === 'function') ms.metadata = new MediaMetadata({ title: str(b.title) || 'Morning Briefing', artist: 'Tech Trend Radar', album: 'Morning Briefing ' + b.id });
+    ms.playbackState = MB.playing ? 'playing' : 'paused';
+    if (!MB.ms) { MB.ms = true; [['play', mbPlay], ['pause', mbPause], ['previoustrack', () => mbGo(MB.i - 1)], ['nexttrack', () => mbGo(MB.i + 1)]].forEach(([k, fn]) => { try { ms.setActionHandler(k, fn); } catch (e) { /* not supported */ } }); }
+  } catch (e) { /* optional */ }
+}
+function mbNav(c) {
+  if (c.page === 'morning') { if (MB.playing) mbLook(); return; }
+  if (MB.cam) { camTo(0, 0, 1); MB.cam = false; }
+  if (MB.spot) { MB.spot = null; RD.sig = ''; paintRadar(); }
+}
+addEventListener('pagehide', () => { try { if (TTS) TTS.cancel(); } catch (e) { /* closing anyway */ } });
+
+/* ---------- the page ---------- */
+const mbDay = b => new Intl.DateTimeFormat(b.lang === 'en' ? 'en-GB' : 'de-DE', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' }).format(new Date(ts(b.id)));
+function mbMinutes(b) {
+  const rec = b.audio && +b.audio.seconds, words = b.segments.reduce((n, s) => n + str(s.say || s.text).split(/\s+/).length, 0);
+  return Math.max(1, Math.round((rec || words / 2.4) / 60));
+}
+function pageMorning() {
+  const b = mbCur();
+  if (!b) return [h('p', { class: 'lead', text: S.ok.news ? 'No Morning Briefing yet.' : 'Loading…' }),
+    h('p', { class: 'muted', text: 'A new edition is written every morning from the stories the scan kept, and read aloud. Until the first one arrives, the radar tour plays the latest news stop by stop.' }),
+    h('button', { class: 'link', type: 'button', onclick: () => briefStart() }, ic('i-play'), 'Start the radar tour')];
+  const n = b.segments.length, file = !!mbFile(b), live = MB.started, old = dayDiff(ts(b.id)), top = MB.list[0] === b;
+  const out = [h('header', { class: 'mb-hero' },
+    h('p', { class: 'kicker', text: mbDay(b) + ' · ' + mbMinutes(b) + ' min' }),
+    h('h2', { class: 'title', id: 'p-title', tabindex: '-1', text: str(b.title) || 'Morning Briefing' }),
+    top && old > 1 ? h('p', { class: 'muted', text: 'This is the latest edition. Today’s has not arrived yet.' }) : null)];
+  out.push(h('div', { class: 'mb-bar' },
+    h('div', { class: 'bseg' }, b.segments.map((s, i) => h('button', { type: 'button', class: i < MB.i ? 'sd' : i === MB.i ? 'sc' : '', 'aria-label': 'Chapter ' + (i + 1) + ' of ' + n + (s.head ? ': ' + s.head : ''), onclick: () => mbGo(i) },
+      h('span', null, h('i', i === MB.i ? { style: 'transform:scaleX(' + MB.frac.toFixed(3) + ')' } : null))))),
+    h('div', { class: 'bctl' },
+      h('button', { class: 'chip mb-rate', type: 'button', 'aria-label': 'Speed: ' + MB.rate + ' times. Tap to change.', onclick: mbRate, text: String(MB.rate).replace('.', ',') + '×' }),
+      h('button', { class: 'iconbtn', type: 'button', 'aria-label': 'Previous chapter', disabled: MB.i === 0, onclick: () => mbGo(MB.i - 1) }, ic('i-back')),
+      h('button', { class: 'primary', type: 'button', 'aria-label': MB.playing ? 'Pause the Morning Briefing' : 'Play the Morning Briefing', onclick: mbToggle }, ic(MB.playing ? 'i-pause' : 'i-play')),
+      h('button', { class: 'iconbtn', type: 'button', 'aria-label': 'Next chapter', disabled: MB.i >= n - 1, onclick: () => mbGo(MB.i + 1) }, ic('i-chev')),
+      h('span', { class: 'mb-time', text: (MB.i + 1) + ' / ' + n })),
+    file ? null : h('p', { class: 'mb-note', text: TTS ? 'Read by this device’s own voice' + (MB.base == null ? '. The website plays the recorded edition.' : ': no recording for this edition yet.') : 'This browser cannot read aloud here. The full text is below.' })));
+  out.push(h('ol', { class: 'mb-list' }, b.segments.map((s, i) => {
+    const t = S.byId.get(s.t), here = live && i === MB.i;
+    const items = (Array.isArray(s.news) ? s.news : []).map(id => S.news.find(x => x.id === id)).filter(x => x && S.byId.has(x.t)).slice(0, 4);
+    return h('li', { class: 'mb-chap' + (here ? ' on' : '') },
+      h('button', { class: 'mb-go', type: 'button', 'aria-label': (here && MB.playing ? 'Pause' : 'Play from here') + (s.head ? ': ' + s.head : ''), onclick: () => (here ? mbToggle() : mbGo(i)) }, ic(here && MB.playing ? 'i-pause' : 'i-play')),
+      h('div', { class: 'mb-tx' },
+        s.head ? h('h3', { text: s.head }) : null,
+        str(s.text).split(/\n{2,}/).map(p => p.trim()).filter(Boolean).map(p => h('p', { text: p })),
+        items.length || t ? h('div', { class: 'mb-refs' },
+          items.map(x => h('button', { class: 'link sm', type: 'button', title: x.title, onclick: () => { S.open.add(x.id); openTrend(x.t); markNews([x]); } }, str(x.src.name) || 'Story', ic('i-chev'))),
+          !items.length && t ? h('button', { class: 'link sm', type: 'button', onclick: () => openTrend(t.id) }, t.short || t.title, ic('i-chev')) : null) : null));
+  })));
+  const rest = MB.list.filter(x => x !== b);
+  if (rest.length) out.push(section('Other editions', null, h('div', { class: 'mb-old' }, rest.map(x => h('button', { type: 'button', onclick: () => mbOpen(x.id) },
+    h('b', { text: str(x.title) || 'Morning Briefing' }), h('small', { text: mbDay(x) + (mbHeard(x.id) ? ' · played' : '') }), ic('i-chev', 'chev'))))));
+  const pod = safeUrl(S.meta && S.meta.podcast);
+  out.push(h('div', { class: 'mb-foot' },
+    pod ? linkOut(pod, 'Podcast feed: follow it in your podcast app') : null,
+    h('button', { class: 'link', type: 'button', onclick: () => briefStart() }, ic('i-play'), 'Radar tour: the latest news stop by stop'),
+    h('p', { class: 'fine', text: 'Written every morning from the stories on this radar. Each chapter links to the stories behind it, and each story to its source.' })));
+  return out;
+}
+
 // ---- 14-dock.js
 /* The floating news bar on the radar (hidden on wide screens), its autoplay and swipe gestures. */
 let dockI = 0;
@@ -2541,7 +2869,7 @@ function renderDock(mode) {
   if (AP.busy || PHONE || WIDE) return;
   if (!S.ok.trends || !S.ok.news || !S.ok.me) { put(el, h('p', { class: 'dk-meta', text: S.problem || 'Loading…' })); return; }
   const list = dockList(), fresh = list.filter(n => n._new).length;
-  if (!list.length) { put(el, h('p', { class: 'dk-meta', text: 'No news yet. The radar scans every 12 hours.' })); return; }
+  if (!list.length) { put(el, h('p', { class: 'dk-meta', text: 'No news yet. The radar scans every morning.' })); return; }
   const at = RD.dockId ? list.findIndex(x => x.id === RD.dockId) : -1;
   dockI = at >= 0 ? at : clamp(dockI, 0, list.length - 1);
   const n = list[dockI], t = S.byId.get(n.t);
@@ -2569,7 +2897,7 @@ function renderDock(mode) {
   put(el, body, h('div', { class: 'dk-ctl' },
     h('button', { class: 'iconbtn', type: 'button', 'aria-label': 'Previous news', disabled: list.length < 2, onclick: () => dockGo(-1) }, ic('i-back')),
     h('button', { class: 'iconbtn', type: 'button', 'aria-label': 'Next news', disabled: list.length < 2, onclick: () => dockGo(1) }, ic('i-chev')),
-    h('button', { class: 'primary', type: 'button', 'aria-label': 'Play the news briefing', onclick: () => briefStart() }, ic('i-play'))), ...kids);
+    h('button', { class: 'primary', type: 'button', 'aria-label': MB.list.length ? 'Open the Morning Briefing' : 'Play the radar tour', onclick: () => (MB.list.length ? nav('morning') : briefStart()) }, ic('i-play'))), ...kids);
   if (keep != null) { const f = keep ? $$('[aria-label]', el).find(x => x.getAttribute('aria-label') === keep) : body; (f || body).focus({ preventScroll: true }); }
   AP.busy = false;
   if (!CALM && mode !== 'quiet') {
@@ -2620,6 +2948,7 @@ $('#t-info').addEventListener('click', () => nav('about'));
 $('#t-list').addEventListener('click', () => nav('list'));
 $('#skip').addEventListener('click', e => { e.preventDefault(); nav('list'); setTimeout(() => { const r = $('.trow', P.body); if (r) r.focus(); }, 80); });
 $('#t-motion').addEventListener('click', () => setMotion(!MO.on));
+$('#t-brief').addEventListener('click', () => mbToggle());
 
 // ---- 15-sheet.js
 /* Phone bottom sheet with three detents (peek, mid, full) and drag handling. */
@@ -2700,16 +3029,23 @@ function sheetTo(name, px) {
 // ---- 16-chrome.js
 /* Top bar, toast, URL hash and keyboard shortcuts. */
 function paintChrome() {
-  const m = S.meta, txt = S.problem ? '' : m && m.lastScan ? 'Updated ' + ago(m.lastScan) : S.ok.trends ? '' : 'Loading…';
+  // One scan a day: after 40 hours without one, say so instead of looking current.
+  const m = S.meta, late = m && ts(m.lastScan) && Date.now() - ts(m.lastScan) > 40 * 36e5;
+  const txt = S.problem ? '' : m && m.lastScan ? (late ? 'Last update ' + ago(m.lastScan) + ', next scan overdue' : 'Updated ' + ago(m.lastScan)) : S.ok.trends ? '' : 'Loading…';
   $$('.upd').forEach(el => { el.textContent = txt; });
   $('#r-sum').textContent = S.trends.length ? RO.map(r => S.trends.filter(t => t.ring === r).length + ' ' + RINGS[r].label.toLowerCase()).join(', ') + '. ' + (D.total ? plural(D.total, 'update') + ' new for you.' : 'Nothing new for you.') : '';
+  const tb = $('#t-brief');
+  tb.hidden = !MB.started;
+  tb.parentNode.classList.toggle('np', MB.started);
+  tb.setAttribute('aria-label', MB.playing ? 'Pause the Morning Briefing' : 'Play the Morning Briefing');
+  $('use', tb).setAttribute('href', MB.playing ? '#i-pause' : '#i-play');
   const tc = $('#t-count'); tc.hidden = !D.total; tc.textContent = D.total > 9 ? '9+' : String(D.total); tc.setAttribute('aria-label', D.total + ' unread');
 }
 let toastT = 0;
 function toast(msg, ms) { const el = $('#toast'); el.textContent = msg; el.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(() => el.classList.remove('on'), ms || 2600); }
 // History: state.ttr is the depth of the panel stack for that entry. Runs inside iframes and sandboxes too;
 // if the History API is unavailable, navigation simply stays inside the page.
-const hashFor = c => (c.page === 'trend' ? '#t-' + c.arg : /^(news|about|list)$/.test(c.page) ? '#' + c.page : '');
+const hashFor = c => (c.page === 'trend' ? '#t-' + c.arg : /^(news|about|list|morning)$/.test(c.page) ? '#' + c.page : '');
 const histDepth = () => { try { return (history.state && history.state.ttr) || 0; } catch (e) { return 0; } };
 let popping = false;
 function histSync(push) {
@@ -2728,7 +3064,7 @@ function readHash() {
   let x = '';
   try { x = decodeURIComponent((location.hash || '').slice(1)); } catch (e) { x = ''; }
   if (x.slice(0, 2) === 't-') return { page: 'trend', arg: x.slice(2) };
-  return /^(news|about|list)$/.test(x) ? { page: x } : null;
+  return /^(news|about|list|morning)$/.test(x) ? { page: x } : null;
 }
 let wanted = readHash();
 function useWanted() {
@@ -2768,12 +3104,16 @@ document.addEventListener('keydown', e => {
     else if (e.key === 'ArrowLeft') { e.preventDefault(); showSlide(B.i - 1); }
     return;
   }
+  if (cur().page === 'morning' && MB.list.length) {
+    if (e.key === ' ' && !(e.target.closest && e.target.closest('button, a'))) { e.preventDefault(); mbToggle(); return; }
+    if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); mbGo(MB.i + (e.key === 'ArrowRight' ? 1 : -1)); return; }
+  }
   const onBlip = e.target.closest && e.target.closest('.blip');
   if (cur().page === 'trend' && !onBlip && (e.key === 'ArrowRight' || e.key === 'ArrowLeft')) { e.preventDefault(); step(e.key === 'ArrowRight' ? 1 : -1); return; }
   if (cur().page === 'home' && !onBlip && (e.key === 'ArrowRight' || e.key === 'ArrowLeft')) { e.preventDefault(); const l = dockList(); if (l.length) dockGo(e.key === 'ArrowRight' ? 1 : -1); return; }
   if (e.key === '/') { e.preventDefault(); focusSearch(); }
   else if ((e.key === 'j' || e.key === 'k') && cur().page === 'home' && (PHONE || WIDE)) { e.preventDefault(); feedStep(e.key === 'j' ? 1 : -1); }
-  else if (e.key === 'b') briefStart();
+  else if (e.key === 'b') { if (MB.list.length) nav('morning'); else briefStart(); }
   else if (e.key === 'n') nav('news');
   else if (e.key === 'l') nav('list');
   else if (e.key === 'p') setMotion(!MO.on);
@@ -2793,7 +3133,7 @@ const tourSteps = () => [
   { sel: '.quad', text: 'The four corners group related trends, from using AI for business to technology still in the lab.' },
   { sel: '.blip.has-new .dot, .blip .dot', text: 'Orange means news you have not opened yet; grey means nothing new. Tap a dot for the trend.' },
   { sel: '.fc', text: 'The latest stories. Tap one for the key points and the source.' },
-  { sel: '.chip-play', text: 'Briefing plays the news in one minute, stop by stop on the radar.' },
+  { sel: '.chip-play', text: 'The Morning Briefing reads you the day\u2019s tech news. The radar follows along.' },
   { sel: '.chip-focus', text: 'Focus: add your industry or priorities, and everything filters to them.' },
   { sel: '#t-info', text: 'Everything else, and this tour again, is under How it works.' }
 ];
@@ -2931,6 +3271,7 @@ async function staticDb() {
   let url = 'radar-data.json';
   try { url = new URLSearchParams(location.search).get('data') || url; } catch (e) { /* default */ }
   const base = url.replace(/[^/]*$/, '');
+  MB.base = base; // recorded briefings sit next to the data file
   let j;
   try { const r = await fetch(url, { cache: 'no-cache' }); if (!r.ok) return null; j = await r.json(); } catch (e) { return null; }
   if (!j || !Array.isArray(j.trends)) return null;
@@ -2945,7 +3286,7 @@ async function staticDb() {
   const month = m => recent.has(m) ? now((j.news || []).filter(n => (n.month || months[0]) === m))
     : () => fetch(base + 'archive/' + m + '.json', { cache: 'no-cache' }).then(r => (r.ok ? r.json() : { news: [] })).then(x => x.news || []);
   return {
-    collection: path => { const f = /^feed\/(\d{4}-\d{2})\/items$/.exec(path); return q(f ? month(f[1]) : now(path === 'trends' ? j.trends : path === 'sources' ? j.sources : path === 'scans' ? j.scans : [])); },
+    collection: path => { const f = /^feed\/(\d{4}-\d{2})\/items$/.exec(path); return q(f ? month(f[1]) : now(path === 'trends' ? j.trends : path === 'sources' ? j.sources : path === 'scans' ? j.scans : path === 'briefings' ? j.briefings : [])); },
     doc: path => ({ onSnapshot(next) { next(path === 'meta/status' ? { exists: true, id: 'status', data: () => meta } : { exists: false, data: () => undefined }); return () => {}; }, get: () => Promise.resolve({ exists: false, data: () => undefined }), set: () => Promise.reject(new Error('read-only')) })
   };
 }
@@ -2966,6 +3307,7 @@ function connect(db, user) {
   }, dead);
   db.doc('meta/status').onSnapshot(d => { S.meta = d.exists ? d.data() : null; watchFeed(); paintChrome(); }, () => watchFeed());
   db.collection('sources').limit(500).onSnapshot(snap => { S.sources = snap.docs.map(d => Object.assign({}, d.data(), { id: d.id })).filter(x => x.on !== false); if (cur().page === 'about') renderPanel(false); }, () => {});
+  db.collection('briefings').orderBy('date', 'desc').limit(7).onSnapshot(snap => setBriefings(snap.docs), () => {});
   db.collection('scans').orderBy('at', 'desc').limit(8).onSnapshot(snap => { S.scans = snap.docs.map(d => d.data()); if (cur().page === 'about') renderPanel(false); }, () => {});
 }
 async function start() {

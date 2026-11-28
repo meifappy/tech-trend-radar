@@ -18,6 +18,7 @@ async function staticDb() {
   let url = 'radar-data.json';
   try { url = new URLSearchParams(location.search).get('data') || url; } catch (e) { /* default */ }
   const base = url.replace(/[^/]*$/, '');
+  MB.base = base; // recorded briefings sit next to the data file
   let j;
   try { const r = await fetch(url, { cache: 'no-cache' }); if (!r.ok) return null; j = await r.json(); } catch (e) { return null; }
   if (!j || !Array.isArray(j.trends)) return null;
@@ -32,7 +33,7 @@ async function staticDb() {
   const month = m => recent.has(m) ? now((j.news || []).filter(n => (n.month || months[0]) === m))
     : () => fetch(base + 'archive/' + m + '.json', { cache: 'no-cache' }).then(r => (r.ok ? r.json() : { news: [] })).then(x => x.news || []);
   return {
-    collection: path => { const f = /^feed\/(\d{4}-\d{2})\/items$/.exec(path); return q(f ? month(f[1]) : now(path === 'trends' ? j.trends : path === 'sources' ? j.sources : path === 'scans' ? j.scans : [])); },
+    collection: path => { const f = /^feed\/(\d{4}-\d{2})\/items$/.exec(path); return q(f ? month(f[1]) : now(path === 'trends' ? j.trends : path === 'sources' ? j.sources : path === 'scans' ? j.scans : path === 'briefings' ? j.briefings : [])); },
     doc: path => ({ onSnapshot(next) { next(path === 'meta/status' ? { exists: true, id: 'status', data: () => meta } : { exists: false, data: () => undefined }); return () => {}; }, get: () => Promise.resolve({ exists: false, data: () => undefined }), set: () => Promise.reject(new Error('read-only')) })
   };
 }
@@ -53,6 +54,7 @@ function connect(db, user) {
   }, dead);
   db.doc('meta/status').onSnapshot(d => { S.meta = d.exists ? d.data() : null; watchFeed(); paintChrome(); }, () => watchFeed());
   db.collection('sources').limit(500).onSnapshot(snap => { S.sources = snap.docs.map(d => Object.assign({}, d.data(), { id: d.id })).filter(x => x.on !== false); if (cur().page === 'about') renderPanel(false); }, () => {});
+  db.collection('briefings').orderBy('date', 'desc').limit(7).onSnapshot(snap => setBriefings(snap.docs), () => {});
   db.collection('scans').orderBy('at', 'desc').limit(8).onSnapshot(snap => { S.scans = snap.docs.map(d => d.data()); if (cur().page === 'about') renderPanel(false); }, () => {});
 }
 async function start() {
