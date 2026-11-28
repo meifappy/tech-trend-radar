@@ -56,8 +56,8 @@ what it owns.
 2. It attaches this repository to its session (`add_repo`), clones it and pushes one small file,
    `data/inbox/<scan-id>.json`, with exactly what it wrote. It runs no code from this repository.
 3. The `publish-data` GitHub Action merges the inbox into `data/export/` (`scripts/merge_inbox.py`), records the
-   briefing as an MP3 with the open-source Piper voice (`scripts/make_audio.py`: no account, no key; chapter marks
-   in `data/audio/`), runs `scripts/build_data.py` and commits `data/export/`, `data/audio/`,
+   briefing as an MP3 (`scripts/make_audio.py`: a hosted Gemini or Azure voice when its key is set as a repository
+   secret, otherwise the open-source Piper voice; see `docs/BRIEFING.md`; chapter marks in `data/audio/`), runs `scripts/build_data.py` and commits `data/export/`, `data/audio/`,
    `public/radar-data.json`, `public/archive/` and `public/briefing/`. Nothing is ever deleted except recordings
    older than 14 editions (their text stays).
 4. Cloudflare redeploys on every push to `main` within a minute or two. No build command is needed.

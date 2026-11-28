@@ -35,11 +35,18 @@ a newspaper's morning letter: one voice, a clear thread, and for every story the
 
 ## Sound
 
-- Website: `scripts/make_audio.py` records each chapter with Piper (`de_DE-thorsten-high`), joins them with
-  0.7 s pauses and stores the chapter start times. `SAY_DE` in that script holds pronunciations ("KI", "CISO",
-  "NVIDIA"); add a word there when the voice misreads it. The page plays the MP3 with chapters, speed, resume
-  and lock-screen controls.
+- Website: `scripts/make_audio.py` records each chapter, joins them with 0.7 s pauses and stores the chapter start
+  times. The page plays the MP3 with chapters, speed, resume and lock-screen controls.
+- Voices, best first. The first one that is configured and reads every chapter is used for the whole edition:
+  1. **Gemini TTS**: repository secret `GEMINI_API_KEY` (a free key from Google AI Studio, no payment details).
+     The free quota is small (about ten requests a day, three a minute); an edition needs one request per chapter,
+     so the script paces itself. Optional repository variables: `GEMINI_VOICE` (default `Charon`), `GEMINI_TTS_MODEL`.
+  2. **Azure AI Speech**: secret `AZURE_SPEECH_KEY` and variable `AZURE_SPEECH_REGION` (for example
+     `germanywestcentral`); free tier of 0.5 million characters a month. Optional `AZURE_VOICE_DE`.
+  3. **Piper** (`de_DE-thorsten-high`): open source, needs nothing; the fallback. `SAY_DE` in the script holds its
+     pronunciations ("KI", "CISO", "NVIDIA").
+  Secrets and variables live under Settings, Secrets and variables, Actions. After adding one, run the
+  `publish-data` workflow by hand (Actions, publish-data, Run workflow) to re-record the newest edition, or wait
+  for the next morning. `data/audio/<date>.json` shows which voice read an edition.
 - Claude artifact, or no recording: the page reads the same text with the device's own voice, sentence by
   sentence, choosing the best German voice the device has.
-- A better voice later: replace `synth_all()` in `scripts/make_audio.py` (for example with a hosted TTS service
-  and a repository secret). Nothing else changes.

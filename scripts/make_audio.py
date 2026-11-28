@@ -5,6 +5,13 @@ The publish-data Action runs this after merging the inbox. It reads each chapter
 neural voice that runs on the build machine: no account, no API key), joins the chapters with short pauses and
 notes where each one starts, so the page can show chapters and jump between them.
 
+Voices, best first; the first one that is configured and works reads the whole edition:
+  1. Gemini TTS    needs GEMINI_API_KEY (free key from Google AI Studio; the free quota is small but enough for
+                   one edition a day). Voice: GEMINI_VOICE (default Charon), model: GEMINI_TTS_MODEL.
+  2. Azure Speech  needs AZURE_SPEECH_KEY and AZURE_SPEECH_REGION (free tier: 0.5 million characters a month).
+                   Voice: AZURE_VOICE_DE (default de-DE-FlorianMultilingualNeural).
+  3. Piper         needs nothing; the fallback when no key is set or a service fails.
+
   python3 scripts/make_audio.py --needed data/export public    prints yes or no: is there an edition to record?
   python3 scripts/make_audio.py data/export public [--voices .voices] [--keep 14]
 
@@ -15,7 +22,7 @@ is skipped. It only reads JSON and writes audio and JSON; it never executes anyt
 
 Needs: pip install piper-tts, and ffmpeg on the PATH. TTS_FAKE=1 writes silence instead of speech (for tests).
 """
-import hashlib, json, os, re, subprocess, sys, glob, wave, urllib.request
+import base64, hashlib, json, os, re, subprocess, sys, glob, time, wave, urllib.request, urllib.error
 from datetime import datetime, timezone
 from email.utils import format_datetime
 from xml.sax.saxutils import escape
@@ -54,6 +61,110 @@ def spoken(text, lang):
     return re.sub(r'\s+', ' ', re.sub(r'\s+([,.!?])', r'\1', t)).strip()
 
 
+def engines():
+    """Voices to try, best first. Hosted voices need a key in the environment (a repository secret)."""
+    if os.environ.get('TTS_FAKE'):
+        return ['fake']
+    out = []
+    if os.environ.get('GEMINI_API_KEY'):
+        out.append('gemini')
+    if os.environ.get('AZURE_SPEECH_KEY') and re.match(r'^[a-z0-9]+$', os.environ.get('AZURE_SPEECH_REGION', '')):
+        out.append('azure')
+    return out + ['piper']
+
+
+def voice_of(engine, lang):
+    if engine == 'gemini':
+        return os.environ.get('GEMINI_VOICE') or 'Charon'
+    if engine == 'azure':
+        return (os.environ.get('AZURE_VOICE_DE') or 'de-DE-FlorianMultilingualNeural') if lang == 'de' else (os.environ.get('AZURE_VOICE_EN') or 'en-GB-RyanNeural')
+    return 'fake' if engine == 'fake' else VOICES[lang]
+
+
+def write_wav(path, pcm, rate):
+    with wave.open(path, 'wb') as wf:
+        wf.setnchannels(1); wf.setsampwidth(2); wf.setframerate(rate)
+        wf.writeframes(pcm)
+
+
+def plausible(pcm, rate, text):
+    """A recording far shorter or longer than the text can be is a cut-off or a runaway: reject it."""
+    secs = len(pcm) / (2.0 * rate)
+    if secs < len(text) / 30.0 or secs > len(text) / 4.0 + 5:
+        raise RuntimeError('implausible length: %.0f s for %d characters' % (secs, len(text)))
+
+
+def post(url, body, headers):
+    req = urllib.request.Request(url, data=body, headers=headers, method='POST')
+    try:
+        with urllib.request.urlopen(req, timeout=240) as r:
+            return r.read()
+    except urllib.error.HTTPError as e:
+        raise RuntimeError('HTTP %d %s' % (e.code, e.read(300).decode('utf-8', 'replace').replace('\n', ' '))) from None
+
+
+def synth_gemini(texts, lang, tmp):
+    """Gemini TTS: one request per chapter, paced for the free tier (3 requests a minute)."""
+    key, voice = os.environ['GEMINI_API_KEY'], voice_of('gemini', lang)
+    models = [m for m in (os.environ.get('GEMINI_TTS_MODEL'), 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-preview-tts') if m]
+    style = ('Lies den folgenden Text ruhig, klar und freundlich vor, wie ein Radiomoderator am Morgen:\n\n' if lang == 'de'
+             else 'Read the following text calmly, clearly and warmly, like a morning radio host:\n\n')
+    paths, model = [], None
+    for i, t in enumerate(texts):
+        body = json.dumps({'contents': [{'parts': [{'text': style + t}]}], 'generationConfig': {
+            'responseModalities': ['AUDIO'], 'speechConfig': {'voiceConfig': {'prebuiltVoiceConfig': {'voiceName': voice}}}}}).encode('utf-8')
+        if i:
+            time.sleep(float(os.environ.get('GEMINI_PAUSE', 21)))
+        last = None
+        for m in ([model] if model else models):
+            for attempt in range(2):
+                try:
+                    raw = post('https://generativelanguage.googleapis.com/v1beta/models/%s:generateContent' % m, body,
+                               {'Content-Type': 'application/json', 'x-goog-api-key': key})
+                    part = next(p['inlineData'] for p in json.loads(raw)['candidates'][0]['content']['parts'] if 'inlineData' in p)
+                    data, mime = base64.b64decode(part['data']), str(part.get('mimeType', ''))
+                    if data[:4] == b'RIFF':
+                        rate, data = int.from_bytes(data[24:28], 'little'), data[data.find(b'data') + 8:]
+                    else:
+                        rate = int((re.search(r'rate=(\d+)', mime) or [0, 24000])[1])
+                    plausible(data, rate, t)
+                    model, last = m, None
+                    break
+                except Exception as err:
+                    last = err
+                    if 'HTTP 404' in str(err) or 'HTTP 400' in str(err):
+                        break                      # unknown model name: try the next one
+                    if attempt == 0:
+                        time.sleep(float(os.environ.get('GEMINI_RETRY', 40)))
+            if last is None:
+                break
+        if last is not None:
+            raise RuntimeError('chapter %d: %s' % (i + 1, last))
+        path = os.path.join(tmp, 'g%02d.wav' % i)
+        write_wav(path, data, rate)
+        paths.append(path)
+    return paths, 'gemini:%s:%s' % (model, voice)
+
+
+def synth_azure(texts, lang, tmp):
+    """Azure AI Speech (neural voices), one request per chapter."""
+    key, region, voice = os.environ['AZURE_SPEECH_KEY'], os.environ['AZURE_SPEECH_REGION'], voice_of('azure', lang)
+    paths = []
+    for i, t in enumerate(texts):
+        ssml = "<speak version='1.0' xml:lang='%s'><voice name='%s'>%s</voice></speak>" % ('de-DE' if lang == 'de' else 'en-GB', escape(voice), escape(t))
+        raw = post('https://%s.tts.speech.microsoft.com/cognitiveservices/v1' % region, ssml.encode('utf-8'),
+                   {'Ocp-Apim-Subscription-Key': key, 'Content-Type': 'application/ssml+xml',
+                    'X-Microsoft-OutputFormat': 'riff-24khz-16bit-mono-pcm', 'User-Agent': 'tech-trend-radar'})
+        if raw[:4] != b'RIFF' or raw.find(b'data') < 0:
+            raise RuntimeError('chapter %d: no audio returned' % (i + 1))
+        rate, pcm = int.from_bytes(raw[24:28], 'little'), raw[raw.find(b'data') + 8:]
+        plausible(pcm, rate, t)
+        path = os.path.join(tmp, 'a%02d.wav' % i)
+        write_wav(path, pcm, rate)
+        paths.append(path)
+    return paths, 'azure:' + voice
+
+
 def load(path):
     with open(path, encoding='utf-8') as fh:
         return json.load(fh)
@@ -73,11 +184,13 @@ def editions(export):
         if not segs:
             continue
         lang = 'en' if doc.get('lang') == 'en' else 'de'
-        texts = [spoken(s.get('say') or s.get('text'), lang) for s in segs]
+        texts = [spoken(s.get('say') or s.get('text'), lang) for s in segs]          # for Piper: spelled out
+        plain = [re.sub(r'\s+', ' ', str(s.get('say') or s.get('text'))).strip() for s in segs]  # for hosted voices
         if sum(len(t) for t in texts) > MAX_CHARS:
             continue
-        digest = hashlib.sha256(json.dumps([lang, VOICES[lang], texts], ensure_ascii=False).encode('utf-8')).hexdigest()[:16]
-        out.append({'day': day, 'doc': doc, 'lang': lang, 'texts': texts, 'hash': digest})
+        first = engines()[0]
+        digest = hashlib.sha256(json.dumps([lang, first, voice_of(first, lang), plain], ensure_ascii=False).encode('utf-8')).hexdigest()[:16]
+        out.append({'day': day, 'doc': doc, 'lang': lang, 'texts': texts, 'plain': plain, 'hash': digest})
     return out
 
 
@@ -142,8 +255,22 @@ def record(e, public, audio, voices):
     import tempfile
     day, lang = e['day'], e['lang']
     with tempfile.TemporaryDirectory() as tmp:
-        model = None if os.environ.get('TTS_FAKE') else ensure_voice(VOICES[lang], voices)
-        parts = synth_all(e['texts'], model, tmp)
+        parts = used = None
+        for eng in engines():       # the first voice that reads every chapter wins; one voice per edition
+            try:
+                if eng == 'gemini':
+                    parts, used = synth_gemini(e['plain'], lang, tmp)
+                elif eng == 'azure':
+                    parts, used = synth_azure(e['plain'], lang, tmp)
+                else:
+                    parts = synth_all(e['texts'], None if eng == 'fake' else ensure_voice(VOICES[lang], voices), tmp)
+                    used = 'piper:' + VOICES[lang] if eng == 'piper' else 'fake'
+                break
+            except Exception as err:
+                parts = None
+                print('::warning::Voice %s could not read %s: %s' % (eng, day, str(err)[:300]))
+        if not parts:
+            raise RuntimeError('no voice could read this edition')
         marks, frames, fmt = [], [], None
         pos = 0.0
         for i, p in enumerate(parts):
@@ -174,12 +301,12 @@ def record(e, public, audio, voices):
         os.replace(mp3 + '.tmp.mp3', mp3)
     os.makedirs(audio, exist_ok=True)
     meta = {'file': 'briefing/%s.mp3?v=%s' % (day, e['hash'][:8]), 'seconds': round(pos, 1), 'bytes': os.path.getsize(mp3),
-            'marks': marks, 'voice': 'fake' if os.environ.get('TTS_FAKE') else VOICES[lang], 'hash': e['hash'],
+            'marks': marks, 'voice': used, 'hash': e['hash'],
             'at': datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')}
     with open(os.path.join(audio, day + '.json'), 'w', encoding='utf-8') as fh:
         json.dump(meta, fh, ensure_ascii=False, indent=2)
         fh.write('\n')
-    print('Recorded %s: %d chapters, %.0f s, %d KB' % (day, len(marks), pos, meta['bytes'] // 1024))
+    print('Recorded %s with %s: %d chapters, %.0f s, %d KB' % (day, used, len(marks), pos, meta['bytes'] // 1024))
 
 
 def prune(public, audio, keep):
