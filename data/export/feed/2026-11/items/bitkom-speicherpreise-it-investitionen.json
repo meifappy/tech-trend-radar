@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-16",
+  "img": "https://www.bitkom.org/sites/main/files/styles/facebook/public/2024-04/adi-goldstein-EUsVwEOsblE-unsplash.jpg?itok=Ye0Nv3Ah",
+  "kind": "report",
+  "lang": "de",
+  "points": [
+    "75% of 603 companies (20+ staff) paid more for IT equipment in the past 12 months; 38% report significant increases.",
+    "Of those affected, 69% keep devices longer, 48% postpone and 42% cut purchases, 23% put projects on hold.",
+    "54% spend more on servers and data-centre services; 90% want to end one-sided chip dependencies."
+  ],
+  "read": "https://www.bitkom.org/Presse/Presseinformation/Steigende-Speicherpreise-treffen-deutschen-Wirtschaft",
+  "score": 74,
+  "seen": "2026-11-17T00:34:14Z",
+  "src": {
+    "name": "Bitkom",
+    "type": "association",
+    "url": "https://www.bitkom.org/Presse/Presseinformation/Steigende-Speicherpreise-treffen-deutschen-Wirtschaft"
+  },
+  "t": "ai-compute",
+  "take": "AI-driven memory demand is now visible in German IT budgets: device lifecycles stretch and projects slip, so 2027 hardware plans need price buffers.",
+  "title": "Bitkom: memory price surge hits 75% of German companies",
+  "via": "search"
+}

@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-16",
+  "kind": "report",
+  "lang": "en",
+  "points": [
+    "exploit_agent framework found on a staging server analysed patches, wrote and ran exploits without humans",
+    "Zero-day exploits rose from 8 a month (2025) to 11 a month in 2026, peaking at 22 in August",
+    "Multi-agent attack frameworks CAIRN and PentAGI observed in real intrusions, incl. US aerospace targets"
+  ],
+  "read": "GTIG AI Threat Tracker report",
+  "score": 79,
+  "seen": "2026-11-18T00:34:40Z",
+  "src": {
+    "name": "Google Threat Intelligence",
+    "type": "vendor",
+    "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold/"
+  },
+  "t": "preemptive-defence",
+  "t2": "agent-security",
+  "take": "Google saw the first fully automated patch-to-exploit framework in the wild and zero-days doubling; patch windows shrink further, so exposure management must run at machine speed.",
+  "title": "Google GTIG: attacker AI agents now run exploits end to end",
+  "via": "watch"
+}

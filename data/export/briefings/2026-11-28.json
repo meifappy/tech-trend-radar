@@ -1,0 +1,62 @@
+{
+  "date": "2026-11-28",
+  "lang": "de",
+  "title": "Kühltruhen, KI-Gateways und ein Stichtag am 2. Dezember",
+  "segments": [
+    {
+      "text": "Guten Morgen. Es ist Samstag, der 28. November, und das ist die erste Ausgabe Ihres Morning Briefings aus dem Tech Trend Radar. Weil der Radar zehn Tage Pause hatte, holen wir heute etwas weiter aus. Drei Themen: Angriffe auf Kühlanlagen im Handel, eine Schwachstelle mitten in der KI-Infrastruktur und ein Stichtag der KI-Verordnung, der schon am Mittwoch fällig wird. Danach kurz notiert, was sonst liegen geblieben ist, und der Blick auf die kommende Woche.",
+      "kind": "intro"
+    },
+    {
+      "text": "Das wichtigste Thema für den Handel zuerst. Das Bundesamt für Sicherheit in der Informationstechnik warnt vor weiteren Sicherheitslücken in Kühlsteuerungen des Herstellers Danfoss, genauer im Modell AK-SM 800A. Das sind die Regler, die in Supermärkten Kühlmöbel und Kühlräume steuern.\n\nDer Hintergrund ist ernst: Im Oktober haben Angreifer solche Steuerungen in zahlreichen französischen Supermärkten manipuliert. Die Geräte liefen mit alter Software, und ihr Wartungszugang war direkt aus dem Internet erreichbar. Anfang November folgte eine zweite Welle mit mehr als 115 Filialen in sechs Ländern, darunter Belgien und die Niederlande.\n\nFür die neuen Lücken kennt das BSI bisher keine Angriffe. Betroffen sind alle Firmware-Stände bis 5.3.2, die Version 5.4.0 ist es nicht. Wer Filialen betreibt, sollte jetzt drei Dinge wissen: welche Steuerungen im Einsatz sind, ob sie aus dem Internet erreichbar sind, und wer die Fernwartung macht. Die Empfehlung des BSI ist schlicht: Geräte vom Internet nehmen, Fernzugriff nur über ein VPN mit zweitem Faktor, und das Update einspielen.",
+      "kind": "story",
+      "head": "Wenn die Kühltruhe gehackt wird",
+      "t": "preemptive-defence",
+      "news": [
+        "bsi-danfoss-ak-sm-800a-zero-days"
+      ]
+    },
+    {
+      "text": "Thema zwei betrifft alle, die KI-Modelle zentral bereitstellen. Die amerikanische Cyberbehörde CISA hat eine Lücke in LiteLLM in ihren Katalog der aktiv ausgenutzten Schwachstellen aufgenommen. LiteLLM ist ein verbreitetes Gateway: Es bündelt Anfragen an Sprachmodelle, verwaltet Schlüssel und zählt Kosten. US-Behörden müssen bis Mittwoch, den 2. Dezember, patchen.\n\nNach Berichten über eine Analyse von Googles Sicherheitsforschern haben Angreifer über die Lücke einfache Zugangsschlüssel in volle Administratorrechte verwandelt. Unter den Zielen waren Finanzdienstleister und Händler.\n\nWarum das mehr ist als ein Patch-Hinweis: Im Gateway laufen alle Modellzugänge, alle Schlüssel und bald auch die Werkzeuge der KI-Agenten zusammen. Microsoft hat auf seiner Hausmesse Ignite gerade angekündigt, die Steuerung solcher Agenten-Werkzeuge unter anderem über LiteLLM anzubieten. Und Google beobachtet inzwischen Angriffswerkzeuge, die Patches selbstständig analysieren und daraus Exploits bauen. Die Frage für Montag lautet also: Wo läuft bei Ihnen LiteLLM, in welcher Version, und wer ist dafür zuständig?",
+      "kind": "story",
+      "head": "Die Schwachstelle sitzt im KI-Gateway",
+      "t": "agent-security",
+      "news": [
+        "cisa-kev-litellm-cve-2026-40217",
+        "gtig-ai-threat-tracker-agentic-threshold",
+        "ms-ignite-2026-agent365-autopilot"
+      ]
+    },
+    {
+      "text": "Thema drei: die KI-Verordnung der EU. Mit dem Digital-Omnibus vom Sommer haben sich die Fristen verschoben, und die nächste fällt auf den kommenden Mittwoch. Ab dem 2. Dezember müssen Anbieter generativer KI-Systeme, die schon vor August auf dem Markt waren, die Kennzeichnungspflichten erfüllen: Was eine KI erzeugt, muss maschinenlesbar als KI-Inhalt markiert sein. Am selben Tag greifen zwei neue Verbote, nämlich für Systeme, die intime Bilder ohne Einwilligung oder Missbrauchsdarstellungen erzeugen.\n\nDie Pflicht trifft die Anbieter, nicht die Anwender. Trotzdem lohnt die Nachfrage beim eigenen Lieferanten: Wer Texte, Bilder oder Videos für Werbung und Kommunikation erzeugen lässt, sollte sich die Kennzeichnung schriftlich bestätigen lassen.\n\nUnd noch ein Termin: Die Kommission hat den Entwurf ihrer Vorlage für die Grundrechte-Folgenabschätzung veröffentlicht. Freiwillige können sie bis zum 4. Dezember an eigenen Systemen testen, Rückmeldungen sind bis Mitte Januar möglich. Die Pflicht selbst gilt für Hochrisiko-Systeme ab Dezember 2027. Wer früh übt, plant gegen ein festes Format.",
+      "kind": "story",
+      "head": "KI-Verordnung: Am 2. Dezember wird es konkret",
+      "t": "ai-governance",
+      "news": [
+        "ai-act-2-dec-2026-labelling-and-bans",
+        "ec-ai-act-fria-template-draft"
+      ]
+    },
+    {
+      "text": "Kurz notiert. Erstens: Die Speicherpreise schlagen in den IT-Budgets durch. Laut Bitkom haben drei von vier Unternehmen in den vergangenen zwölf Monaten mehr für IT-Ausstattung bezahlt, und fast jedes vierte betroffene Unternehmen hat deshalb Projekte auf Eis gelegt. Für die Hardware-Planung 2027 heißt das: Puffer einbauen.\n\nZweitens: Nur elf Prozent der deutschen Unternehmen skalieren KI so wie geplant, sagt eine Umfrage von BearingPoint. Als wichtigsten Erfolgsfaktor nennen die Befragten verlässliche Daten.\n\nDrittens: Der Bundestag hat das Cybersicherheitsgesetz mit aktiver Cyberabwehr beschlossen. Bundeskriminalamt und Bundespolizei dürfen künftig die Infrastruktur von Angreifern stören. Der Bundesrat steht noch aus.",
+      "kind": "short",
+      "head": "Kurz notiert",
+      "news": [
+        "bitkom-speicherpreise-it-investitionen",
+        "bearingpoint-scaling-ai-11pct",
+        "bundestag-cybersicherheitsgesetz-beschlossen"
+      ]
+    },
+    {
+      "text": "Zum Schluss der Blick nach vorn. In den nächsten Tagen kommen die Auswertungen zum Black Friday. Spannend ist weniger der Umsatz als der Weg dorthin: Adobe hat für den gestrigen Tag fast eine Verdopplung der Besuche vorhergesagt, die über KI-Assistenten in amerikanischen Onlineshops landen, und für die gesamte Saison ein Plus von 130 Prozent. Trifft das ein, wird die Frage dringlicher, wie gut das eigene Sortiment für einkaufende KI-Agenten lesbar ist.\n\nUnd merken Sie sich den Mittwoch: Am 2. Dezember fallen die Frist für LiteLLM und der Stichtag der KI-Verordnung zusammen.",
+      "kind": "outlook",
+      "head": "Der Blick nach vorn",
+      "t": "agentic-commerce"
+    },
+    {
+      "text": "Das war Ihr Morning Briefing. Die Quellen zu jedem Kapitel finden Sie direkt darunter im Radar. Morgen früh gibt es die nächste Ausgabe. Ein schönes Wochenende.",
+      "kind": "outro"
+    }
+  ],
+  "at": "2026-11-28T10:45:00Z"
+}

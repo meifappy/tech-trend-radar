@@ -9,14 +9,16 @@
     "MIT Technology Review 10 Breakthrough Technologies 2026",
     "Thoughtworks Technology Radar Vol. 34"
   ],
-  "cadence": "News every 12 hours. Ratings reviewed every quarter.",
-  "lastScan": "2026-10-24T00:34:49Z",
+  "cadence": "News and a spoken Morning Briefing every morning. Ratings reviewed every quarter.",
+  "lastScan": "2026-11-28T10:45:00Z",
   "lastTaxonomyReview": "2026-10-08",
   "lastTrendReview": "2026-10-08T06:00:00Z",
   "months": [
+    "2026-11",
     "2026-10"
   ],
   "nextTaxonomyReview": "After Gartner's 2027 trends on 20 October 2026",
   "sweep": 150,
-  "trendCount": 23
+  "trendCount": 23,
+  "syncedThrough": "2026-10-24T00:34:49Z"
 }

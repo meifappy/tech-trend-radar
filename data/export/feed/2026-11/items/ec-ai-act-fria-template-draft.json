@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-16",
+  "kind": "rule",
+  "lang": "en",
+  "points": [
+    "Draft template and explanatory notice under Article 27(5), built with the EU Fundamental Rights Agency",
+    "Volunteers to test it on own systems by 4 December 2026; public feedback until 15 January 2027",
+    "Final version becomes an automated tool on the AI Act Single Information Platform"
+  ],
+  "read": "European Commission AI Office notice",
+  "score": 80,
+  "seen": "2026-11-18T00:34:40Z",
+  "src": {
+    "name": "European Commission",
+    "type": "public",
+    "url": "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act"
+  },
+  "t": "ai-governance",
+  "take": "Deployers of Annex III high-risk AI get the official FRIA questionnaire to test now; the duty applies from 2 December 2027, so assessments can be planned against a fixed format.",
+  "title": "EU Commission: draft AI Act fundamental-rights impact assessment template",
+  "via": "watch"
+}

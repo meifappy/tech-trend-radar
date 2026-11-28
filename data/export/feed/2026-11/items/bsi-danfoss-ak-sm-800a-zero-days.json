@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-13",
+  "kind": "advisory",
+  "lang": "de",
+  "score": 70,
+  "seen": "2026-11-28T10:45:00Z",
+  "via": "search",
+  "read": "3 min",
+  "src": {
+    "name": "BSI (reported by it-daily)",
+    "type": "media",
+    "url": "https://www.it-daily.net/?p=193874"
+  },
+  "t": "preemptive-defence",
+  "title": "BSI: further zero-days in Danfoss supermarket refrigeration controllers",
+  "take": "Store refrigeration was already manipulated in two attack waves; BSI now warns of more public zero-days. Retailers should take AK-SM 800A units off the internet and update to 5.4.0.",
+  "points": [
+    "Danfoss AK-SM 800A firmware up to 5.3.2 is affected; software package 5.4.0 (November 2026) is not.",
+    "October: controllers manipulated in numerous French supermarkets; early November: more than 115 stores in Belgium, the Netherlands, Sweden, Luxembourg, Ireland and Estonia.",
+    "No known exploitation of the new flaws yet. BSI: no direct internet access, remote maintenance only via VPN with multi-factor authentication."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "at": "2026-11",
+  "kind": "rule",
+  "lang": "en",
+  "score": 72,
+  "seen": "2026-11-28T10:45:00Z",
+  "via": "search",
+  "read": "4 min",
+  "src": {
+    "name": "AKOS (Slovenian regulator)",
+    "type": "public",
+    "url": "https://www.akos-rs.si/en/umetna-inteligenca/explore/frequently-asked-questions-and-answers/digital-omnibus-on-artificial-intelligence"
+  },
+  "t": "ai-governance",
+  "t2": "provenance",
+  "title": "AI Act: generative-AI labelling duty and new bans apply from 2 December",
+  "take": "The next AI Act date after the omnibus: generative systems already on the market must mark their output from 2 December. Deployers should get written confirmation from their vendors now.",
+  "points": [
+    "Providers of generative AI systems placed on the market before 2 August 2026 must meet the Article 50(2) labelling obligations from 2 December 2026.",
+    "New prohibitions apply the same day: AI that generates intimate images without consent, or child sexual abuse material.",
+    "Annex III high-risk obligations apply from 2 December 2027, Annex I from 2 August 2028 (Digital Omnibus on AI, in force since 27 July 2026)."
+  ]
+}

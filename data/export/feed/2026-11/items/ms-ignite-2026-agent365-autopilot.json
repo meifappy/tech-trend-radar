@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-17",
+  "img": "https://news.microsoft.com/events/wp-content/uploads/2026/09/5c5ec71f-d5be-4ab1-8798-372c8d282e3a.jpg",
+  "kind": "announcement",
+  "lang": "en",
+  "points": [
+    "Autopilot: long-running personal agent with own identity, memory and tools, rolling out to Frontier customers",
+    "Agent 365 adds cost management (preview), business analytics and MCP-server governance via Azure AI Gateway and LiteLLM",
+    "Action centre for inactive and ownerless agents in private preview in December; Copilot Code GA planned for December"
+  ],
+  "read": "Microsoft Ignite Book of News",
+  "score": 68,
+  "seen": "2026-11-18T00:34:40Z",
+  "src": {
+    "name": "Microsoft",
+    "type": "vendor",
+    "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/"
+  },
+  "t": "agentic-ai",
+  "take": "Microsoft turns M365 agents into long-running workers with their own IDs and adds cost and risk controls; licence and governance planning for agent fleets becomes a 2027 budget item.",
+  "title": "Microsoft Ignite 2026: Autopilot agents with own identity, Agent 365 governance",
+  "via": "search"
+}

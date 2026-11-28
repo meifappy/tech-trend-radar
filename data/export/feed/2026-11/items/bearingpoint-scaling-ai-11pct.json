@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-12",
+  "kind": "report",
+  "lang": "de",
+  "points": [
+    "Survey of 1,050 executives in 13 countries, August 2026; 58% of German organisations have implemented AI.",
+    "46% in Germany (54% globally) rank trustworthy, high-quality data as the main factor for scaling.",
+    "34% of German firms pilot agentic AI; only 10% scale it enterprise-wide."
+  ],
+  "read": "3 min",
+  "score": 64,
+  "seen": "2026-11-15T00:35:29Z",
+  "src": {
+    "name": "BearingPoint",
+    "type": "consultancy",
+    "url": "https://www.presseportal.de/pm/68073/6388895"
+  },
+  "t": "ai-value",
+  "t2": "ai-ready-data",
+  "take": "Most AI projects in Germany miss their business case at scale, and data quality is named the top success factor. A benchmark for CIOs defending AI budgets.",
+  "title": "BearingPoint: only 11% of German firms scale AI as planned",
+  "via": "search"
+}
