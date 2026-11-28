@@ -90,7 +90,7 @@ function mbFail(b) {
 }
 function mbTick() {
   const b = mbCur(), el = MB.el;
-  if (!b || MB.mode !== 'file' || !el || MB.seek != null || el.dataset.id !== b.id) return;
+  if (!b || MB.mode !== 'file' || !el || MB.seek != null || el.seeking || el.dataset.id !== b.id) return;
   const t = el.currentTime, marks = b.audio && Array.isArray(b.audio.marks) ? b.audio.marks : [], n = b.segments.length;
   let i = 0;
   for (let k = 1; k < n; k++) if (typeof marks[k] === 'number' && t >= marks[k] - .05) i = k;

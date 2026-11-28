@@ -2638,7 +2638,7 @@ function mbFail(b) {
 }
 function mbTick() {
   const b = mbCur(), el = MB.el;
-  if (!b || MB.mode !== 'file' || !el || MB.seek != null || el.dataset.id !== b.id) return;
+  if (!b || MB.mode !== 'file' || !el || MB.seek != null || el.seeking || el.dataset.id !== b.id) return;
   const t = el.currentTime, marks = b.audio && Array.isArray(b.audio.marks) ? b.audio.marks : [], n = b.segments.length;
   let i = 0;
   for (let k = 1; k < n; k++) if (typeof marks[k] === 'number' && t >= marks[k] - .05) i = k;
@@ -3286,13 +3286,14 @@ async function staticDb() {
   const month = m => recent.has(m) ? now((j.news || []).filter(n => (n.month || months[0]) === m))
     : () => fetch(base + 'archive/' + m + '.json', { cache: 'no-cache' }).then(r => (r.ok ? r.json() : { news: [] })).then(x => x.news || []);
   return {
+    lastScan: meta.lastScan,
     collection: path => { const f = /^feed\/(\d{4}-\d{2})\/items$/.exec(path); return q(f ? month(f[1]) : now(path === 'trends' ? j.trends : path === 'sources' ? j.sources : path === 'scans' ? j.scans : path === 'briefings' ? j.briefings : [])); },
     doc: path => ({ onSnapshot(next) { next(path === 'meta/status' ? { exists: true, id: 'status', data: () => meta } : { exists: false, data: () => undefined }); return () => {}; }, get: () => Promise.resolve({ exists: false, data: () => undefined }), set: () => Promise.reject(new Error('read-only')) })
   };
 }
-function connect(db, user) {
+function connect(db, user, meDb) {
   S.db = db;
-  Me.init(db, user).then(() => { S.ok.me = true; refresh(); maybeReveal(); }, () => { S.ok.me = true; refresh(); maybeReveal(); });
+  Me.init(meDb || db, user).then(() => { S.ok.me = true; refresh(); maybeReveal(); }, () => { S.ok.me = true; refresh(); maybeReveal(); });
   const dead = () => fail('The radar data is not available right now. Reload to try again.');
   db.collection('trends').limit(300).onSnapshot(snap => {
     setTrends(snap.docs);
@@ -3325,6 +3326,14 @@ async function start() {
   }
   if (!use) return fail('The radar data could not be loaded. Put radar-data.json next to this page, or open it in the Claude app.');
   const [db, user] = await Promise.all([use('db'), use('user')]);
+  // Inside Claude the page can ship with a data snapshot (radar-data.json among its own files, refreshed by the daily
+  // run). When that snapshot is newer than the live database, show it; reading state still goes to the database.
+  const snap = await staticDb();
+  if (snap) {
+    let live = 0;
+    if (db) { try { const st = await db.doc('meta/status').get(); live = st.exists ? ts(st.data().lastScan) : 0; } catch (e) { live = 0; } }
+    if (ts(snap.lastScan) > live) { connect(snap, user, db); return; }
+  }
   if (!db) return fail('Sign in to Claude to see the radar.');
   connect(db, user);
 }

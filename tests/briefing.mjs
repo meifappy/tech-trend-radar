@@ -17,7 +17,10 @@ const server = createServer(async (req, res) => {
   const path = decodeURIComponent(new URL(req.url, 'http://x').pathname);
   try {
     const body = await readFile(join(root, path === '/' ? 'index.html' : path.replace(/\.\.+/g, '')));
-    res.writeHead(200, { 'content-type': types[extname(path) || '.html'] || 'application/octet-stream', 'accept-ranges': 'bytes' }).end(body);
+    const head = { 'content-type': types[extname(path) || '.html'] || 'application/octet-stream', 'accept-ranges': 'bytes' };
+    const m = /^bytes=(\d+)-(\d*)$/.exec(req.headers.range || ''); // the player seeks with range requests, like on the real host
+    if (m) { const a = +m[1], z = m[2] ? Math.min(+m[2], body.length - 1) : body.length - 1; res.writeHead(206, { ...head, 'content-range': 'bytes ' + a + '-' + z + '/' + body.length }).end(body.subarray(a, z + 1)); return; }
+    res.writeHead(200, head).end(body);
   } catch { res.writeHead(404).end(); }
 }).listen(0);
 const url = 'http://127.0.0.1:' + server.address().port + '/';
