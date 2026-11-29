@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-19",
+  "seen": "2026-11-29T04:16:00Z",
+  "kind": "report",
+  "lang": "de",
+  "title": "DHL: 88% of Black Friday shoppers use or plan to use AI to find the best price",
+  "take": "Price comparison by AI is becoming the normal way into a purchase, and AI users buy more often. Promotions and price data need to be machine-readable and consistent across channels. The release gives no country split.",
+  "points": [
+    "E-Commerce Trends Report 2026: about 29,000 online shoppers and 5,800 e-commerce companies surveyed.",
+    "88% of Black Friday shoppers have used AI for price comparison or plan to; 47% have used AI chats or assistants to find or buy products.",
+    "50% of AI-using shoppers bought on Black Friday against 42% of classic bargain hunters; 77% abandon a purchase if they distrust delivery or returns."
+  ],
+  "read": "3 min",
+  "score": 62,
+  "via": "search",
+  "src": {
+    "name": "DHL Group",
+    "type": "company",
+    "url": "https://group.dhl.com/de/presse/pressemitteilungen/2026/fast-neun-von-zehn-shoppern-nutzen-ki-oder-wollen-sie-nutzen-um-den-besten-preis-zu-finden.html"
+  },
+  "t": "agentic-commerce"
+}

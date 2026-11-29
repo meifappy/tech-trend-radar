@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-22",
+  "seen": "2026-11-29T04:16:00Z",
+  "kind": "announcement",
+  "lang": "en",
+  "title": "Google: Gemini 4 Carbon and Argon API prices reported to double on 1 December",
+  "take": "Introductory prices end on Monday night, according to two trade sources; Google's own price list was not opened in this scan. Check which workloads call these models and re-run the budget, or move suitable ones to a cheaper tier.",
+  "points": [
+    "Standard price from 1 December: $4 input and $20 output per million tokens, up from $2 and $10.",
+    "Batch prices are reported to double as well, from $1 and $5 to $2 and $10.",
+    "For comparison, as reported: Gemini 4 Neon costs $3 and $15, Gemini 4 Hydrogen $1.50 and $7.50."
+  ],
+  "read": "3 min",
+  "score": 67,
+  "via": "search",
+  "src": {
+    "name": "Google (reported by TecAdmin and Capital & Compute)",
+    "type": "media",
+    "url": "https://tecadmin.net/tips/gemini-4-carbon-price-doubles-december-2026/"
+  },
+  "t": "ai-value",
+  "t2": "model-choice"
+}

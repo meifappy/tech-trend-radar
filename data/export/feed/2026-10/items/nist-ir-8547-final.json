@@ -1,0 +1,25 @@
+{
+  "at": "2026-10-27",
+  "hot": true,
+  "img": "https://www.nist.gov/themes/custom/nist_www/img/homepage/nist_mark.png",
+  "kind": "report",
+  "lang": "en",
+  "points": [
+    "NIST IR 8547 finalised on 27 October 2026; the draft dated from November 2024.",
+    "It names the quantum-vulnerable standards and the PQC standards products must adopt.",
+    "Federal high-value systems: key establishment by 2030, signatures by 2031 (EO 14412); overall target 2035."
+  ],
+  "read": "https://csrc.nist.gov/pubs/ir/8547/final",
+  "score": 90,
+  "seen": "2026-10-28T00:34:29Z",
+  "src": {
+    "name": "NIST",
+    "type": "public",
+    "url": "https://www.nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-transition-post-quantum-cryptography"
+  },
+  "t": "quantum-safe",
+  "t2": "cyber-rules",
+  "take": "The US reference roadmap for retiring RSA and elliptic-curve crypto is now final. Vendors and auditors will align product timelines to it; check your crypto inventory against it.",
+  "title": "NIST: final post-quantum transition plan published (IR 8547)",
+  "via": "search"
+}

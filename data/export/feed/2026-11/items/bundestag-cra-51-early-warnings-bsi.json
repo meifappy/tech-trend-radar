@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-25",
+  "seen": "2026-11-29T04:16:00Z",
+  "kind": "report",
+  "lang": "de",
+  "title": "Bundestag: BSI received 51 early warnings in first 8 weeks of CRA reporting",
+  "take": "The first official count shows the Cyber Resilience Act reporting duty is being used. Anyone selling connected products under an own brand needs the 24-hour process in place; buyers can ask suppliers how they report. Figures as reported from the government's answer.",
+  "points": [
+    "51 early warnings between 11 September and 5 November 2026: 34 on actively exploited vulnerabilities, 17 on severe incidents.",
+    "94 follow-up reports came on top; no manufacturers or product classes are named.",
+    "Source is the government's answer to a parliamentary question, paper 21/9292 of 19 November; full CRA application follows on 11 December 2027."
+  ],
+  "read": "4 min",
+  "score": 57,
+  "via": "search",
+  "src": {
+    "name": "Bundestag paper 21/9292 (reported by Netz-Trends)",
+    "type": "media",
+    "url": "https://www.netz-trends.de/cyber-resilience-act-fruehwarnungen-november-2026/"
+  },
+  "t": "cyber-rules"
+}

@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-28",
+  "seen": "2026-11-29T04:16:00Z",
+  "kind": "report",
+  "lang": "en",
+  "title": "Adobe: AI-referred visits to US shops doubled on Black Friday, convert 68% better",
+  "take": "Shoppers arriving from AI assistants are now the best-converting traffic in US e-commerce. Check how well your own range, prices and availability can be read by assistants, and whether analytics can tell this traffic apart.",
+  "points": [
+    "US online spend on Black Friday reached $13.1 billion, up 11.1%, above Adobe's $12.9 billion forecast.",
+    "Visits from AI chat services and AI browsers rose 100% year on year; they converted 68% better than other traffic (38% better in 2025).",
+    "Revenue per AI-referred visit was 126% higher (74% in 2025); Adobe forecasts $15.1 billion for Cyber Monday."
+  ],
+  "read": "4 min",
+  "score": 70,
+  "via": "search",
+  "src": {
+    "name": "Adobe Analytics (reported by CMSWire)",
+    "type": "media",
+    "url": "https://www.cmswire.com/digital-experience/who-won-black-friday-conversions-ai-in-a-landslide/"
+  },
+  "t": "agentic-commerce"
+}

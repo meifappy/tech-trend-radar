@@ -1,0 +1,22 @@
+{
+  "at": "2026-10-26",
+  "kind": "announcement",
+  "lang": "de",
+  "points": [
+    "BND, BfV and MAD to use Google Distributed Cloud air-gapped, data up to 'Geheim'.",
+    "Several components still in BSI approval; planned Q1 2027 start is delayed.",
+    "Insiders estimate at least €500m; no official figure (NDR/WDR reporting)."
+  ],
+  "read": "4 min",
+  "score": 66,
+  "seen": "2026-10-29T00:34:54Z",
+  "src": {
+    "name": "onlinemarktplatz.de (NDR/WDR reporting)",
+    "type": "press",
+    "url": "https://onlinemarktplatz.de/294787/google-cloud-fuer-geheimdienste/"
+  },
+  "t": "sovereign-cloud",
+  "take": "Berlin's spy agencies picking a US hyperscaler's air-gapped stack for classified data reframes the sovereignty debate: control via isolation, not provider origin.",
+  "title": "German intelligence services plan air-gapped Google cloud, start delayed",
+  "via": "search"
+}

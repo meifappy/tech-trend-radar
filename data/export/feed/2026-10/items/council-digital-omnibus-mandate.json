@@ -1,0 +1,24 @@
+{
+  "at": "2026-10-21",
+  "img": "https://www.consilium.europa.eu/media/m1zf2nee/omnibus-digital-pr-21102026.png",
+  "kind": "rule",
+  "lang": "en",
+  "points": [
+    "Council replaces the proposed EU single entry point for incident reports with one national entry point per member state",
+    "Backs a longer GDPR personal-data breach notification deadline and an EU list of high-risk processing",
+    "Adds safeguards and a clarified legal basis for processing personal data to develop and operate AI"
+  ],
+  "read": "2 min",
+  "score": 76,
+  "seen": "2026-10-25T12:34:33Z",
+  "src": {
+    "name": "Council of the EU",
+    "type": "public",
+    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/10/21/digital-rulebook-council-agrees-position-to-simplify-data-protection-privacy-and-cyber-reporting-rules/"
+  },
+  "t": "cyber-rules",
+  "t2": "ai-governance",
+  "take": "Member states agreed their negotiating position on simplifying GDPR, cookie and cyber-reporting rules. Trilogue with Parliament follows; reporting workflows and breach deadlines may change.",
+  "title": "EU Council: Digital Omnibus mandate moves incident reporting to national entry points",
+  "via": "search"
+}

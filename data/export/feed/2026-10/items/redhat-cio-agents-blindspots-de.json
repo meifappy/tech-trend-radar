@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-27",
+  "kind": "report",
+  "lang": "de",
+  "points": [
+    "94% of German CIOs say they run autonomous AI agents in production",
+    "Only 43% know exactly where their data is stored and processed; 33% assess AI vendor risk continuously",
+    "38% have a full view of open-source components including indirect dependencies"
+  ],
+  "read": "Red Hat press release (Censuswide, 1,400 CIOs in 14 countries, Aug-Sep 2026), 27.10.2026",
+  "score": 58,
+  "seen": "2026-10-28T12:51:52Z",
+  "src": {
+    "name": "Red Hat Deutschland",
+    "type": "vendor",
+    "url": "https://pr-com.de/company_news/umfrage-von-red-hat-deckt-blinde-flecken-in-den-software-lieferketten-von-deutschen-unternehmen-auf/"
+  },
+  "t": "ai-governance",
+  "t2": "provenance",
+  "take": "Agents are in production faster than oversight. Fewer than half of German CIOs know where AI data is processed, and a third monitor AI vendors continuously: an audit gap under the AI Act.",
+  "title": "Red Hat survey: German CIOs run agents but miss data flows",
+  "via": "search"
+}

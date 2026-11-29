@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-23",
+  "img": "https://kimi-img.kimi.ai/pub/slides/kimi-fs/managed-assets/9558f8d5-08fc-42de-8e4e-339076e03895.webp",
+  "kind": "announcement",
+  "lang": "en",
+  "points": [
+    "Moonshot claims 65.7% on Terminal-Bench 4.0 vs 66.4% for Claude Opus 5.5 and 58.2% for GPT-6 Astra",
+    "1M-token context; API live, full weights promised by 4 November, licence not yet named",
+    "Claims hallucination rate cut from 23.4% to 8.3% on its own internal benchmark"
+  ],
+  "read": "Kimi blog launch post (undated, assets dated 23 October 2026)",
+  "score": 63,
+  "seen": "2026-10-25T00:34:54Z",
+  "src": {
+    "name": "Moonshot AI (Kimi)",
+    "type": "vendor",
+    "url": "https://www.kimi.ai/blog/kimi-k3-1-pro"
+  },
+  "t": "model-choice",
+  "take": "A Chinese open-weight model now claims near-frontier agent coding scores; weigh licence, export-curb and data-residency questions before piloting it.",
+  "title": "Moonshot: Kimi K3.1 Pro, 3T-class model, weights promised by 4 November",
+  "via": "audio"
+}

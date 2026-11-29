@@ -1,0 +1,24 @@
+{
+  "at": "2026-10-28",
+  "img": "https://mmx.prnewswire.com/media/MS1687397/Dun-and-Bradstreet-Logo.jpg?id=OA3044409&p=facebook",
+  "kind": "report",
+  "lang": "en",
+  "points": [
+    "About 10,000 businesses in 32 countries, quarterly AI Momentum survey",
+    "8% say data is fully ready for AI at scale, 33% mostly, 44% partially",
+    "81% of fully data-ready firms report broad or strong ROI vs 12% of partially ready ones"
+  ],
+  "read": "4 min",
+  "score": 64,
+  "seen": "2026-10-30T00:33:51Z",
+  "src": {
+    "name": "Dun & Bradstreet",
+    "type": "analyst",
+    "url": "https://www.prnewswire.com/news-releases/dun--bradstreet-survey-of-10-000-businesses-finds-ai-returns-stable-for-most-but-data-ready-companies-pull-ahead-on-roi-302922158.html"
+  },
+  "t": "ai-ready-data",
+  "t2": "ai-value",
+  "take": "A 10,000-company survey ties AI returns to data readiness: firms with fully ready data are several times likelier to report broad ROI, a benchmark for data budgets.",
+  "title": "Dun & Bradstreet: only 8% of firms have fully AI-ready data",
+  "via": "search"
+}

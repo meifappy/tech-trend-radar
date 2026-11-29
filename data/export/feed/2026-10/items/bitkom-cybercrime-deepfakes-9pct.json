@@ -1,0 +1,24 @@
+{
+  "at": "2026-10-26",
+  "img": "https://www.bitkom.org/sites/main/files/styles/facebook/public/2026-07/cybercrime-digitale-gewalt-rapha-wilde-6zr8tlmyo4y-unsplash.jpg?itok=KM5IZzSC",
+  "kind": "report",
+  "lang": "de",
+  "points": [
+    "9% deceived by AI-made media in 12 months, up from 3% a year earlier",
+    "64% of internet users hit by cybercrime (61% before); average loss EUR 233",
+    "Representative phone survey of 1,126 people aged 16+, weeks 33-37 of 2026"
+  ],
+  "read": "Bitkom press release with Bitkom Research survey data, 26 October 2026",
+  "score": 64,
+  "seen": "2026-10-27T12:58:23Z",
+  "src": {
+    "name": "Bitkom",
+    "type": "association",
+    "url": "https://www.bitkom.org/Presse/Presseinformation/Cyberkriminelle-taeuschen-haeufiger-mit-Deepfakes"
+  },
+  "t": "provenance",
+  "t2": "preemptive-defence",
+  "take": "Deepfake deception tripled in a year among German users. Expect the same in CEO fraud and helpdesk calls; out-of-band verification for payments and resets is now basic hygiene.",
+  "title": "Bitkom: 9% of German internet users fooled by deepfakes",
+  "via": "watch"
+}

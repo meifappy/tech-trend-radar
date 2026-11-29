@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-28",
+  "kind": "report",
+  "lang": "en",
+  "points": [
+    "Q3 2026 capex (purchases of property and equipment) $51.4bn, up from $24.0bn a year earlier",
+    "Google Cloud revenue $30.7bn, up 103%; operating income $11.1bn",
+    "Free cash flow minus $9.1bn in the quarter; trailing twelve months $19.7bn"
+  ],
+  "read": "Alphabet Q3 2026 earnings release (PDF)",
+  "score": 75,
+  "seen": "2026-10-30T13:00:08Z",
+  "src": {
+    "name": "Alphabet",
+    "type": "vendor",
+    "url": "https://s206.q4cdn.com/479360582/files/doc_news/2026/Oct/28/attachments/2026q3-alphabet-earnings-release.pdf"
+  },
+  "t": "ai-compute",
+  "t2": "ai-value",
+  "take": "Google Cloud doubled revenue, but AI build-out now outruns cash generation. Expect capacity to stay tight and cloud pricing firm into 2027.",
+  "title": "Alphabet: $51.4bn quarterly capex pushes free cash flow negative",
+  "via": "market"
+}

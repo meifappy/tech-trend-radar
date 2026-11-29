@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-26",
+  "img": "https://www.tenable.com/sites/default/files/styles/640x360/public/images/articles/faq-brotli2shell-google-brotli-decoder-cve-2026-111497.png?itok=qmo_GC4L",
+  "kind": "advisory",
+  "lang": "en",
+  "points": [
+    "CVE-2026-111497 rated CVSS 9.2; affects Node.js, Bun, .NET 8-11, Envoy, Istio, Python Brotli and PHP for Windows",
+    "CISA added it to KEV on 27 October with a 10 November remediation date",
+    "Akamai telemetry: 61% of networks run affected Node.js versions; fixed in Node 22.23.4, 24.22.1, 26.12.1"
+  ],
+  "read": "4 min",
+  "score": 70,
+  "seen": "2026-10-30T00:33:51Z",
+  "src": {
+    "name": "Tenable",
+    "type": "analyst",
+    "url": "https://www.tenable.com/blog/brotli2shell-frequently-asked-questions-for-google-brotli-decoder-cve-2026-111497"
+  },
+  "t": "preemptive-defence",
+  "take": "One compression library sits under web runtimes, proxies and HTTP clients; public exploits exist and CISA set a 10 November deadline, so inventory Brotli use now.",
+  "title": "Tenable: Brotli2Shell decoder flaw hits Node.js, .NET, Python, now on KEV",
+  "via": "search"
+}

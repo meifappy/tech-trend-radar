@@ -1,0 +1,24 @@
+{
+  "at": "2026-10-26",
+  "img": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
+  "kind": "announcement",
+  "lang": "en",
+  "points": [
+    "Form S-1 filed with the SEC on 26 October 2026 for Class A common stock",
+    "Planned listing on Nasdaq Global Select Market, ticker ANT",
+    "Share count and price range not yet set; Goldman Sachs and Morgan Stanley named"
+  ],
+  "read": "Anthropic news, 26.10.2026",
+  "score": 65,
+  "seen": "2026-10-28T12:51:52Z",
+  "src": {
+    "name": "Anthropic",
+    "type": "vendor",
+    "url": "https://www.anthropic.com/news/s1-sec"
+  },
+  "t": "model-choice",
+  "t2": "ai-value",
+  "take": "A core model supplier going public means audited financials and disclosed risks. Procurement teams get new data for vendor-stability reviews; watch the prospectus for revenue concentration and compute commitments.",
+  "title": "Anthropic: files S-1 for Nasdaq IPO under ticker ANT",
+  "via": "watch"
+}

@@ -1,0 +1,22 @@
+{
+  "at": "2026-10-22",
+  "kind": "podcast",
+  "lang": "en",
+  "points": [
+    "Modal claims over $1bn annualised run rate and rents capacity from almost 25 clouds",
+    "Shifted from spot and one-year terms to three-plus-year reservations with large upfront payments",
+    "CEO says the current GPU price rise may last 6 to 36 months; suggests 2027 for non-Nvidia accelerators"
+  ],
+  "read": "Latent Space episode page and transcript, 22 October 2026",
+  "score": 63,
+  "seen": "2026-10-25T00:34:54Z",
+  "src": {
+    "name": "Latent Space",
+    "type": "podcast",
+    "url": "https://latent.space/p/modal-d/"
+  },
+  "t": "ai-compute",
+  "take": "A $1bn-run-rate GPU reseller now locks capacity with three-year upfront deals; a signal that compute scarcity will shape 2027 inference budgets.",
+  "title": "Latent Space: Modal CEO on multi-year GPU deals across 25 clouds",
+  "via": "audio"
+}

@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-30",
+  "img": "https://epoch.ai/assets/images/data-insights/biorxiv-llms-vs-ai-tools/t-biorxiv-llm-vs-ai-tools.png",
+  "kind": "report",
+  "lang": "en",
+  "points": [
+    "17% of bioRxiv preprints acknowledge LLM use vs 19% for specialised AI tools such as AlphaFold",
+    "About 4% of September 2026 preprints used LLMs for research or analysis, up from about 1% in January",
+    "All preprints from 2020 to September 2026 were screened by a GPT model, so counts are model-judged"
+  ],
+  "read": "Epoch AI data insight, 30 Oct 2026",
+  "score": 57,
+  "seen": "2026-10-31T00:34:53Z",
+  "src": {
+    "name": "Epoch AI",
+    "type": "research",
+    "url": "https://epoch.ai/data-insights/biorxiv-llms-vs-ai-tools"
+  },
+  "t": "ai-science",
+  "take": "General LLMs are now almost as common as specialised tools like AlphaFold in biology research, a sign that everyday models, not only bespoke science AI, shape R&D work.",
+  "title": "Epoch AI: 17% of biology preprints now acknowledge LLM use",
+  "via": "watch"
+}

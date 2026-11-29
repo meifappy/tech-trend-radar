@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-26",
+  "img": "https://entire.com/blog/the-git-forge-for-agent-human-collaboration/og.jpg?v=13",
+  "kind": "announcement",
+  "lang": "en",
+  "points": [
+    "Trails replace pull requests with eval scores for quality, security and AI slop, gating merges with CI and human approval",
+    "Hosting regions US, EU, Australia and India; can mirror GitHub as source of truth",
+    "Claims 418 pushes per second versus 4.7 for GitHub, by its own open-source benchmark"
+  ],
+  "read": "Entire blog, 26.10.2026",
+  "score": 58,
+  "seen": "2026-10-28T12:51:52Z",
+  "src": {
+    "name": "Entire",
+    "type": "vendor",
+    "url": "https://entire.com/blog/the-git-forge-for-agent-human-collaboration"
+  },
+  "t": "ai-engineering",
+  "take": "Review moves from pull-request diffs to agent-run evals on every push. A signal that code review and source control are being redesigned around agent volume; benchmarks are vendor claims.",
+  "title": "Entire: ex-GitHub CEO launches Git forge built for coding agents",
+  "via": "search"
+}

@@ -1,0 +1,22 @@
+{
+  "at": "2026-10-07",
+  "kind": "report",
+  "lang": "en",
+  "points": [
+    "91% say comprehension and debugging take longer in complex C/C++ codebases",
+    "63% call higher-tier AI models cost-prohibitive for debugging; 82% expect coding-agent costs to rise",
+    "37% use AI for comprehension and debugging only on straightforward codebases"
+  ],
+  "read": "5 min",
+  "score": 67,
+  "seen": "2026-10-25T12:34:33Z",
+  "src": {
+    "name": "Undo / Coleman Parkes",
+    "type": "vendor",
+    "url": "https://undo.io/research-report-2026/"
+  },
+  "t": "ai-engineering",
+  "take": "Survey of 300 engineering leaders at large firms (vendor-sponsored, fieldwork by Coleman Parkes) says comprehension and debugging, not code generation, are now the bottleneck.",
+  "title": "Undo survey: coding agents speed coding, but debugging complex code lags",
+  "via": "search"
+}

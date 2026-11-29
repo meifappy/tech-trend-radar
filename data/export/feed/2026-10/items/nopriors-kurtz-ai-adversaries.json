@@ -1,0 +1,22 @@
+{
+  "at": "2026-10-22",
+  "kind": "podcast",
+  "lang": "en",
+  "points": [
+    "Show notes: adversaries already use AI agents; fastest attacks claimed to unfold in seconds",
+    "CrowdStrike and NVIDIA are building a lab to train security models",
+    "Also covers open- versus closed-weight models for security and lessons from the Hugging Face incident"
+  ],
+  "read": "No Priors episode show notes, 45 min, 22 October 2026",
+  "score": 57,
+  "seen": "2026-10-27T12:58:23Z",
+  "src": {
+    "name": "No Priors",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/the-new-apex-predator-crowdstrike-ceo-george-kurtz-on/id1668002688?i=1000797598841"
+  },
+  "t": "preemptive-defence",
+  "take": "A major security vendor's view that the fastest attacks now unfold in seconds supports machine-speed, automated response over human-paced triage. Vendor claims, not measured data.",
+  "title": "No Priors: CrowdStrike CEO says agents arm low-skill attackers",
+  "via": "audio"
+}

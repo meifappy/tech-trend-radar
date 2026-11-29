@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-26",
+  "kind": "paper",
+  "lang": "en",
+  "points": [
+    "Data: card transactions of 174 million US consumers, 114 billion transactions",
+    "About 2.9% paid for at least one major generative AI service by April 2026, mostly plans of $30 or less a month",
+    "Annual retention 20-45% across major providers, below many other subscriptions"
+  ],
+  "read": "NBER Working Paper 35953, 26.10.2026",
+  "score": 66,
+  "seen": "2026-10-28T12:51:52Z",
+  "src": {
+    "name": "NBER",
+    "type": "paper",
+    "url": "https://www.nber.org/papers/w35953"
+  },
+  "t": "ai-value",
+  "t2": "model-choice",
+  "take": "Card data on 114 billion transactions shows paid AI use is small and loyalty weak. Low retention suggests switching costs between model providers stay low.",
+  "title": "NBER: only 2.9% of US consumers pay for generative AI",
+  "via": "journal"
+}

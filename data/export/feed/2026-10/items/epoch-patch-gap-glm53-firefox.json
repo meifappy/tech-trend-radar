@@ -1,0 +1,25 @@
+{
+  "at": "2026-10-29",
+  "hot": true,
+  "img": "https://epoch.ai/assets/images/posts/2026/open-weight-models-patch-gap/t-open-weight-models-patch-gap.png",
+  "kind": "report",
+  "lang": "en",
+  "points": [
+    "GLM 5.3 built one-click exploits for six Firefox releases (156.0 to 158.0.1) from public information only",
+    "About $1,000 per version at API prices; fastest success took 12 hours; no provider safeguards triggered",
+    "Chrome attempts failed despite about $100,000 spend; Mozilla fixed a related flaw in Firefox 159.0 on 27 October"
+  ],
+  "read": "Epoch AI report, 29 Oct 2026",
+  "score": 85,
+  "seen": "2026-10-31T00:34:53Z",
+  "src": {
+    "name": "Epoch AI",
+    "type": "research",
+    "url": "https://epoch.ai/publications/open-weight-models-patch-gap"
+  },
+  "t": "preemptive-defence",
+  "t2": "model-choice",
+  "take": "A downloadable model turned published Firefox fixes into working exploits for about $1,000 each. Shrink the gap between patch release and deployment, starting with browsers.",
+  "title": "Epoch AI: open model built Firefox exploits from public patches",
+  "via": "watch"
+}

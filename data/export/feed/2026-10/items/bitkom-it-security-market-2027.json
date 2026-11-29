@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-28",
+  "img": "https://www.bitkom.org/sites/main/files/styles/facebook/public/2024-10/shogo-narita-tqxzgJlDbZg-unsplash.jpg?itok=HJVLko1t",
+  "kind": "report",
+  "lang": "de",
+  "points": [
+    "2026 revenue up 11.7% to €14.3bn; 2027 forecast €15.8bn (+10.7%).",
+    "Security software €7.8bn in 2026 (+14.5%), about 55% of the market.",
+    "Data: IDC Worldwide Security Spending Guide, compiled by Bitkom."
+  ],
+  "read": "2 min",
+  "score": 74,
+  "seen": "2026-10-29T00:34:54Z",
+  "src": {
+    "name": "Bitkom",
+    "type": "association",
+    "url": "https://www.bitkom.org/Presse/Presseinformation/IT-Sicherheit-Deutscher-Markt-waechst-zweistellig"
+  },
+  "t": "preemptive-defence",
+  "take": "A hard budget benchmark for German CISOs: security spend grows twice as fast as IT overall, driven by software, while hardware dips after 2026.",
+  "title": "Bitkom/IDC: German IT security market to pass €15bn in 2027",
+  "via": "search"
+}

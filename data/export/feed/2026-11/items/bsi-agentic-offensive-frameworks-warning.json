@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-27",
+  "seen": "2026-11-29T04:16:00Z",
+  "kind": "advisory",
+  "lang": "de",
+  "title": "BSI: freely available AI attack frameworks make multi-stage attacks cheap",
+  "take": "The BSI now treats automated attack kits as a mass phenomenon, not a research topic. Exposure of internet-facing systems and patch speed matter more than before; test the emergency plan rather than only filing it.",
+  "points": [
+    "The BSI examined so-called agentic offensive frameworks on 26 November and names 3 tools: Artex, CAIRN and PentAGI.",
+    "They chain reconnaissance, exploitation, privilege escalation, lateral movement and data theft, and run on open-weight models.",
+    "According to the report, CAIRN was used against hundreds of online shops; the BSI president expects a wave of new attacks."
+  ],
+  "read": "3 min",
+  "score": 66,
+  "via": "search",
+  "src": {
+    "name": "BSI (reported by ad-hoc-news.de)",
+    "type": "media",
+    "url": "https://www.ad-hoc-news.de/wissenschaft/bsi-warnt-vor-ki-frameworks-cyberangriffe-werden-schneller-und-guenstiger/70562325"
+  },
+  "t": "preemptive-defence",
+  "t2": "agent-security"
+}

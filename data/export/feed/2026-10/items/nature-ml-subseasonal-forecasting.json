@@ -1,0 +1,22 @@
+{
+  "at": "2026-10-14",
+  "kind": "paper",
+  "lang": "en",
+  "points": [
+    "Probabilistic bias correction doubles ECMWF AIFS subseasonal skill and improves 91-98% of ECMWF targets",
+    "Severe-flood forecast skill up 86-150%; week-3 extreme-heat skill up 51%",
+    "Won all variables and lead times in ECMWF's 2025 AI Weather Quest against 34 teams"
+  ],
+  "read": "Guan et al., Nature 658, 951-957, published online 14 October 2026 (Microsoft Research co-author)",
+  "score": 61,
+  "seen": "2026-10-25T00:34:54Z",
+  "src": {
+    "name": "Nature",
+    "type": "journal",
+    "url": "https://www.nature.com/articles/s41586-026-11126-x"
+  },
+  "t": "ai-science",
+  "take": "Peer-reviewed proof that cheap ML layers on top of existing physics and AI models give measurable gains, here for floods and heat extremes.",
+  "title": "Nature: machine-learning correction doubles weather forecast skill 3-5 weeks out",
+  "via": "journal"
+}

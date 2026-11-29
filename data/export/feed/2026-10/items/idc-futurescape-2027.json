@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-27",
+  "kind": "report",
+  "lang": "en",
+  "points": [
+    "60% of Global 2000 firms will run most processes AI-first by 2029, up from 13% in 2026.",
+    "By 2028, 75% of G2000 vendor contracts will include liability clauses for agent actions.",
+    "Firms without kill switches for production agents face 25% higher liability premiums by 2028 (forecast)."
+  ],
+  "read": "https://www.idc.com/resource-center/press-releases/idc-futurescape-2027-predicts-60-of-enterprises-will-run-a-majority-of-their-business-processes-ai-first-by-2029-up-from-13-in-2026/",
+  "score": 69,
+  "seen": "2026-10-28T00:34:29Z",
+  "src": {
+    "name": "IDC",
+    "type": "consultancy",
+    "url": "https://www.idc.com/resource-center/press-releases/idc-futurescape-2027-predicts-60-of-enterprises-will-run-a-majority-of-their-business-processes-ai-first-by-2029-up-from-13-in-2026/"
+  },
+  "t": "agentic-ai",
+  "t2": "ai-governance",
+  "take": "IDC expects agent oversight to become a contract and insurance issue: kill switches, liability clauses and decision verification move onto the CIO's 2027-28 agenda.",
+  "title": "IDC FutureScape 2027: 60% of big firms to run AI-first by 2029",
+  "via": "market"
+}

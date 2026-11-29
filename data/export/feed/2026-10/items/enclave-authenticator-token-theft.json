@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-23",
+  "img": "https://www.datocms-assets.com/197073/1792671537-authmaskprev.png?auto=format&fit=max&w=1200",
+  "kind": "advisory",
+  "lang": "en",
+  "points": [
+    "CVE-2026-80097 (CVSS 8.6) affects Authenticator for Android before 6.2606.4246; fixed in September.",
+    "Exposed access and refresh tokens allowed mail, files, Teams chat and passkey create/delete.",
+    "Researchers claim no user interaction was needed; Microsoft says it requires one auth flow."
+  ],
+  "read": "https://enclave.ai/blog/authmask-we-made-microsoft-authenticator-hand-over-tokens",
+  "score": 62,
+  "seen": "2026-10-28T00:34:29Z",
+  "src": {
+    "name": "Enclave",
+    "type": "lab",
+    "url": "https://enclave.ai/blog/authmask-we-made-microsoft-authenticator-hand-over-tokens"
+  },
+  "t": "identity-security",
+  "take": "A permissionless Android app could pull Graph tokens, including passkey management rights, from Authenticator. Enforce the fixed version through mobile device management.",
+  "title": "Enclave: Microsoft Authenticator flaw handed work tokens to any app",
+  "via": "search"
+}

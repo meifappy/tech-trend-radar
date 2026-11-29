@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-12",
+  "seen": "2026-11-29T04:16:00Z",
+  "kind": "report",
+  "lang": "en",
+  "title": "Sonar: 65% of committed code is AI-made, only 39% say they always check it",
+  "take": "Code is produced faster than teams can review it, also in business-critical services. Review capacity and automated checks are becoming the bottleneck to plan for, not the generating tools. Vendor survey; read the direction rather than the decimals.",
+  "points": [
+    "Survey of 1,026 developers and engineering managers: 65% of committed code is AI-generated or strongly AI-assisted, up from 42%.",
+    "The share who fully agree that they always check AI code fell from 48% to 39%; 76% say they generate faster than they can verify.",
+    "76% of teams use AI coding tools for business-critical services (58% a year ago); 43% say the expected return has not arrived."
+  ],
+  "read": "8 min",
+  "score": 67,
+  "via": "search",
+  "src": {
+    "name": "Sonar",
+    "type": "vendor",
+    "url": "https://www.sonarsource.com/blog/state-of-code-developer-survey-report-2027/"
+  },
+  "t": "ai-engineering"
+}

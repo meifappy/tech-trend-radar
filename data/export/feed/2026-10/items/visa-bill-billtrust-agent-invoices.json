@@ -1,0 +1,22 @@
+{
+  "at": "2026-10-20",
+  "kind": "announcement",
+  "lang": "en",
+  "points": [
+    "BILL's payment agent pays only invoices the buyer already approved, via tokenised Visa cards",
+    "Visa Trusted Agent Protocol authenticates the agent to Billtrust portals without shared logins or CAPTCHAs",
+    "Pilot is live; Billtrust serves over 20 million buyers, BILL nearly 500,000 businesses"
+  ],
+  "read": "Visa press release, 20 October 2026",
+  "score": 60,
+  "seen": "2026-10-25T00:34:54Z",
+  "src": {
+    "name": "Visa",
+    "type": "vendor",
+    "url": "https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.22856.html"
+  },
+  "t": "agentic-commerce",
+  "take": "Agent payments are reaching accounts payable, not just shopping carts. Finance and IT should decide how approved agents may pay suppliers.",
+  "title": "Visa, BILL, Billtrust: first live AI-agent invoice payments between platforms",
+  "via": "search"
+}

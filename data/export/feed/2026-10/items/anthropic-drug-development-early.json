@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-27",
+  "img": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6a50f5ba4c0931f8d2c411f26d860955c1efeae7-1200x630.jpg",
+  "kind": "report",
+  "lang": "en",
+  "points": [
+    "BigHat: ~1,010 variants tested in 10 weeks; best bound over 10x more tightly.",
+    "Enveda: Claude found all 11 human-found issues in 1,061 pages, plus 7 missed.",
+    "Mithril: muscular dystrophy candidate could enter human trials late 2028 at earliest."
+  ],
+  "read": "10 min",
+  "score": 58,
+  "seen": "2026-10-29T00:34:54Z",
+  "src": {
+    "name": "Anthropic",
+    "type": "vendor",
+    "url": "https://www.anthropic.com/research/early-progress-drug-development"
+  },
+  "t": "ai-science",
+  "take": "Vendor-reported but concrete: lab-tested gains and big cuts in regulatory paperwork time. Still preclinical; treat as claims until partners publish.",
+  "title": "Anthropic: early lab results from six Claude drug-discovery partnerships",
+  "via": "search"
+}

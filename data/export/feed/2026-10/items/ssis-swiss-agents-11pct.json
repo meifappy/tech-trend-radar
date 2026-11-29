@@ -1,0 +1,22 @@
+{
+  "at": "2026-10-27",
+  "kind": "report",
+  "lang": "de",
+  "points": [
+    "Over 88% of Swiss software companies use AI in development (up to 115 responses per question)",
+    "Pair programming with AI is the top model at 38%; spec-driven development 27%",
+    "Multi-agent orchestration 11.8%; no firm uses fully AI-driven 'dark factory' development"
+  ],
+  "read": "3 min",
+  "score": 56,
+  "seen": "2026-10-29T12:45:54Z",
+  "src": {
+    "name": "Netzwoche (Swiss Software Industry Survey, Uni Bern/Swico)",
+    "type": "press",
+    "url": "https://www.netzwoche.ch/news/2026-10-27/schweizer-software-entsteht-mit-ki-hilfe-aber-nur-selten-im-agenten-orchester"
+  },
+  "t": "ai-engineering",
+  "take": "A neighbouring DACH benchmark: AI coding is near universal, but multi-agent orchestration stays rare and fully autonomous development is absent.",
+  "title": "Uni Bern survey: 88% of Swiss software firms code with AI, few use agents",
+  "via": "search"
+}

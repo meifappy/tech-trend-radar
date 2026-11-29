@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-28",
+  "img": "https://ml.globenewswire.com/Resource/Download/34e2cafe-b95b-4423-8043-79723c9edd19",
+  "kind": "announcement",
+  "lang": "de",
+  "points": [
+    "Nature paper 'A Single-Molecule Spin-Photon Interface' (doi 10.1038/s41586-026-11147-6)",
+    "Operates at 2-4 K and claims tolerance to up to 70% photon loss",
+    "Photonic prototype chips with HyperLight claimed for Q4 2026; 1,000 logical qubits by 2030 is a roadmap claim"
+  ],
+  "read": "3 min",
+  "score": 58,
+  "seen": "2026-10-30T00:33:51Z",
+  "src": {
+    "name": "NVision Quantum Technologies",
+    "type": "vendor",
+    "url": "https://www.globenewswire.com/news-release/2026/10/28/3390557/0/en/nvision-unveils-first-manufacturable-molecular-qubit-breakthrough-validated-in-peer-reviewed-nature-paper.html"
+  },
+  "t": "quantum",
+  "take": "A German startup's peer-reviewed molecule-based qubit works at 2-4 kelvin; its manufacturability and chip roadmap are company claims, a horizon signal for quantum hardware.",
+  "title": "NVision (Ulm): molecular spin-photon qubit interface shown in Nature",
+  "via": "search"
+}

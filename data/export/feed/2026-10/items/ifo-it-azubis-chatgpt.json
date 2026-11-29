@@ -1,0 +1,22 @@
+{
+  "at": "2026-10-29",
+  "kind": "report",
+  "lang": "de",
+  "points": [
+    "673 final-year IT apprentices at 12 vocational schools, randomly split with and without ChatGPT Pro",
+    "University-level tasks: about 70% of points with AI versus 41% without",
+    "84% already use AI at school, only 16% say they are taught to use it properly"
+  ],
+  "read": "3 min",
+  "score": 85,
+  "seen": "2026-10-29T12:45:54Z",
+  "src": {
+    "name": "ifo Institut",
+    "type": "public",
+    "url": "https://www.ifo.de/pressemitteilung/2026-10-29/it-azubis-koennen-mit-ki-aufgaben-auf-hochschulniveau-loesen"
+  },
+  "t": "ai-skills",
+  "take": "A randomised field experiment shows AI lets junior IT staff take on engineer-level work, but vocational schools barely teach its use. Relevant for hiring and training plans.",
+  "title": "ifo: IT apprentices with ChatGPT solve university-level tasks",
+  "via": "watch"
+}

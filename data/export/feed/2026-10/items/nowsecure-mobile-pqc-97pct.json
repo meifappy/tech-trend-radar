@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-20",
+  "img": "https://www.nowsecure.com/wp-content/uploads/2026/10/BLOG-Oct-20-PQC-blog-feat.-image.png",
+  "kind": "report",
+  "lang": "en",
+  "points": [
+    "136,711 iOS and Android apps tested in the 90 days to 5 October 2026",
+    "96.9% had no detectable PQC code; 4,241 apps (3.1%) did",
+    "More than 3,100 apps still use broken ciphers such as DES and RC4"
+  ],
+  "read": "4 min",
+  "score": 55,
+  "seen": "2026-10-25T12:34:33Z",
+  "src": {
+    "name": "NowSecure",
+    "type": "vendor",
+    "url": "https://www.nowsecure.com/blog/2026/10/20/97-of-mobile-apps-show-no-post-quantum-cryptography-start-your-inventory-now/"
+  },
+  "t": "quantum-safe",
+  "take": "Vendor scan data shows PQC has barely reached mobile apps; crypto arrives via third-party SDKs that inventories miss. Useful baseline for crypto-inventory planning.",
+  "title": "NowSecure: 97% of 136,711 mobile apps show no post-quantum crypto",
+  "via": "search"
+}

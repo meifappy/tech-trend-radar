@@ -1,0 +1,7 @@
+{
+  "at": "2026-11-29T04:16:00Z",
+  "news": 7,
+  "note": "Daily run. 11 candidates found, 7 kept (search 7; 4 German, 3 English; 1 primary document, the BSI Drupal warning). Dropped below 55: Reuters analysis of Europe's cloud sovereignty push (52), Workday EU sovereign entity (49); dropped as too old: Deloitte agentic commerce survey (July), Computerwoche on NIS2 registration (August); two German Black Friday pages turned out to be from 2025. Watch list: none of the 13 newsroom pages tried (BSI press, BMDS, Bundesnetzagentur, ENISA, EU Commission, NCSC, CISA, NIST, ZEW, a16z, AAIF, acatech, Accenture) could be opened this run: the page reader only accepted addresses that came out of a search, so the sweep cursor stays at 150 and the tier-1 bodies were covered through searches only. Not opened at the primary source and named as reported: Adobe holiday report (CMSWire), BSI statement on attack frameworks (ad-hoc-news.de), Bundestag paper 21/9292 (Netz-Trends), Google's price list (TecAdmin, Capital & Compute). No podcast or video this run. Trend searches: agentic commerce, sovereign cloud, identity security, AI value and model strategy, platform engineering, AI-native development; nothing usable for identity security and platform engineering. Backfill: 40 stories from 25 to 31 October added from the database. Morning Briefing written (7 chapters).",
+  "push": "ok",
+  "trendsChanged": []
+}

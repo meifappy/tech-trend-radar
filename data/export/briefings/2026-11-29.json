@@ -1,0 +1,60 @@
+{
+  "date": "2026-11-29",
+  "lang": "de",
+  "title": "Maschinen kaufen ein, Maschinen greifen an",
+  "segments": [
+    {
+      "text": "Guten Morgen. Es ist Sonntag, der 29. November, der erste Advent. Der rote Faden heute: Software handelt immer öfter selbst. Sie kauft ein, sie greift an, und sie schreibt Programme. Drei Themen: die erste Bilanz des Black Friday, zwei Warnungen des Bundesamts für Sicherheit in der Informationstechnik und ein Preissprung bei KI-Modellen, der schon am Dienstag greifen soll. Danach kurz notiert und der Blick auf die neue Woche.",
+      "kind": "intro"
+    },
+    {
+      "text": "Gestern haben wir an dieser Stelle auf die Zahlen gewartet, jetzt sind sie da. Nach den Daten von Adobe, über die das Fachportal CMSWire berichtet, haben amerikanische Verbraucher am Black Friday gut dreizehn Milliarden Dollar online ausgegeben. Das sind elf Prozent mehr als im Vorjahr.\n\nSpannender ist der Weg in den Shop. Die Besuche, die über KI-Assistenten kamen, haben sich verdoppelt. Und diese Besucher kaufen: Sie schließen um 68 Prozent häufiger ab als Besucher aus anderen Quellen. Vor einem Jahr lag der Vorsprung bei 38 Prozent. Auch der Umsatz pro Besuch liegt mehr als doppelt so hoch.\n\nDazu passt eine Umfrage von DHL unter rund 29.000 Onlinekäufern. Fast neun von zehn Black-Friday-Käufern nutzen KI für den Preisvergleich oder haben es vor. Fast die Hälfte hat schon einmal per KI-Chat nach Produkten gesucht oder gekauft.\n\nDas sind vor allem amerikanische Zahlen, und es geht nicht um Lebensmittel. Die Richtung ist trotzdem klar. Zu prüfen ist zweierlei: Können Assistenten Sortiment, Preise und Verfügbarkeit sauber lesen? Und erkennt die eigene Webanalyse diesen Verkehr überhaupt?",
+      "kind": "story",
+      "head": "Black Friday: Der Assistent bringt die besten Kunden",
+      "t": "agentic-commerce",
+      "news": [
+        "adobe-black-friday-2026-ai-traffic-doubles",
+        "dhl-ecommerce-trends-2026-ai-price-search"
+      ]
+    },
+    {
+      "text": "Thema zwei: zwei Meldungen des BSI, die zusammengehören. Die erste ist grundsätzlich. Nach einem Bericht von ad-hoc-news hat das Amt frei verfügbare Angriffsbaukästen untersucht. Drei nennt es beim Namen: Artex, CAIRN und PentAGI. Diese Werkzeuge steuern mehrere KI-Agenten und führen einen Angriff über alle Stufen, vom Auskundschaften bis zum Datenabfluss. Teure Spitzenmodelle brauchen sie nicht, offene Modelle genügen. Laut dem Bericht wurde CAIRN bereits gegen Hunderte Onlineshops eingesetzt, und die Präsidentin des BSI rechnet mit einer Welle neuer Angriffe.\n\nDie zweite Meldung zeigt, wie eng es wird. Das BSI warnt vor Angriffen auf Webseiten mit dem Redaktionssystem Drupal. Eine Lücke im Installationsprogramm wurde schon einen Tag nach dem Erscheinen der Korrektur ausgenutzt. Inzwischen ist eine zweite Lücke bekannt, auch sie wird angegriffen. Wer nur das Update der Vorwoche eingespielt, den Installer aber erreichbar gelassen hat, blieb verwundbar und ist möglicherweise schon kompromittiert.\n\nZu klären ist deshalb: Welche Webseiten laufen auf Drupal, auch Kampagnenseiten bei Agenturen? Ist der Installer gesperrt? Und wer sucht nach Spuren eines Einbruchs?",
+      "kind": "story",
+      "head": "BSI: Angriffe aus dem Baukasten",
+      "t": "preemptive-defence",
+      "news": [
+        "bsi-agentic-offensive-frameworks-warning",
+        "bsi-drupal-installer-flaws-exploited"
+      ]
+    },
+    {
+      "text": "Thema drei betrifft das Budget. Nach übereinstimmenden Berichten zweier Fachseiten enden bei Google am Montagabend die Einführungspreise für zwei Modelle der Reihe Gemini 4, nämlich Carbon und Argon. Ab Dienstag, dem 1. Dezember, soll sich der Preis verdoppeln: von zwei auf vier Dollar je Million Eingabe-Token und von zehn auf zwanzig Dollar für die Ausgabe. Für die Stapelverarbeitung gilt den Berichten zufolge dasselbe. Googles eigene Preisliste konnten wir heute nicht öffnen, die Angabe steht also unter Vorbehalt.\n\nDer Punkt dahinter ist größer als ein Modell. Einführungspreise sind Lockangebote, und wer seine Planung darauf baut, plant zu niedrig. Zu prüfen ist morgen: Welche Anwendungen rufen diese beiden Modelle auf, und was kostet der Dezember zum neuen Preis? Wo eine kleinere Modellstufe genügt, lohnt der Wechsel. Den Berichten zufolge liegt die neuere Stufe Neon bei drei und fünfzehn Dollar.",
+      "kind": "story",
+      "head": "Am Dienstag wird Gemini teurer",
+      "t": "ai-value",
+      "news": [
+        "google-gemini-4-carbon-argon-price-doubles-1-dec"
+      ]
+    },
+    {
+      "text": "Kurz notiert. Erstens: Die Meldepflicht aus dem Cyber Resilience Act wird genutzt. In den ersten acht Wochen sind beim BSI 51 Frühwarnungen eingegangen, 34 zu aktiv ausgenutzten Schwachstellen und 17 zu schweren Vorfällen. Das berichtet Netz-Trends aus einer Antwort der Bundesregierung. Wer vernetzte Produkte unter eigener Marke verkauft, braucht den Meldeweg binnen 24 Stunden.\n\nZweitens: Programmcode entsteht schneller, als er geprüft wird. In einer Umfrage des Anbieters Sonar unter gut tausend Entwicklern stammen 65 Prozent des eingecheckten Codes ganz oder weitgehend von KI. Vor einem Jahr waren es 42 Prozent. Nur noch 39 Prozent sagen uneingeschränkt, dass sie solchen Code immer prüfen. Es ist die Umfrage eines Herstellers, die Richtung ist aber deutlich.",
+      "kind": "short",
+      "head": "Kurz notiert",
+      "news": [
+        "bundestag-cra-51-early-warnings-bsi",
+        "sonar-state-of-code-2027-verification-gap"
+      ]
+    },
+    {
+      "text": "Der Blick nach vorn. Morgen ist Cyber Monday. Adobe sagt dafür einen Rekord von gut fünfzehn Milliarden Dollar im amerikanischen Onlinehandel voraus. Das ist eine Prognose, die Auswertung steht noch aus.\n\nUnd die Woche hat drei Termine. Am Dienstag der mögliche Preissprung bei Gemini. Am Mittwoch, dem 2. Dezember, die Patch-Frist der amerikanischen Behörden für LiteLLM und die neuen Kennzeichnungspflichten der KI-Verordnung. Und bis Freitag, den 4. Dezember, können Freiwillige die Vorlage der Kommission zur Grundrechte-Folgenabschätzung testen.",
+      "kind": "outlook",
+      "head": "Der Blick nach vorn",
+      "t": "ai-governance"
+    },
+    {
+      "text": "Das war Ihr Morning Briefing. Die Quellen zu jedem Kapitel finden Sie direkt darunter im Radar. Morgen früh geht es weiter. Einen schönen ersten Advent.",
+      "kind": "outro"
+    }
+  ],
+  "at": "2026-11-29T04:16:00Z"
+}

@@ -1,0 +1,22 @@
+{
+  "at": "2026-10-26",
+  "kind": "announcement",
+  "lang": "en",
+  "points": [
+    "API price $1 per million input tokens, $5 per million output tokens",
+    "OpenAI claims Terminal-Bench 4.0 rises to 50.3% from 21.5% for GPT-5.6 Terra",
+    "Available in ChatGPT Work, Codex and the API as gpt-6.1-terra"
+  ],
+  "read": "2 min",
+  "score": 63,
+  "seen": "2026-10-29T12:45:54Z",
+  "src": {
+    "name": "OpenAI",
+    "type": "vendor",
+    "url": "https://developers.openai.com/api/docs/models"
+  },
+  "t": "model-choice",
+  "take": "A cheaper mid-tier model aimed at agents that operate software; worth re-benchmarking routing and cost plans. Benchmark gains are OpenAI's own claims.",
+  "title": "OpenAI: GPT-6.1 Terra halves price for computer-use workloads",
+  "via": "search"
+}

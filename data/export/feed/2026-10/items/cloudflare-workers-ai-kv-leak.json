@@ -1,0 +1,24 @@
+{
+  "at": "2026-10-26",
+  "img": "https://blog.cloudflare.com/_emdash/api/media/file/01M5X2YJT16K16BFFJGEMCAXRS.01M5X2YM62P3YQRBGRP96FS4P6.png",
+  "kind": "advisory",
+  "lang": "en",
+  "points": [
+    "155 GLM-5.3 responses held other customers' data, 27 Aug to 9 Sep 2026.",
+    "Cause: KV pool of 681,280 tokens vs 1,048,576 context plus an SGLang abort bug.",
+    "Fix in SGLang v0.5.20-0.5.22; Cloudflare recommends v0.5.22 or later."
+  ],
+  "read": "8 min",
+  "score": 75,
+  "seen": "2026-10-29T00:34:54Z",
+  "src": {
+    "name": "Cloudflare",
+    "type": "vendor",
+    "url": "https://blog.cloudflare.com/kv-cache-exposure-remediation/"
+  },
+  "t": "confidential-computing",
+  "t2": "agent-security",
+  "take": "Shared inference can mix tenants' data through serving-engine bugs. Ask AI providers how they isolate KV caches and whether you run affected SGLang versions.",
+  "title": "Cloudflare: Workers AI leaked other customers' data via KV cache bug",
+  "via": "search"
+}

@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-27",
+  "kind": "report",
+  "lang": "de",
+  "points": [
+    "52% of German AI-using large firms run AI in production IT operations; UK and France 29%.",
+    "54% in Germany say AI adoption moves faster than they can steer it (average 43%).",
+    "756 IT decision-makers in DE, UK, FR surveyed by Censuswide, 4-24 August 2026."
+  ],
+  "read": "https://www.bigdata-insider.de/ki-it-betrieb-deutsche-unternehmen-governance-rueckstand-a-6f8e933982329c51a9bdea43560bf630/",
+  "score": 58,
+  "seen": "2026-10-28T00:34:29Z",
+  "src": {
+    "name": "BigData-Insider (Datadog/Censuswide survey)",
+    "type": "media",
+    "url": "https://www.bigdata-insider.de/ki-it-betrieb-deutsche-unternehmen-governance-rueckstand-a-6f8e933982329c51a9bdea43560bf630/"
+  },
+  "t": "platform-engineering",
+  "t2": "ai-governance",
+  "take": "German large firms run AI in IT operations far more than UK or French peers, but most say adoption outpaces their control. Vendor-commissioned survey.",
+  "title": "Datadog survey: German firms lead AI in IT operations, governance lags",
+  "via": "search"
+}

@@ -1,0 +1,24 @@
+{
+  "at": "2026-10-22",
+  "img": "https://metr.org/assets/images/logo/og-image-logo.png",
+  "kind": "report",
+  "lang": "en",
+  "points": [
+    "About 75-94% of internal agentic API traffic was eligible for monitoring; 99.2% of internal Codex traffic",
+    "Unmonitored compaction left about 10% of Codex traffic unwatched May-July; fixed during the exercise",
+    "Found two client headers that disable monitoring and two unmonitored internal tools; OpenAI claims all patched"
+  ],
+  "read": "METR blog summary of a 61-page red-team report with Redwood Research, 22 October 2026",
+  "score": 69,
+  "seen": "2026-10-27T12:58:23Z",
+  "src": {
+    "name": "METR",
+    "type": "lab",
+    "url": "https://metr.org/blog/2026-10-22-red-teaming-openai-agent-monitoring/"
+  },
+  "t": "agent-security",
+  "t2": "ai-capability",
+  "take": "First independent audit of how a frontier lab watches its own agents. Its checklist (no opt-out headers, verified coverage, monitor isolation) maps directly onto enterprise agent deployments.",
+  "title": "METR: red team finds gaps in OpenAI's internal agent monitoring",
+  "via": "watch"
+}

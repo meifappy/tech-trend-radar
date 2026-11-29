@@ -1,0 +1,22 @@
+{
+  "at": "2026-10-23",
+  "kind": "announcement",
+  "lang": "de",
+  "points": [
+    "10-qubit demonstrator runs with external cloud access; 30-qubit system in testing.",
+    "26 partners led by Forschungszentrum Jülich; budget €76.3m, 89.8% federally funded.",
+    "Project runs January 2022 to December 2026; results presented in Jülich 27-29 October."
+  ],
+  "read": "https://www.ipms.fraunhofer.de/content/dam/ipms/common/documents/2026/2026_IPMS_Pressemitteilung-QSolid.pdf",
+  "score": 62,
+  "seen": "2026-10-28T00:34:29Z",
+  "src": {
+    "name": "Fraunhofer IPMS",
+    "type": "lab",
+    "url": "https://www.ipms.fraunhofer.de/content/dam/ipms/common/documents/2026/2026_IPMS_Pressemitteilung-QSolid.pdf"
+  },
+  "t": "quantum",
+  "take": "Germany's €76m public quantum computer project ends this year with a 10-qubit cloud demonstrator and a 30-qubit system in testing; a useful gauge of European hardware maturity.",
+  "title": "Fraunhofer IPMS: German QSolid project tests 30-qubit chip",
+  "via": "pdf"
+}

@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-28",
+  "kind": "announcement",
+  "lang": "en",
+  "points": [
+    "Revenue $92.3bn, up 19%; Microsoft Cloud $63.9bn, up 30%",
+    "Azure and other cloud services revenue up 48%",
+    "Commercial remaining performance obligation up 73% to $677bn; segments renamed 'Agents and Infra' and 'Devices and Consumer'"
+  ],
+  "read": "Microsoft FY27 Q1 earnings press release",
+  "score": 65,
+  "seen": "2026-10-30T13:00:08Z",
+  "src": {
+    "name": "Microsoft",
+    "type": "vendor",
+    "url": "https://news.microsoft.com/source/2026/10/28/microsoft-announces-first-quarter-results-2/"
+  },
+  "t": "ai-value",
+  "t2": "ai-compute",
+  "take": "Committed enterprise cloud and AI spend is still accelerating; budget owners should expect vendors to hold pricing and push multi-year commitments.",
+  "title": "Microsoft: Azure grows 48%, commercial backlog hits $677bn",
+  "via": "search"
+}

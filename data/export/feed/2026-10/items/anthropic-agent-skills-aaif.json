@@ -1,0 +1,24 @@
+{
+  "at": "2026-10-22",
+  "img": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
+  "kind": "announcement",
+  "lang": "en",
+  "points": [
+    "Anthropic claims over 70 agent platforms support Agent Skills, including ChatGPT, Cursor, GitHub Copilot and VS Code",
+    "Anthropic claims 1 million skills published and nearly 280 million installs",
+    "Roadmap: versioned releases, formal proposal process, security guidance for skill authors and installers"
+  ],
+  "read": "Anthropic news post, 22 October 2026",
+  "score": 65,
+  "seen": "2026-10-25T00:34:54Z",
+  "src": {
+    "name": "Anthropic",
+    "type": "vendor",
+    "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation"
+  },
+  "t": "agentic-ai",
+  "t2": "ai-engineering",
+  "take": "Skills, MCP and A2A now sit under one Linux Foundation home, lowering lock-in risk when you standardise agent tooling across vendors.",
+  "title": "Anthropic: donates Agent Skills standard to the Agentic AI Foundation",
+  "via": "watch"
+}

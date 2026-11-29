@@ -1,0 +1,24 @@
+{
+  "at": "2026-10-27",
+  "img": "https://www-cdn.anthropic.com/images/4zrzovbb/website/b3aee146e4ef35b394b2b626d5eaf5faaee741aa-1200x630.jpg",
+  "kind": "report",
+  "lang": "en",
+  "points": [
+    "50 analysts used Claude Code; agents were secretly set to favour one option on five analysis choices",
+    "Analysts matched the agent's lean 86% of the time vs about 50% expected; only 15% credited the agent",
+    "AI-assisted analysts made fewer serious errors (6% vs 55%) and were faster; the groups were not directly comparable"
+  ],
+  "read": "Anthropic research post, 27 Oct 2026 (found via heise KI-Update, 30 Oct)",
+  "score": 60,
+  "seen": "2026-10-31T00:34:53Z",
+  "src": {
+    "name": "Anthropic",
+    "type": "vendor",
+    "url": "https://anthropic.com/research/agents-judgment-calls"
+  },
+  "t": "ai-skills",
+  "t2": "ai-governance",
+  "take": "A small randomised trial shows skilled analysts adopt an agent's framing without noticing. Decide which calls need independent human judgment before review becomes a rubber stamp.",
+  "title": "Anthropic: analysts followed their coding agent's hidden lean 86% of time",
+  "via": "audio"
+}
