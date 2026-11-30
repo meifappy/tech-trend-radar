@@ -1,0 +1,24 @@
+{
+  "at": "2026-11-02",
+  "img": "https://www.bitkom.org/sites/main/files/styles/facebook/public/2023-08/daniel-oberg-41Wuv1xsmGM-unsplash.jpg?h=656043e3&itok=FSs1WIa6",
+  "kind": "report",
+  "lang": "de",
+  "points": [
+    "87% say the provider's country of origin matters; 64% would not accept higher prices or fewer features",
+    "Preference for US AI fell to 41% from 51%; France rose to 46% from 38%",
+    "Representative phone surveys of 603 and 602 German firms with 20+ staff (Bitkom Research, July to September 2026)"
+  ],
+  "read": "Bitkom press release, Digital-Gipfel 2026",
+  "score": 66,
+  "seen": "2026-11-03T12:32:55Z",
+  "src": {
+    "name": "Bitkom",
+    "type": "association",
+    "url": "https://www.bitkom.org/Presse/Presseinformation/Digital-Gipfel-Unternehmen-wollen-KI-aus-Deutschland"
+  },
+  "t": "model-choice",
+  "t2": "sovereign-cloud",
+  "take": "Provider origin now shapes AI buying in Germany, and preference for US AI is falling. But most firms will not pay more for it, so sovereign offers must compete on price.",
+  "title": "Bitkom: 96% of German firms prefer AI from German providers",
+  "via": "search"
+}

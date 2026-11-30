@@ -1,0 +1,22 @@
+{
+  "at": "2026-10-15",
+  "kind": "rule",
+  "lang": "de",
+  "points": [
+    "Drucksache 21/7408 passed on 15 October with CDU/CSU and SPD votes; AfD, Greens and Left against",
+    "Use stays voluntary; wallet supports qualified electronic signatures and seals and works across the EU",
+    "Business compliance cost put at about €1.1m a year plus €13.5m one-off; attestation deadline cut from 24 to 12 months"
+  ],
+  "read": "Bundestag text archive, week 42 (German)",
+  "score": 78,
+  "seen": "2026-10-31T12:35:38Z",
+  "src": {
+    "name": "Deutscher Bundestag",
+    "type": "primary",
+    "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw42-de-digitale-identitaeten-gesetz-1223586"
+  },
+  "t": "identity-security",
+  "take": "Germany now has the legal basis for its d-you wallet from 2 January 2027. Firms that verify customers or accept signatures should plan wallet sign-in, onboarding and qualified e-signatures.",
+  "title": "Bundestag: passes Digital Identities Act, EUDI wallet starts January 2027",
+  "via": "search"
+}

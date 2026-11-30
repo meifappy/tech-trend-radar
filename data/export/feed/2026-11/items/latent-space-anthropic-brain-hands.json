@@ -1,0 +1,24 @@
+{
+  "at": "2026-10-27",
+  "img": "https://i.ytimg.com/vi/MRQTlwcW-aQ/maxresdefault.jpg",
+  "kind": "podcast",
+  "lang": "en",
+  "points": [
+    "Show notes: managed agents decouple 'the brain, harness and sandbox'.",
+    "Containment topics listed: isolation, credentials and network controls.",
+    "107-minute episode with Anthropic's Katelyn Lesse; vendor's own account, not independently reviewed."
+  ],
+  "read": "https://latent.space/p/how_anthropic_ships_the_1_llm_in_the_world_safely_separating_the_brain_from_the_hands/",
+  "score": 59,
+  "seen": "2026-11-01T00:34:41Z",
+  "src": {
+    "name": "Latent Space",
+    "type": "podcast",
+    "url": "https://latent.space/p/how_anthropic_ships_the_1_llm_in_the_world_safely_separating_the_brain_from_the_hands/"
+  },
+  "t": "agent-security",
+  "t2": "agentic-ai",
+  "take": "Anthropic platform engineers describe decoupling the model, harness and sandbox so agents act through isolated, credential-controlled tools. A design pattern worth copying for in-house agents.",
+  "title": "Latent Space: Anthropic on separating the agent's brain from its hands",
+  "via": "audio"
+}

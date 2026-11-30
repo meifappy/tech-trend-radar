@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-02",
+  "img": "https://www.tuev-verband.de/fileadmin/_processed_/9/0/csm_kaffeebart-Schloss_Sicherheit-unsplash_b1389625ad.jpg",
+  "kind": "report",
+  "lang": "de",
+  "points": [
+    "Testing by qualified third parties, not developers alone, from development through deployment",
+    "Calls for 'embedded evaluations' with access to systems and training parameters, and a GPAI Code of Practice update",
+    "Proposes binding international red lines: pause deployment if risk thresholds are exceeded"
+  ],
+  "read": "Whitepaper Frontier-KI-Sicherheit (11 pages, PDF)",
+  "score": 64,
+  "seen": "2026-11-04T12:34:32Z",
+  "src": {
+    "name": "TÜV-Verband / TÜV AI.Lab",
+    "type": "association",
+    "url": "https://www.tuev-verband.de/fileadmin/user_upload/Content_local/Veroeffentlichungen/2026_TUEV-Verband_und_TUEV.AI.Lab_Whitepaper_Frontier-KI-Sicherheit.pdf"
+  },
+  "t": "ai-governance",
+  "take": "Germany's testing industry wants third-party audits of frontier models with deep model access, anchored in the new German AISI. A preview of assurance duties suppliers may face.",
+  "title": "TÜV-Verband: independent pre-release testing proposed for frontier AI",
+  "via": "watch"
+}

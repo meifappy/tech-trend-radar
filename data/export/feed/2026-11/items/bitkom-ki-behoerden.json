@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-04",
+  "img": "https://www.bitkom.org/sites/main/files/styles/facebook/public/2024-02/alexander-grey-tn57ji3cewi-unsplash1.jpg?h=d94bff67&itok=v3mKo34R",
+  "kind": "report",
+  "lang": "de",
+  "points": [
+    "11% used AI with authorities, 27% could imagine it; 14% of users write all official letters with AI",
+    "55% say many admin tasks could be done by AI (44% a year earlier); 44% see AI easing staff shortages",
+    "Bitkom Research telephone survey, 1,004 people aged 18+, weeks 33-37 of 2026"
+  ],
+  "read": "Bitkom Presseinformation: KI-Hilfe bei Amtsdeutsch und Behördenschreiben",
+  "score": 58,
+  "seen": "2026-11-05T00:32:56Z",
+  "src": {
+    "name": "Bitkom",
+    "type": "association",
+    "url": "https://www.bitkom.org/Presse/Presseinformation/KI-Hilfe-Amtsdeutsch-und-Behoerdenschreiben"
+  },
+  "t": "ai-value",
+  "take": "Citizens are using AI to read and write to agencies before government does. Public-sector CIOs face rising demand: 51% would rather talk to an AI assistant than wait for staff.",
+  "title": "Bitkom: 11% of Germans already use AI to deal with authorities",
+  "via": "watch"
+}

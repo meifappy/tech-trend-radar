@@ -1,0 +1,62 @@
+{
+  "date": "2026-11-30",
+  "lang": "de",
+  "title": "Das Fundament: Daten, Kältetechnik und die Cloud",
+  "segments": [
+    {
+      "text": "Guten Morgen. Es ist Montag, der 30. November. Der rote Faden heute: das Fundament. Gemeint sind die Daten unter der künstlichen Intelligenz, die Technik im Markt und die Cloud, auf der alles läuft. Drei Themen: eine Studie zum Stand der KI im Handel, eine amerikanische Liste mit angegriffener Kältetechnik und der Auftakt der großen Hausmesse von Amazon Web Services. Danach kurz notiert und der Blick auf eine Woche voller Fristen.",
+      "kind": "intro"
+    },
+    {
+      "text": "Das Handelsinstitut EHI hat 156 Verantwortliche aus 132 Handelsunternehmen in Deutschland, Österreich und der Schweiz befragt. Neun von zehn setzen künstliche Intelligenz ein. Fast die Hälfte nutzt bereits KI-Agenten, ein weiteres knappes Drittel plant es.\n\nDie Bremse liegt nicht beim Modell. Jeweils rund drei Viertel nennen Altsysteme, Datensilos und Datenqualität als größte Hürden. Nur 45 Prozent halten die Qualität ihrer Daten für gut. Und verbindliche KI-Regeln haben zwar gut acht von zehn, umfassend ausgearbeitet sind sie aber nur bei 38 Prozent.\n\nDazu passt eine Umfrage des Softwareanbieters Fivetran. Fast die Hälfte der deutschen Befragten sagt, mindestens ein Viertel der KI-Ausgaben fließe in vermeidbare Datenarbeit. Das ist die Umfrage eines Herstellers mit nur 51 deutschen Teilnehmern. Die Richtung deckt sich aber mit dem EHI.\n\nZu entscheiden ist vor dem nächsten Agentenprojekt: Wer verantwortet die Daten, auf die der Agent zugreift, und ist dafür Budget eingeplant?",
+      "kind": "story",
+      "head": "Handel: Die Agenten sind da, die Daten noch nicht",
+      "t": "ai-ready-data",
+      "news": [
+        "ehi-ki-integration-handel-2026",
+        "fivetran-ai-tax-index-germany-data-work"
+      ]
+    },
+    {
+      "text": "Thema zwei führt in den Markt. Die amerikanische Sicherheitsbehörde CISA hat am Mittwoch zehn Schwachstellen in ihren Katalog der nachweislich ausgenutzten Lücken aufgenommen. Das berichtet das Fachportal Cybersecurity News, die Seite der Behörde selbst konnten wir nicht öffnen.\n\nDrei der zehn betreffen die Kühlstellenregler AK-SM 800A von Danfoss, wie sie in Supermärkten und Kühllagern arbeiten. Vor weiteren Lücken in diesen Geräten hatte das BSI schon Mitte November gewarnt. Jetzt sind die Angriffe auch amtlich bestätigt. Auf der Liste stehen außerdem fünf Lücken in der Konferenzlösung Mitel MiCollab, eine davon mit der höchsten Risikostufe zehn, dazu ein Router von HPE Juniper und die Verwaltungssoftware Xen Orchestra.\n\nFür amerikanische Behörden lief die Frist bei acht Lücken schon am Samstag ab. Für zwei weitere, darunter eine bei Danfoss, endet sie am Mittwoch, dem 9. Dezember.\n\nZu klären ist diese Woche: Wo laufen diese vier Produkte, auch bei Kältetechnikern und anderen Dienstleistern? Sind die Regler vom Internet getrennt und aktualisiert?",
+      "kind": "story",
+      "head": "Kältetechnik steht jetzt auf der Liste der Angriffe",
+      "t": "preemptive-defence",
+      "news": [
+        "cisa-kev-danfoss-mitel-juniper-xen-orchestra",
+        "bsi-danfoss-ak-sm-800a-zero-days"
+      ]
+    },
+    {
+      "text": "Thema drei: Heute beginnt in Las Vegas die Hausmesse von Amazon Web Services, sie dauert bis Freitag. Was dort angekündigt wird, weiß noch niemand. Erwartet werden vor allem Neuheiten rund um KI-Agenten.\n\nFür Europa lohnt der Blick auf die European Sovereign Cloud. Amazon beschreibt sie als Umgebung ohne kritische Abhängigkeiten von Technik außerhalb der EU, betrieben nur von Personal mit Wohnsitz in der EU. In den Tagen vor der Messe kamen dort weitere Dienste hinzu, etwa das Auslieferungsnetz CloudFront und neue Outposts-Schränke für das eigene Rechenzentrum. Das zeigt die Liste eines unabhängigen Bloggers. Bei Amazon selbst haben wir sie nicht nachgeprüft.\n\nZu prüfen ist nach dieser Woche: Welche Dienste würden den eigenen Anwendungen in der souveränen Umgebung noch fehlen? Die Lücke wird kleiner, und damit ändert sich die Rechnung.",
+      "kind": "story",
+      "head": "AWS lädt nach Las Vegas, Europa schaut auf die souveräne Cloud",
+      "t": "sovereign-cloud",
+      "news": [
+        "aws-reinvent-2026-sovereign-cloud-services"
+      ]
+    },
+    {
+      "text": "Kurz notiert. Erstens: SAP hat nach einem Agenturbericht in der Lebensmittel Zeitung verdächtige Aktivitäten im Zusammenhang mit der Entwicklerplattform GitHub festgestellt und nach eigenen Angaben sofort reagiert. Mehr ist öffentlich nicht bekannt. Wer SAP einsetzt, achtet auf eine Kundeninformation.\n\nZweitens: Laut Lebensmittel Zeitung lassen mehrere britische Händler den KI-Agenten Muse von Meta in ihren Onlineshops einkaufen. Verbraucherschützer fordern Transparenz. Welche Händler es sind, steht hinter der Bezahlschranke.\n\nDrittens: In einer Befragung von Adecco unter gut 40.000 Beschäftigten nutzen drei von vier KI-Agenten bei der Arbeit. Die Teilnahme an KI-Schulungen ist aber von 77 auf 67 Prozent gesunken.\n\nViertens: Die Leitlinien der Kommission zum Cyber Resilience Act stehen seit dem 17. November im Amtsblatt, mit 67 Beispielen, etwa zur Meldepflicht.",
+      "kind": "short",
+      "head": "Kurz notiert",
+      "news": [
+        "sap-github-suspicious-activity",
+        "meta-muse-shopping-agent-uk-grocers",
+        "adecco-workforce-2026-ai-agents-training-falls",
+        "ec-cra-guidance-official-journal-c-2026-6013"
+      ]
+    },
+    {
+      "text": "Der Blick nach vorn, und der besteht aus Terminen. Morgen, am Dienstag, sollen sich nach Berichten von Fachseiten die Preise für zwei Gemini-Modelle von Google verdoppeln. Googles Preisliste konnten wir auch heute nicht öffnen, es bleibt beim Vorbehalt. Ebenfalls am Dienstag wird in Las Vegas nach Angaben eines Analysten die Hauptrede des AWS-Chefs erwartet.\n\nAm Mittwoch, dem 2. Dezember, greifen die Kennzeichnungspflichten der KI-Verordnung, und die amerikanische Patch-Frist für LiteLLM läuft ab. Bis Freitag können Freiwillige die Vorlage der Kommission zur Grundrechte-Folgenabschätzung testen.",
+      "kind": "outlook",
+      "head": "Der Blick nach vorn",
+      "t": "ai-governance"
+    },
+    {
+      "text": "Das war Ihr Morning Briefing. Die Quellen zu jedem Kapitel finden Sie direkt darunter im Radar. Morgen früh geht es weiter. Einen guten Start in die Woche.",
+      "kind": "outro"
+    }
+  ],
+  "at": "2026-11-30T04:16:00Z"
+}

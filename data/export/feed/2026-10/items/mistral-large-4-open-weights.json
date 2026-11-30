@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-29",
+  "img": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+  "kind": "announcement",
+  "lang": "en",
+  "points": [
+    "Mistral Ecosystem Open-Weight licence (modified MIT); Model-as-a-Service providers need a commercial licence",
+    "Mistral claims 48% on the Artificial Analysis Coding Agent Index, tied with GLM-5.3, using 47% fewer tokens",
+    "API price $0.70 input and $2.10 output per million tokens; weights on Hugging Face"
+  ],
+  "read": "Mistral announcement (found via heise KI-Update, 30 Oct)",
+  "score": 63,
+  "seen": "2026-10-31T12:35:38Z",
+  "src": {
+    "name": "Mistral AI",
+    "type": "vendor",
+    "url": "https://mistral.ai/news/mistral-large-4-oss/"
+  },
+  "t": "model-choice",
+  "take": "Europe now has a frontier-class open-weight model trained in France. Check the licence: running it as a paid model service needs a separate commercial deal.",
+  "title": "Mistral: releases open weights of its 1-trillion-parameter Large 4",
+  "via": "audio"
+}

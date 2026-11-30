@@ -1,0 +1,24 @@
+{
+  "at": "2026-11-03",
+  "img": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:82bbfc7d-889b-409e-ade5-6f8acb5d4b05/as/image.webp?quality=90",
+  "kind": "announcement",
+  "lang": "de",
+  "points": [
+    "Non-binding letter of intent signed at the Digital-Gipfel on 3 November 2026.",
+    "Sparxity (formerly SpiNNcloud Systems) applies compute only where needed, from custom chips to racks.",
+    "Planned rollout 2028 in T-Systems data centres, starting with its Munich AI factory."
+  ],
+  "read": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/11/t-systems-und-sparxity-staerken-europas-souveraene-ki-infrastruk",
+  "score": 63,
+  "seen": "2026-11-06T12:33:41Z",
+  "src": {
+    "name": "Deutsche Telekom Medieninformationen",
+    "type": "platform",
+    "url": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/11/t-systems-und-sparxity-staerken-europas-souveraene-ki-infrastruk"
+  },
+  "t": "novel-computing",
+  "t2": "sovereign-cloud",
+  "take": "A German operator is betting on a Dresden chip start-up's sparse computing to cut AI energy use. A non-binding first step; no efficiency numbers yet.",
+  "title": "T-Systems and Sparxity: sparse-compute chips for sovereign AI data centres",
+  "via": "watch"
+}

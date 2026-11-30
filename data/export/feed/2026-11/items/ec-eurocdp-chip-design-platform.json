@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-04",
+  "kind": "announcement",
+  "lang": "en",
+  "points": [
+    "EuroCDP launched 4 November 2026 by Executive Vice-President Henna Virkkunen.",
+    "European chip design firms hold under 1% of global revenue in the segment, per the Commission.",
+    "Grants up to €100,000 for seed-stage start-ups; up to €16 million for mature firms."
+  ],
+  "read": "https://digital-strategy.ec.europa.eu/en/news/semiconductor-alliance-meets-discuss-tech-sovereignty-package",
+  "score": 55,
+  "seen": "2026-11-06T12:33:41Z",
+  "src": {
+    "name": "European Commission",
+    "type": "public",
+    "url": "https://digital-strategy.ec.europa.eu/en/news/eu525-million-investment-set-drive-new-generation-european-chip-design-companies"
+  },
+  "t": "ai-compute",
+  "t2": "sovereign-cloud",
+  "take": "The EU funds design tools, IP and fab access for chip start-ups under the Chips Act. Long-term supply diversification, not a near-term buying option.",
+  "title": "European Commission: €525 million Chip Design Platform launched",
+  "via": "watch"
+}

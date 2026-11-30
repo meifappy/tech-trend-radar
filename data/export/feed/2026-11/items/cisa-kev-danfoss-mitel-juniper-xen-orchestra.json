@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-25",
+  "seen": "2026-11-30T04:16:00Z",
+  "kind": "advisory",
+  "lang": "en",
+  "title": "CISA: Danfoss store refrigeration, Mitel and Juniper flaws listed as exploited",
+  "take": "Attacks on Danfoss AK-SM 800A refrigeration controllers are now officially confirmed, alongside flaws in conferencing, routing and virtualisation tools. Find these four products in your own estate and at service partners; the remaining US deadline of 9 December is a sensible latest date. CISA page could not be opened, facts as reported.",
+  "points": [
+    "CISA added 10 flaws to its Known Exploited Vulnerabilities catalogue on 25 November 2026: 3 in Danfoss AK-SM 800A, 5 in Mitel MiCollab, 1 each in HPE Juniper Session Smart Router and Vates Xen Orchestra.",
+    "US agencies had to fix 8 of them by 28 November; CVE-2025-41450 (Danfoss, improper authentication) and CVE-2026-133311 (Mitel) are due by 9 December.",
+    "Mitel command injection CVE-2026-133323 is rated CVSS 10.0; fixes: MiCollab patch KB000129195, Juniper SSR 7.0.5, 7.1.7, 7.2.3, Xen Orchestra 6.9.2 and 6.10.1."
+  ],
+  "read": "4 min",
+  "score": 62,
+  "via": "search",
+  "src": {
+    "name": "CISA KEV (reported by Cybersecurity News)",
+    "type": "media",
+    "url": "https://cybersecuritynews.com/cisa-adds-10-flaws-to-kev/"
+  },
+  "t": "preemptive-defence"
+}

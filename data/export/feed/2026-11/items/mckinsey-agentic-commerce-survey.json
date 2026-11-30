@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-28",
+  "img": "https://www.mckinsey.com/~/media/mckinsey/business%20functions/marketing%20and%20sales/our%20insights/who%20wins%20when%20ai%20does%20the%20shopping%20new%20evidence%20on%20agentic%20commerce/who%20wins%20when%20ai%20does%20the%20shopping-2162095671-thumb-1536x1536.jpg",
+  "kind": "report",
+  "lang": "en",
+  "points": [
+    "Survey of about 21,000 consumers in 11 markets, fielded June 2026",
+    "US AI users completing a purchase with an AI tool rose from 10% to 17% in a year; 14% globally",
+    "Nearly a third of AI shoppers named AI chat or search the biggest influence on their last purchase"
+  ],
+  "read": "Full article",
+  "score": 60,
+  "seen": "2026-11-04T00:34:47Z",
+  "src": {
+    "name": "McKinsey",
+    "type": "consultancy",
+    "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/who-wins-when-ai-does-the-shopping-new-evidence-on-agentic-commerce"
+  },
+  "t": "agentic-commerce",
+  "take": "A 21,000-person survey shows AI checkout growing fast from a small base, and AI chat overtaking search as the purchase influence retailers must optimise for.",
+  "title": "McKinsey: 17% of US AI users now complete purchases with AI",
+  "via": "search"
+}

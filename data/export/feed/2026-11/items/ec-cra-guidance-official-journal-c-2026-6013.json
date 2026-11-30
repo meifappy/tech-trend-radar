@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-17",
+  "seen": "2026-11-30T04:16:00Z",
+  "kind": "rule",
+  "lang": "en",
+  "title": "EU Commission: CRA guidance now in the Official Journal, 67 worked examples",
+  "take": "The Commission's reading of the CRA is now citable: what counts as becoming aware, when a patch is a substantial modification, when cloud back ends are in scope. Own-brand product teams and buyers of connected devices should check their reporting process against it. Not binding; read via a compliance publisher, not on EUR-Lex.",
+  "points": [
+    "Communication C/2026/6013 was published in the Official Journal on 17 November 2026: 61 pages with 67 worked examples, adopted by the Commission on 27 July 2026.",
+    "Reporting applies to all in-scope products, also those sold before 11 December 2027: early warning within 24 hours, notification within 72 hours, final report 14 days after a fix.",
+    "Support periods: 5 years is a floor, not a default, and the end date must be stated at purchase; most security patches are not a substantial modification."
+  ],
+  "read": "8 min",
+  "score": 59,
+  "via": "search",
+  "src": {
+    "name": "EU Commission (reported by Captain Compliance)",
+    "type": "media",
+    "url": "https://captaincompliance.com/education/eu-cyber-resilience-act-guidance-manufacturers-reporting-gdpr-nis2/"
+  },
+  "t": "cyber-rules"
+}

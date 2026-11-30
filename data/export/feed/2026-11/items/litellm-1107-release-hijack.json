@@ -1,0 +1,22 @@
+{
+  "at": "2026-10-21",
+  "kind": "advisory",
+  "lang": "en",
+  "points": [
+    "Malicious build live about two hours on PyPI and official Docker tags; package has about 23m weekly downloads.",
+    "Attackers used stolen GitHub CLI tokens to run the release workflow against fork Berri-AI/litellm.",
+    "Uninstalling is not enough: delete cook.pth and sitecustomize.py, pin 1.106.2, rotate cloud and AI keys."
+  ],
+  "read": "https://securitylabs.datadoghq.com/articles/litellm-compromised-pypi-docker/",
+  "score": 62,
+  "seen": "2026-11-01T00:34:41Z",
+  "src": {
+    "name": "Datadog Security Labs",
+    "type": "vendor",
+    "url": "https://securitylabs.datadoghq.com/articles/litellm-compromised-pypi-docker.md"
+  },
+  "t": "provenance",
+  "take": "A popular AI gateway package carried valid-looking build provenance pointing to a lookalike fork. Provenance only helps if you check the source repository, not just that a signature exists.",
+  "title": "Datadog: LiteLLM 1.107.0 shipped an infostealer via hijacked release pipeline",
+  "via": "watch"
+}

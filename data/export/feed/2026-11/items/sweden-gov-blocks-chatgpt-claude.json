@@ -1,0 +1,24 @@
+{
+  "at": "2026-10-26",
+  "img": "https://media.thenextweb.com/2026/10/rosenbad-swedish-government-building-stockholm.jpg",
+  "kind": "announcement",
+  "lang": "en",
+  "points": [
+    "Block on web versions of ChatGPT and Claude on staff computers took effect 26 October 2026.",
+    "Staff directed to Microsoft Copilot; some keep access via Intric, hosted on servers in Sweden.",
+    "Reason given: AI tools used without a contract can put data security at risk (press report, via SVT and Ekot)."
+  ],
+  "read": "https://thenextweb.com/news/sweden-government-blocks-chatgpt-claude",
+  "score": 57,
+  "seen": "2026-11-01T00:34:41Z",
+  "src": {
+    "name": "The Next Web",
+    "type": "press",
+    "url": "https://thenextweb.com/news/sweden-government-blocks-chatgpt-claude"
+  },
+  "t": "model-choice",
+  "t2": "sovereign-cloud",
+  "take": "A European government is steering staff from uncontracted public chatbots to approved, contracted access. A template for shadow-AI policy: block the web apps, offer sanctioned routes.",
+  "title": "Sweden's Government Offices block ChatGPT and Claude, keep Copilot",
+  "via": "watch"
+}

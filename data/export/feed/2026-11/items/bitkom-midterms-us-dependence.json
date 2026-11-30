@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-30",
+  "img": "https://www.bitkom.org/sites/main/files/styles/facebook/public/2022-07/TMI%20Logistic.jpg?itok=zt5h0UY1",
+  "kind": "report",
+  "lang": "de",
+  "points": [
+    "Representative survey of 602 German companies with 20+ staff, weeks 33-39 of 2026.",
+    "59% call the US an unreliable partner; 47% of US-tech users feel strongly dependent.",
+    "73% worry about Germany's digital dependence on the US; only 30% expect more reliability after the midterms."
+  ],
+  "read": "https://www.bitkom.org/Presse/Presseinformation/Midterms-Unternehmen-wuenschen-mehr-Verlaesslichkeit-von-USA",
+  "score": 64,
+  "seen": "2026-11-01T00:34:41Z",
+  "src": {
+    "name": "Bitkom",
+    "type": "association",
+    "url": "https://www.bitkom.org/Presse/Presseinformation/Midterms-Unternehmen-wuenschen-mehr-Verlaesslichkeit-von-USA"
+  },
+  "t": "sovereign-cloud",
+  "take": "Before the US midterms, German firms' trust in the US as a digital supplier has fallen sharply. Supports board-level exit and sovereignty planning for critical cloud and software.",
+  "title": "Bitkom: 87% of firms using US digital services feel dependent",
+  "via": "watch"
+}

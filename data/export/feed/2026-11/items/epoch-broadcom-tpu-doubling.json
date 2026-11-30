@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-04",
+  "img": "https://epoch.ai/assets/images/data-insights/tpu-production-doubling/t-tpu-production-doubling.png",
+  "kind": "report",
+  "lang": "en",
+  "points": [
+    "About 1.97 million H100-equivalents shipped in Broadcom fiscal Q3 2026, roughly double Q2.",
+    "Units rose about 65% to some 800,000 chips; prior quarters grew only 2-22%.",
+    "TPU v7 dominates shipments; v8i entered production in Q3 at about 2.2x v7 performance (estimates)."
+  ],
+  "read": "https://epoch.ai/data-insights/tpu-production-doubling",
+  "score": 59,
+  "seen": "2026-11-05T12:36:02Z",
+  "src": {
+    "name": "Epoch AI",
+    "type": "lab",
+    "url": "https://epoch.ai/data-insights/tpu-production-doubling"
+  },
+  "t": "ai-compute",
+  "take": "Google's TPU supply is scaling fast, a real alternative to Nvidia capacity for Google and Anthropic workloads. Factor non-GPU accelerators into capacity and pricing talks.",
+  "title": "Epoch AI: Broadcom TPU compute shipments doubled in one quarter",
+  "via": "market"
+}

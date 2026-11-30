@@ -1,0 +1,22 @@
+{
+  "at": "2026-10-28",
+  "kind": "report",
+  "lang": "en",
+  "points": [
+    "Survey of 303 supply chain leaders in four regions, fielded 5 May to 11 June 2026.",
+    "47% reduced headcount, by 10.5% on average over two years, mainly due to AI.",
+    "66% say the cuts are concentrated at entry level."
+  ],
+  "read": "2 min",
+  "score": 65,
+  "seen": "2026-11-01T12:33:50Z",
+  "src": {
+    "name": "Gartner (release via IT Supply Chain)",
+    "type": "analyst",
+    "url": "https://itsupplychain.com/47-of-supply-chains-have-reduced-headcount-primarily-due-to-the-impact-of-ai/"
+  },
+  "t": "ai-skills",
+  "take": "Hard evidence that AI is already thinning entry-level roles; Gartner warns this starves the future leadership pipeline, so workforce plans need a deliberate junior track.",
+  "title": "Gartner: 47% of supply chains cut staff due to AI",
+  "via": "search"
+}

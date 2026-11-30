@@ -1,0 +1,25 @@
+{
+  "at": "2026-11-02",
+  "dup": "bund-ki-nation-2030",
+  "img": "https://www.bundesregierung.de/resource/image/2459544/16x9/500/281/fd6bbe3675df86aeefc393a0223097c9/5D2031BEBAD48AC6E326E30AA365DAF1/2026-11-02-pk-merz-digitalgipfel.webp",
+  "kind": "announcement",
+  "lang": "de",
+  "points": [
+    "National data-centre strategy aims to quadruple computing capacity by 2030",
+    "European Future AI Initiative (DE, FR, FI, IT, PL) to build sovereign frontier models with private investors; no budget given",
+    "Merz defended German intelligence services' use of Google Cloud as European infrastructure"
+  ],
+  "read": "Bundesregierung: Digital-Gipfel press conference",
+  "score": 58,
+  "seen": "2026-11-04T12:34:32Z",
+  "src": {
+    "name": "Bundesregierung",
+    "type": "public",
+    "url": "https://www.bundesregierung.de/breg-de/aktuelles/digital-gipfel-pk-merz-2459634"
+  },
+  "t": "sovereign-cloud",
+  "t2": "ai-compute",
+  "take": "Berlin backs domestic compute and a five-country sovereign frontier-model effort, yet defends Google Cloud for intelligence services. Sovereignty remains a goal without a timeline.",
+  "title": "Chancellor Merz: data-centre strategy to quadruple compute by 2030",
+  "via": "search"
+}

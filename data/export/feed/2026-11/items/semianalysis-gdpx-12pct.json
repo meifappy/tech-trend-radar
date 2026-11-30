@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-02",
+  "img": "https://substackcdn.com/image/fetch/$s_!MHBL!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdeb2f1cd-9bc7-4329-a247-79c26636c70a_1672x941.png",
+  "kind": "report",
+  "lang": "en",
+  "points": [
+    "GDPx tests agents interactively in 11 domains, from chip design and cyber to finance and legal",
+    "Finance: no model solved the public deal-room task in 25 attempts; best run passed 8 of 11 checks",
+    "Legal: no usable redline from any model; Opus 5.5 led partial scores at 44%"
+  ],
+  "read": "Benchmark post (partly paywalled)",
+  "score": 74,
+  "seen": "2026-11-04T00:34:47Z",
+  "src": {
+    "name": "SemiAnalysis",
+    "type": "media",
+    "url": "https://newsletter.semianalysis.com/p/gdpx-measuring-frontier-model-capabilities"
+  },
+  "t": "ai-capability",
+  "take": "Interactive work tasks in 11 domains show frontier agents still fail most real jobs. Finance and legal outputs were unusable, so keep humans signing off there.",
+  "title": "SemiAnalysis: new GDPx agent benchmark, best frontier model scores 12%",
+  "via": "search"
+}

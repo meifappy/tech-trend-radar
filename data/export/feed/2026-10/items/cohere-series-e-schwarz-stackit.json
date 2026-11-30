@@ -1,0 +1,24 @@
+{
+  "at": "2026-10-29",
+  "img": "https://mmx.prnewswire.com/media/MS1989437/Cohere-Inc-Cohere-Announces-Series-E-Fundraise-Targeting-CAD-7.jpg?id=OA3047683&p=facebook",
+  "kind": "announcement",
+  "lang": "en",
+  "points": [
+    "Initial close of a Series E targeting up to CAD 7bn at a CAD 35.7bn valuation",
+    "Schwarz Group leads; Government of Canada takes an equity stake; NVIDIA and Inovia return",
+    "Schwarz Digits says Cohere's models will run on its sovereign STACKIT cloud across Europe"
+  ],
+  "read": "Cohere press release, Toronto, 29 October 2026",
+  "score": 59,
+  "seen": "2026-10-31T12:35:38Z",
+  "src": {
+    "name": "Cohere",
+    "type": "vendor",
+    "url": "https://www.prnewswire.com/news-releases/cohere-announces-series-e-fundraise-targeting-cad-7-billion-to-meet-surging-global-demand-for-secure-sovereign-ai-302923951.html"
+  },
+  "t": "sovereign-cloud",
+  "t2": "model-choice",
+  "take": "After absorbing Aleph Alpha, Cohere becomes the sovereign-AI bet of Lidl's owner. German buyers get a frontier model option hosted on a German-run cloud.",
+  "title": "Cohere: Schwarz Group leads Series E, models to anchor in STACKIT",
+  "via": "search"
+}

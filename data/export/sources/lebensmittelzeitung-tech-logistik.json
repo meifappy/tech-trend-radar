@@ -1,0 +1,11 @@
+{
+  "name": "Lebensmittel Zeitung: Tech und Logistik",
+  "focus": "Retail technology, payment, logistics and security news from German grocery trade press",
+  "lang": "de",
+  "on": true,
+  "paywall": true,
+  "tier": 2,
+  "type": "media",
+  "url": "https://www.lebensmittelzeitung.net/",
+  "watch": "https://www.lebensmittelzeitung.net/tech-logistik/"
+}

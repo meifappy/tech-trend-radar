@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-27",
+  "seen": "2026-11-30T04:16:00Z",
+  "kind": "announcement",
+  "lang": "de",
+  "title": "SAP: suspicious activity linked to GitHub detected, measures taken, scope not public",
+  "take": "Very little is public yet, so treat it as a watch item, not an alarm: SAP customers should look for a customer notice and ask their account team whether code, credentials or delivery pipelines were touched. Based only on the freely readable part of a paywalled agency report.",
+  "points": [
+    "Reported on 27 November 2026 by dpa-AFX in Lebensmittel Zeitung: SAP says it detected suspicious activity connected to the GitHub developer platform.",
+    "SAP says it took the necessary measures immediately; 0 details are public on affected products, data or customers.",
+    "Only the opening lines of the article are readable without a subscription; no SAP statement could be opened at the source in this run."
+  ],
+  "read": "1 min",
+  "score": 66,
+  "via": "watch",
+  "src": {
+    "name": "SAP (reported by Lebensmittel Zeitung / dpa-AFX)",
+    "type": "media",
+    "url": "https://www.lebensmittelzeitung.net/tech-logistik/nachrichten/verdaechtige-aktivitaeten-sap-meldet-cybervorfall-194603"
+  },
+  "t": "preemptive-defence"
+}

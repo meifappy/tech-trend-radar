@@ -1,0 +1,25 @@
+{
+  "at": "2026-11-04",
+  "dup": "enisa-refrigeration-incidents",
+  "img": "https://www.eco.de/wp-content/uploads/2026/11/adobestock_488180246-scaled.jpeg",
+  "kind": "announcement",
+  "lang": "de",
+  "minor": true,
+  "points": [
+    "Several German stores had to discard large amounts of food after attackers changed temperature controls.",
+    "In at least one case the attack reportedly came through an external maintenance provider.",
+    "eco urges monitoring critical values independently of the central control system and tested emergency runbooks."
+  ],
+  "read": "https://www.eco.de/presse/cyberangriffe-auf-kuehlanlagen-eco-warnt-vor-sicherheitsluecken-bei-externer-fernwartung/",
+  "score": 56,
+  "seen": "2026-11-05T12:36:02Z",
+  "src": {
+    "name": "eco Verband",
+    "type": "platform",
+    "url": "https://www.eco.de/presse/cyberangriffe-auf-kuehlanlagen-eco-warnt-vor-sicherheitsluecken-bei-externer-fernwartung/"
+  },
+  "t": "preemptive-defence",
+  "take": "German angle on the EU-wide incidents: the entry point was a service provider. Put maintenance contractors' access, patching and incident duties into contracts.",
+  "title": "eco: supermarket cooling hacks came in via external remote maintenance",
+  "via": "watch"
+}

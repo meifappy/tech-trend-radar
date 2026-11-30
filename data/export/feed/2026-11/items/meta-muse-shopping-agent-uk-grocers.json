@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-25",
+  "seen": "2026-11-30T04:16:00Z",
+  "kind": "announcement",
+  "lang": "de",
+  "title": "Meta: Muse shopping agent now buys at several British grocers, consumer groups want rules",
+  "take": "The first report of a general-purpose AI agent being let into grocery shops in Europe. Grocers on the continent should decide now whether and on what terms outside agents may shop on their sites. Only the opening of the paywalled article is readable; retailers and terms are not named there.",
+  "points": [
+    "Lebensmittel Zeitung, 25 November 2026: several British retailers have recently allowed Meta's AI agent Muse to shop on their sites.",
+    "According to Meta, Muse was introduced in the United Kingdom and is offered as a standalone product; consumer advocates call for transparency and fairness.",
+    "0 retailers are named in the freely readable part; launch date and commercial terms are not public there."
+  ],
+  "read": "1 min",
+  "score": 62,
+  "via": "watch",
+  "src": {
+    "name": "Lebensmittel Zeitung",
+    "type": "media",
+    "url": "https://www.lebensmittelzeitung.net/tech-logistik/nachrichten/agentic-commerce-metas-ki-agent-muse-legt-im-britischen-leh-los-194536"
+  },
+  "t": "agentic-commerce"
+}

@@ -1,0 +1,24 @@
+{
+  "at": "2026-11-02",
+  "img": "https://bmds.bund.de/fileadmin/_processed_/3/4/csm_261102oellermannDigitalgipfel7264_0fa9442f93.jpg",
+  "kind": "report",
+  "lang": "de",
+  "points": [
+    "By 2030 at least 80% of large firms and 55% of SMEs should use AI; AI-based output above 10% of GDP",
+    "Targets +300% AI data-centre capacity vs 2025 and at most 2.5 years from application to operation",
+    "German AISI to assess at least 75% of new frontier models within 4 months; serious AI incidents reported within 72 hours"
+  ],
+  "read": "KI-Taskforce Ergebnisbericht: Deutschland als KI-Nation 2030 (PDF)",
+  "score": 84,
+  "seen": "2026-11-03T12:32:55Z",
+  "src": {
+    "name": "Bundesregierung / BMDS",
+    "type": "public",
+    "url": "https://www.bundesregierung.de/resource/blob/975228/2459514/b8518975df987ac1cfdc1fc5b655efb3/2026-11-02-ki-data.pdf?download=1"
+  },
+  "t": "ai-value",
+  "t2": "ai-governance",
+  "take": "Berlin now has measurable AI goals for firms, agencies and compute, plus a national AI safety institute. Expect funding, procurement and evaluation duties to follow, but no budget yet.",
+  "title": "German government: AI taskforce sets 2030 adoption and compute targets",
+  "via": "watch"
+}

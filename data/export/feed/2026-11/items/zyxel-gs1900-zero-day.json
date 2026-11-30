@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-03",
+  "kind": "advisory",
+  "lang": "en",
+  "points": [
+    "CVE-2026-107441: unauthenticated LAN-side out-of-bounds write in the CGI program allows OS command execution on 10 GS1900 models",
+    "GreyNoise counted 996 hacked switches in 48 countries; Binarly found the exploit targeted this flaw, not CVE-2026-7273",
+    "Fixed firmware 2.90(...3)C0 shipped 22 October; advisory published 3 November"
+  ],
+  "read": "Zyxel security advisory: out-of-bounds write in GS1900 series switches",
+  "score": 74,
+  "seen": "2026-11-05T00:32:56Z",
+  "src": {
+    "name": "Zyxel",
+    "type": "vendor",
+    "url": "https://www.zyxel.com/global/en/support/security-advisories/zyxel-security-advisory-for-out-of-bounds-write-vulnerability-in-gs1900-series-switches-11-03-2026"
+  },
+  "t": "preemptive-defence",
+  "take": "The patch for the publicly blamed flaw did not stop this campaign; a separate, unknown bug was used. Treat 'patched' edge devices as unverified until firmware ends in .3.",
+  "title": "Zyxel: GS1900 switch zero-day fixed after hijack of ~1,000 devices",
+  "via": "search"
+}

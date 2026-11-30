@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-19",
+  "seen": "2026-11-30T04:16:00Z",
+  "kind": "report",
+  "lang": "de",
+  "title": "Adecco: 74% of employees use AI agents at work, while AI training falls from 77% to 67%",
+  "take": "Use is running ahead of enablement. The survey suggests that involving people in redesigning their work and having managers explain the change matters more than the tools; training budgets should not shrink while agent use grows.",
+  "points": [
+    "Survey of 40,500 employees in 36 countries, June to July 2026: 74% use AI agents at work (64% in 2025); in Germany 87%.",
+    "Participation in AI training fell from 77% to 67%; 93% of trained AI users report higher productivity against 47% of untrained users.",
+    "96% of employees involved in redesigning their work are ready to adapt against 29% of those not involved; only 19% say managers understand the impact."
+  ],
+  "read": "Press release",
+  "score": 62,
+  "via": "search",
+  "src": {
+    "name": "Adecco Group",
+    "type": "company",
+    "url": "https://www.globenewswire.com/news-release/2026/11/19/3406312/0/de/ki-spart-zeit-wer-mitgestaltet-ist-eher-bereit-f%C3%BCr-den-wandel.html"
+  },
+  "t": "ai-skills"
+}

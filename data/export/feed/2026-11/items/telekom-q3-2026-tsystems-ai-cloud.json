@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-05",
+  "kind": "report",
+  "lang": "de",
+  "points": [
+    "T-Systems Q3 2026 order intake €883 million, up from €689 million a year earlier.",
+    "Revenue €1.08 billion, up 5.7% organically; adjusted EBITDA AL €132 million.",
+    "Telekom names Industrial AI Cloud as the strongest growth area, without separate figures."
+  ],
+  "read": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/11/mehr-wachstum-erhoehte-prognose-rekorddividende",
+  "score": 70,
+  "seen": "2026-11-06T12:33:41Z",
+  "src": {
+    "name": "Deutsche Telekom Medieninformationen",
+    "type": "platform",
+    "url": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/11/mehr-wachstum-erhoehte-prognose-rekorddividende"
+  },
+  "t": "sovereign-cloud",
+  "t2": "ai-value",
+  "take": "First hard sign that German demand for a domestic AI cloud shows up in an operator's books. Useful benchmark when weighing sovereign options against hyperscalers.",
+  "title": "Deutsche Telekom Q3: T-Systems orders up 28%, led by Industrial AI Cloud",
+  "via": "watch"
+}

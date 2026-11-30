@@ -1,0 +1,24 @@
+{
+  "at": "2026-10-30",
+  "kind": "announcement",
+  "lang": "en",
+  "minor": true,
+  "points": [
+    "Canada became a EuroHPC Participating State at the EU-Canada summit in Montreal on 30 October.",
+    "Access covers EuroHPC HPC, AI and quantum resources; Canada also joins Destination Earth climate modelling.",
+    "EuroHPC now runs 12 supercomputers and 19 AI Factories with 39 Participating States."
+  ],
+  "read": "2 min",
+  "score": 55,
+  "seen": "2026-11-01T12:33:50Z",
+  "src": {
+    "name": "European Commission",
+    "type": "public",
+    "url": "https://digital-strategy.ec.europa.eu/en/news/eu-and-canada-team-supercomputing-and-quantum"
+  },
+  "t": "ai-compute",
+  "t2": "quantum",
+  "take": "First non-European G7 member in EuroHPC; widens the partner pool for European AI factories and quantum machines, but no funding figure was given.",
+  "title": "EU Commission: Canada joins EuroHPC supercomputer and quantum network",
+  "via": "watch"
+}

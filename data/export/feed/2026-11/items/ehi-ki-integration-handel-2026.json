@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-10",
+  "seen": "2026-11-30T04:16:00Z",
+  "kind": "report",
+  "lang": "de",
+  "title": "EHI: 47% of DACH retailers already use agentic AI, legacy and data quality hold them back",
+  "take": "The peer benchmark for retail in the German-speaking region: agents are arriving faster than the data underneath them. Three in four name legacy systems, silos and data quality as the brake, so the next agent project should start with data ownership, not with the model.",
+  "points": [
+    "156 interviews in 132 retail companies in Germany, Austria and Switzerland; 89.6% use AI, 46.7% already use agentic AI and another 32.2% plan to.",
+    "Biggest data obstacles: legacy systems 75.3%, data silos 73.1%, data quality 72.4%; only 45.4% rate their data quality as good or very good.",
+    "83.6% have binding AI guidelines but only 37.9% call them comprehensive; 57.3% say the AI Act requirements are largely or fully implemented (self-assessed)."
+  ],
+  "read": "Press release",
+  "score": 78,
+  "via": "search",
+  "src": {
+    "name": "EHI Retail Institute",
+    "type": "association",
+    "url": "https://www.ehi.org/presse/ki-bringt-produktivitaetssteigerungen/"
+  },
+  "t": "ai-ready-data",
+  "t2": "agentic-ai"
+}

@@ -1,0 +1,24 @@
+{
+  "at": "2026-10-30",
+  "img": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6ae66b888f75918994145b81_6ae66ae85f4020f3084dcbbb_claude-code-cover-cursor-marketplace-final.png",
+  "kind": "advisory",
+  "lang": "en",
+  "points": [
+    "Tampered builds 2.1.312 and 2.1.313 were live on Cursor's marketplace on 29 October 2026, about 11 hours.",
+    "Cursor's initial estimate: at most 5,000 users; the loader added an SSH key and a reverse tunnel.",
+    "Anthropic says its own systems and official channels were not compromised."
+  ],
+  "read": "https://www.stepsecurity.io/blog/claude-code-extension-trojanized",
+  "score": 65,
+  "seen": "2026-11-06T12:33:41Z",
+  "src": {
+    "name": "StepSecurity",
+    "type": "vendor",
+    "url": "https://www.stepsecurity.io/blog/claude-code-extension-trojanized"
+  },
+  "t": "provenance",
+  "t2": "agent-security",
+  "take": "A coding-agent extension was backdoored through a third-party marketplace, not the vendor. Check developer machines and pin extension sources to official channels.",
+  "title": "StepSecurity: trojanized Claude Code extension shipped via Cursor marketplace",
+  "via": "audio"
+}

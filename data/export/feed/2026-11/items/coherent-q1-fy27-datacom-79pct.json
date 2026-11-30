@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-04",
+  "kind": "announcement",
+  "lang": "en",
+  "points": [
+    "Q1 FY2027 revenue $2.37bn, up 49.9% year on year; datacentre and communications $1.95bn (about 82% of sales)",
+    "Q2 guidance $2.55bn to $2.75bn; company expects FY2027 pro forma growth above 60%",
+    "Reported $20bn co-packaged-optics laser deal is not in the release; treat as unconfirmed"
+  ],
+  "read": "Coherent Q1 FY2027 results release",
+  "score": 59,
+  "seen": "2026-11-06T00:34:04Z",
+  "src": {
+    "name": "Coherent",
+    "type": "vendor",
+    "url": "https://ir.coherent.com/news-releases/news-release-details/coherent-corp-reports-first-quarter-fiscal-2027-results"
+  },
+  "t": "ai-compute",
+  "take": "Optical interconnect is becoming a supply constraint for AI clusters alongside GPUs and power. Expect longer lead times and price pressure for transceivers in data-centre build-outs.",
+  "title": "Coherent: datacentre optics revenue up 79% as AI moves to optical links",
+  "via": "market"
+}

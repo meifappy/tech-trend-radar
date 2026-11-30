@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-29",
+  "kind": "report",
+  "lang": "en",
+  "points": [
+    "Q3 2026 cloud revenue about $167.7bn, up 55% year on year; trailing 12 months $558bn.",
+    "Shares: Amazon 26%, Microsoft 19%, Google 16%; neoclouds such as CoreWeave and Nebius highlighted.",
+    "UK and Germany are Europe's largest cloud markets."
+  ],
+  "read": "https://www.srgresearch.com/articles/cloud-market-growth-rate-surges-to-well-over-50-per-year-q3-revenues-reach-168-billion",
+  "score": 69,
+  "seen": "2026-11-01T00:34:41Z",
+  "src": {
+    "name": "Synergy Research Group",
+    "type": "analyst",
+    "url": "https://www.srgresearch.com/articles/cloud-market-growth-rate-surges-to-well-over-50-per-year-q3-revenues-reach-168-billion"
+  },
+  "t": "ai-value",
+  "t2": "ai-compute",
+  "take": "Cloud spend growth has accelerated for twelve straight quarters, with AI services now about a third of the market. Expect tighter capacity and less price leverage in 2027 negotiations.",
+  "title": "Synergy: Q3 cloud market hits $168bn, growing 55% a year",
+  "via": "watch"
+}

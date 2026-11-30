@@ -1,0 +1,25 @@
+{
+  "at": "2026-11-05",
+  "hot": true,
+  "img": "https://metr.org/assets/images/logo/og-image-logo.png",
+  "kind": "report",
+  "lang": "en",
+  "points": [
+    "Capability gains on well-specified tasks at about 2x the March 2024 to October 2025 rate (plausible range 1.3x to 3x)",
+    "Benchmark index grew 1.9x faster since October 2025 (95% CI 1.5 to 2.8x); about 80% of the speed-up attributed to AI",
+    "Acceleration not explained by training compute; many internal results redacted, so readers rely on METR's judgment"
+  ],
+  "read": "METR assessment (full report)",
+  "score": 85,
+  "seen": "2026-11-06T00:34:04Z",
+  "src": {
+    "name": "METR",
+    "type": "lab",
+    "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/"
+  },
+  "t": "ai-capability",
+  "t2": "ai-governance",
+  "take": "First independent, inside-access estimate that AI is speeding up frontier AI research itself. Plan for faster model turnover; METR found no clear bottleneck for the next 12 months.",
+  "title": "METR: AI roughly doubles Anthropic's pace of model improvement",
+  "via": "watch"
+}

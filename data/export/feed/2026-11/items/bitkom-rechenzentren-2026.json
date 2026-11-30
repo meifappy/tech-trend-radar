@@ -1,0 +1,24 @@
+{
+  "at": "2026-11-03",
+  "img": "https://www.bitkom.org/sites/main/files/styles/facebook/public/2026-11/rechenzentren-rechenzentrum-winston-chen-ize21dzhnug-unsplash.jpg?itok=pliuaYet",
+  "kind": "report",
+  "lang": "de",
+  "points": [
+    "IT load 3,300 MW in 2026 (+9%); trend forecast 5,500 MW in 2030 vs about 6,000 MW government target",
+    "AI/HPC share of capacity rises from 20% (2026) to 36% (2030) and 55% (2035)",
+    "US about 47 GW and China about 22 GW in 2025, heading to 160 GW and 90 GW"
+  ],
+  "read": "Bitkom/Borderstep: Rechenzentren in Deutschland 2026 (presentation PDF)",
+  "score": 74,
+  "seen": "2026-11-04T12:34:32Z",
+  "src": {
+    "name": "Bitkom",
+    "type": "association",
+    "url": "https://www.bitkom.org/Presse/Presseinformation/KI-Boom-treibt-Rechenzentren-in-Deutschland"
+  },
+  "t": "ai-compute",
+  "t2": "sovereign-cloud",
+  "take": "Germany adds capacity but trails its own 2030 target and falls further behind US and China. Expect tight, pricey AI colocation, concentrated in Frankfurt and Brandenburg.",
+  "title": "Bitkom: German data centre investment jumps 57% to €23.5bn",
+  "via": "watch"
+}

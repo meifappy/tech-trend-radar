@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-10",
+  "seen": "2026-11-30T04:16:00Z",
+  "kind": "announcement",
+  "lang": "en",
+  "title": "AWS: re:Invent runs 30 November to 4 December; European Sovereign Cloud gains services",
+  "take": "The gap between the European Sovereign Cloud and the commercial regions is closing service by service, and this week will bring more. Re-check next week which services your own workloads would still miss there. The session guide is AWS's own; the list of recent service additions is from an independent blogger and was not checked on AWS pages.",
+  "points": [
+    "AWS re:Invent 2026 runs from 30 November to 4 December in Las Vegas with more than 2,200 sessions; an analyst reports the CEO keynote for Tuesday 1 December, 8:30 Pacific.",
+    "AWS describes its European Sovereign Cloud as having no critical dependencies on non-EU infrastructure and as operated only by EU-resident staff; sovereignty sessions on 2 and 3 December.",
+    "Reported by Chris Farris: CloudFront (23 November), second-generation Outposts racks (19 November), Managed Prometheus and Transcribe (20 November) arrived in the sovereign cloud; STS GetScopedCredentials (19 November) narrows credentials for agents."
+  ],
+  "read": "6 min",
+  "score": 60,
+  "via": "search",
+  "src": {
+    "name": "AWS Security Blog",
+    "type": "vendor",
+    "url": "https://aws.amazon.com/blogs/security/digital-sovereignty-at-reinvent-2026-sessions-you-wont-want-to-miss/"
+  },
+  "t": "sovereign-cloud",
+  "t2": "identity-security"
+}

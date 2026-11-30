@@ -1,0 +1,24 @@
+{
+  "at": "2026-10-28",
+  "img": "https://github.blog/wp-content/uploads/2026/10/Octoverse2026_BlogHeader_2.jpg",
+  "kind": "report",
+  "lang": "en",
+  "points": [
+    "Agent-started PRs rose from 17% in March to over 40% in September 2026 (110M that month).",
+    "Commits hit 34.3B and merged PRs 1.3B in the year to September, over 3x two years ago.",
+    "61% of Copilot users chose more than one model; no single model exceeds 25% of requests."
+  ],
+  "read": "https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/",
+  "score": 58,
+  "seen": "2026-11-05T12:36:02Z",
+  "src": {
+    "name": "GitHub",
+    "type": "platform",
+    "url": "https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/"
+  },
+  "t": "ai-engineering",
+  "t2": "model-choice",
+  "take": "Agent-written code is now the majority path on the world's largest code platform. Review, testing and merge policies need to be designed for agent volume.",
+  "title": "GitHub Octoverse 2026: agents now start over 40% of pull requests",
+  "via": "watch"
+}
