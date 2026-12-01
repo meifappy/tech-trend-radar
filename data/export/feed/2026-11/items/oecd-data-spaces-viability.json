@@ -1,0 +1,22 @@
+{
+  "at": "2026-10-20",
+  "kind": "report",
+  "lang": "en",
+  "points": [
+    "Analyses more than 200 data-space initiatives, with case studies of successes and failures.",
+    "Finds few have reached operational and financial viability despite significant public investment.",
+    "Data spaces add most value with three or more parties and no single trusted intermediary; eight policy considerations offered."
+  ],
+  "read": "https://www.oecd.org/en/publications/data-spaces-between-co-ordination-challenges-financial-viability-and-public-policy_0066f11b-en.html",
+  "score": 73,
+  "seen": "2026-11-12T12:36:10Z",
+  "src": {
+    "name": "OECD",
+    "type": "public",
+    "url": "https://www.oecd.org/en/publications/data-spaces-between-co-ordination-challenges-financial-viability-and-public-policy_0066f11b-en.html"
+  },
+  "t": "ai-ready-data",
+  "take": "Sobering check before joining or funding a data space for AI: the OECD finds most still depend on public money and face a bootstrapping problem.",
+  "title": "OECD: few of 200+ data spaces reach financial viability",
+  "via": "pdf"
+}

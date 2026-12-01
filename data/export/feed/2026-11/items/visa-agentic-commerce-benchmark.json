@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-05",
+  "kind": "report",
+  "lang": "en",
+  "points": [
+    "22 models from 12 labs, 15 shopping scenarios, three attempts each; overall pass rate 57.2%.",
+    "Best model passed 82.2% of runs, worst 28.9%; all three attempts passed in only 34.2% of scenarios.",
+    "About 54% of failed runs still ended in a purchase of an unsuitable item."
+  ],
+  "read": "https://visa.gcs-web.com/news-releases/news-release-details/visa-releases-first-its-kind-industry-benchmark-ai-shopping",
+  "score": 70,
+  "seen": "2026-11-11T00:34:25Z",
+  "src": {
+    "name": "Visa",
+    "type": "vendor",
+    "url": "https://visa.gcs-web.com/news-releases/news-release-details/visa-releases-first-its-kind-industry-benchmark-ai-shopping"
+  },
+  "t": "agentic-commerce",
+  "take": "Visa's own benchmark shows agents still miss buyer requirements and buy the wrong item; merchants and issuers need confirmation and dispute rules before agents buy at scale.",
+  "title": "Visa: AI shopping agents fail 43% of test purchases",
+  "via": "search"
+}

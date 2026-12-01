@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-09",
+  "kind": "report",
+  "lang": "en",
+  "minor": true,
+  "points": [
+    "Asia/Pacific (excluding Japan and China) AI infrastructure spending forecast to reach about $32bn by 2030.",
+    "Forecast growth rate: 14.3% CAGR.",
+    "IDC attributes the growth to AI moving from GPU farms into enterprise production."
+  ],
+  "read": "4 min",
+  "score": 59,
+  "seen": "2026-11-12T00:34:13Z",
+  "src": {
+    "name": "IDC",
+    "type": "consultancy",
+    "url": "https://www.idc.com/resource-center/press-releases/ai-infrastructure-spending-apejc-2030/"
+  },
+  "t": "ai-compute",
+  "take": "IDC sees AI spend shifting from GPU farms to enterprise production systems, a sign of where infrastructure budgets move once pilots end.",
+  "title": "IDC: Asia/Pacific AI infrastructure spend to nearly double to $32bn by 2030",
+  "via": "market"
+}

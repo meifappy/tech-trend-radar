@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-04",
+  "kind": "announcement",
+  "lang": "en",
+  "points": [
+    "SPAC merger with Churchill Capital XI closed; shares trade as AGLT from 5 November",
+    "Claims over $300 million in committed multi-year Digit orders, subject to milestones; deployed at GXO, Schaeffler and Toyota Canada",
+    "RoboFab plant designed for up to 10,000 robots a year; new GXO sites start early 2027"
+  ],
+  "read": "SEC Form 8-K, Exhibit 99.2: Agility Robotics and Churchill Capital Corp XI complete business combination",
+  "score": 64,
+  "seen": "2026-11-07T00:33:07Z",
+  "src": {
+    "name": "Agility Robotics (SEC filing)",
+    "type": "vendor",
+    "url": "https://www.sec.gov/Archives/edgar/data/0002074973/000121390026116898/ea031120401ex99-2.htm"
+  },
+  "t": "physical-ai",
+  "take": "A public humanoid company must now report revenue and deployments quarterly, giving buyers hard data on whether warehouse humanoids scale beyond pilots.",
+  "title": "Agility Robotics: first pure humanoid maker lists on Nasdaq",
+  "via": "search"
+}

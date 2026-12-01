@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-01",
+  "lang": "de",
+  "title": "Amazon gibt Gas, Anthropic bremst",
+  "segments": [
+    {
+      "text": "Guten Morgen. Es ist Dienstag, der 1. Dezember. Der rote Faden heute: Tempo und Bremse. In Las Vegas zeigt Amazon Web Services, wie viel Arbeit KI-Agenten künftig übernehmen sollen. Zur gleichen Zeit verschiebt Anthropic sein nächstes Modell, um es besser zu sichern. Es ist ein ruhiger Nachrichtentag, deshalb fällt diese Ausgabe etwas kürzer aus. Zwei Themen, dann kurz notiert und der Blick nach vorn.",
+      "kind": "intro"
+    },
+    {
+      "text": "Anthropic verschiebt sein nächstes KI-Modell um mindestens sechs Wochen. Das berichtet der Sender Al Jazeera und beruft sich auf einen langen Blogbeitrag von Firmenchef Dario Amodei vom Montag. Den Beitrag selbst konnten wir nicht lesen, und welches Modell gemeint ist, nennt der Bericht nicht.\n\nAls Grund nennt das Unternehmen demnach die Sicherheit. Es will mehr Zeit, um das Modell besser zu schützen. In den eigenen Systemen habe man mehr als 18.000 Sicherheitsprobleme gefunden und behoben. Außerdem soll jedes neue Modell künftig erst zwei Wochen nach dem Training dafür eingesetzt werden, Nachfolger zu trainieren. Ob sich für heutige Kunden bei Modellen, Preisen oder Zugängen etwas ändert, steht in dem Bericht nicht.\n\nFür die Planung heißt das: Termine für neue Modelle sind keine festen Größen. Zu prüfen ist, welche Vorhaben im ersten Quartal auf ein angekündigtes Modell warten. Und ob sie auch mit dem heutigen Stand oder mit dem Modell eines zweiten Anbieters tragen.",
+      "kind": "story",
+      "head": "Anthropic verschiebt sein nächstes Modell",
+      "t": "model-choice",
+      "news": [
+        "anthropic-next-model-delayed-six-weeks"
+      ]
+    },
+    {
+      "text": "Thema zwei: die Hausmesse von Amazon Web Services. Am Montagabend hat AWS vor Entwicklern drei Neuheiten vorgestellt, so berichtet es das Fachportal SiliconANGLE.\n\nErstens ein Projekt namens Code Confidence. Es verbindet Sprachmodelle mit einem mathematischen Beweisprogramm, um Fehler zu finden und Tests zu erzeugen. Nach Angaben von AWS wurde es an 22 offenen Softwareprojekten erprobt. Entwickler können sich um einen frühen Zugang bewerben. Zweitens Kiro Crews. Das sind Gruppen von Programmier-Agenten, die Korrekturen als wiederverwendbare Fähigkeiten speichern und untereinander teilen. Drittens eine überarbeitete Fassung des Dienstes Amplify, die bald starten soll. Preise nennt der Bericht nicht.\n\nSchon am Tag vor der Messe kam eine Vorschau für die Cloud-Arbeitsplätze WorkSpaces. Jeder Arbeitsplatz erhält dort einen Agenten, und die Verwaltung wählt das Modell je Rolle. Laut einer Analyse auf SiliconANGLE läuft die Vorschau nur in einer amerikanischen Region. Wichtig für die Revision: Die Protokolle erfassen Nutzer, Modell und Tokenmenge, aber nicht die Eingaben und Antworten.\n\nDas alles sind Ankündigungen eines Herstellers, zum Teil im Vorschaustadium. Sie treffen aber einen wunden Punkt. In der Sonar-Umfrage vom Wochenende sagten nur 39 Prozent, sie prüften KI-Code immer. Zu klären ist: Wie wird heute Code geprüft, den Agenten schreiben? Und welche Protokolle verlangt die eigene Revision, bevor Agenten an Arbeitsplätzen handeln dürfen?",
+      "kind": "story",
+      "head": "AWS in Las Vegas: Agenten für Code und Arbeitsplatz",
+      "t": "ai-engineering",
+      "news": [
+        "aws-reinvent-2026-project-c2-kiro-crews",
+        "aws-workspaces-agents-preview-logging-gap",
+        "sonar-state-of-code-2027-verification-gap"
+      ]
+    },
+    {
+      "text": "Kurz notiert, heute als Erinnerung an drei Termine. Erstens: Heute sollen sich nach Berichten von Fachseiten die Preise für die Gemini-Modelle Carbon und Argon von Google verdoppeln. Googles eigene Preisliste ließ sich auch heute nicht öffnen, es bleibt beim Vorbehalt. Wer diese Modelle nutzt, schaut auf die nächste Abrechnung.\n\nZweitens: Morgen, am Mittwoch, dem 2. Dezember, greifen in der KI-Verordnung die Kennzeichnungspflicht für generative KI und neue Verbote.\n\nDrittens: Ebenfalls morgen endet die amerikanische Frist für die ausgenutzte Lücke in LiteLLM.",
+      "kind": "short",
+      "head": "Kurz notiert",
+      "news": [
+        "google-gemini-4-carbon-argon-price-doubles-1-dec",
+        "ai-act-2-dec-2026-labelling-and-bans",
+        "cisa-kev-litellm-cve-2026-40217"
+      ]
+    },
+    {
+      "text": "Der Blick nach vorn. Heute um halb neun Ortszeit in Las Vegas, das ist halb sechs am Abend bei uns, hält AWS-Chef Matt Garman seine Hauptrede. So steht es im Vorbericht des Portals The Letter Two. Was er ankündigt, ist offen. Als Erwartung, nicht als Tatsache, nennt das Portal ein neues eigenes Sprachmodell von Amazon und technische Kontrollen für Agenten, etwa eigene Identitäten. Morgen früh wissen wir mehr.",
+      "kind": "outlook",
+      "head": "Der Blick nach vorn",
+      "t": "agentic-ai"
+    },
+    {
+      "text": "Das war Ihr Morning Briefing. Die Quellen zu jedem Kapitel finden Sie direkt darunter im Radar. Morgen früh geht es weiter. Einen guten Dienstag.",
+      "kind": "outro"
+    }
+  ],
+  "at": "2026-12-01T04:16:00Z"
+}

@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-10",
+  "kind": "report",
+  "lang": "de",
+  "points": [
+    "Representative phone survey of 1,006 people aged 16+, calendar week 41 of 2026.",
+    "85% want stricter rules for particularly capable AI; 80% see AI in the wrong hands as a threat to humanity.",
+    "On self-acting AI, 47% feel confident and 49% worried; 62% of those 65+ are worried."
+  ],
+  "read": "https://www.bitkom.org/Presse/Presseinformation/Deutsche-wuenschen-sich-mehr-KI-Sicherheit",
+  "score": 70,
+  "seen": "2026-11-11T00:34:25Z",
+  "src": {
+    "name": "Bitkom",
+    "type": "association",
+    "url": "https://www.bitkom.org/Presse/Presseinformation/Deutsche-wuenschen-sich-mehr-KI-Sicherheit"
+  },
+  "t": "ai-governance",
+  "take": "Strong public backing for hard controls on capable and autonomous AI gives German policymakers cover for stricter frontier rules; firms deploying agents should expect kill-switch questions.",
+  "title": "Bitkom: 92% of Germans want an off switch for every AI",
+  "via": "watch"
+}

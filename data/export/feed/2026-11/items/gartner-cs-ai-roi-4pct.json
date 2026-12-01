@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-04",
+  "img": "https://imgproxy.divecdn.com/b6GCVfUQwO0O1ldK7-BO7Jwd9hlMWwt7v5S9xk2bGsA/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDczMzQwMjg4LmpwZw==.webp",
+  "kind": "report",
+  "lang": "en",
+  "points": [
+    "Survey of 275 customer service and support leaders, released 4 Nov 2026 at Gartner's service conference",
+    "4% report achieving the ROI they expected from AI rollouts",
+    "AI-forward organisations invest about 1.8x more in data and knowledge foundations than in AI use cases"
+  ],
+  "read": "CX Dive report on the Gartner survey",
+  "score": 63,
+  "seen": "2026-11-09T00:30:04Z",
+  "src": {
+    "name": "CX Dive (Gartner survey)",
+    "type": "press",
+    "url": "https://www.customerexperiencedive.com/news/only-4-of-customer-service-teams-have-achieved-expected-roi-from-ai-here/873732/"
+  },
+  "t": "ai-value",
+  "take": "Customer service is the most mature AI use case, yet almost nobody gets the planned return. Budget data and knowledge foundations before more AI use cases.",
+  "title": "Gartner: only 4% of service leaders hit expected AI ROI",
+  "via": "market"
+}

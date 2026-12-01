@@ -1,0 +1,24 @@
+{
+  "at": "2026-11-06",
+  "img": "https://psi.inc/og/ring-arch-2.png",
+  "kind": "paper",
+  "lang": "en",
+  "points": [
+    "Physical Superintelligence claims a proof of the Aaronson-Ambainis conjecture, open since 2008, using a non-public Anthropic model.",
+    "Main theorem formalised in Lean and accepted by its verifier; a PSI staff member reviewed and takes responsibility for correctness.",
+    "Stanford theorists read the proof and called it a huge result; no peer review yet."
+  ],
+  "read": "https://psi.inc/research/aaronson-ambainis/",
+  "score": 70,
+  "seen": "2026-11-11T12:35:11Z",
+  "src": {
+    "name": "Physical Superintelligence",
+    "type": "vendor",
+    "url": "https://psi.inc/research/aaronson-ambainis/"
+  },
+  "t": "ai-science",
+  "t2": "ai-capability",
+  "take": "Claims a Lean-verified proof of an open theoretical computer science problem, a concrete marker that frontier AI now produces research-grade mathematics; not yet peer reviewed.",
+  "title": "PSI: unreleased Anthropic model proves 18-year-old quantum conjecture",
+  "via": "search"
+}

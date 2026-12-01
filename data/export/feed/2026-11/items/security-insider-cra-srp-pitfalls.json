@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-30",
+  "kind": "report",
+  "lang": "de",
+  "points": [
+    "The 72-hour counter shows a deadline 48 hours after the early warning; ENISA's FAQ acknowledges it.",
+    "Platform is English-only, has no API in version one, and drafts stay in the creator's personal account.",
+    "BSI: a published exploit, PoC or port scans alone do not prove active exploitation."
+  ],
+  "read": "8 min",
+  "score": 64,
+  "seen": "2026-11-12T00:34:13Z",
+  "src": {
+    "name": "Security-Insider",
+    "type": "media",
+    "url": "https://www.security-insider.de/cra-meldepflicht-enisa-plattform-fristen-praxis-a-862b9a2572ea689b5429cbfb4f1003ab/"
+  },
+  "t": "cyber-rules",
+  "t2": "preemptive-defence",
+  "take": "Manufacturers already under the 24-hour CRA duty face tooling quirks that can make reports look late. PSIRT runbooks should not rely on the platform's timers or drafts.",
+  "title": "Security-Insider: ENISA's CRA reporting platform shows misleading deadline counters",
+  "via": "search"
+}

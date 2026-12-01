@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-09",
+  "kind": "report",
+  "lang": "de",
+  "points": [
+    "Full-time jobs of 20-24-year-olds in the most AI-exposed occupations fell 14%, from about 279,000 to 239,000, since Q3 2022.",
+    "Across 140 occupations, overall employment stays stable; ifo says the indicator shows a trend, not proof AI alone causes it.",
+    "Fuest: no sign of broad AI job losses yet, but career starters feel the change first."
+  ],
+  "read": "3 min",
+  "score": 80,
+  "seen": "2026-11-12T00:34:13Z",
+  "src": {
+    "name": "ifo Institut",
+    "type": "lab",
+    "url": "https://www.ifo.de/pressemitteilung/2026-11-09/fruehindikator-zeigt-starke-wirkung-von-ki-auf-berufschancen-von-einsteigern"
+  },
+  "t": "ai-skills",
+  "take": "First German early indicator that AI hits career starters before anyone else. Graduate hiring and apprenticeship pipelines need rethinking, even though overall employment is stable.",
+  "title": "ifo: AI-exposed jobs for 20-24-year-olds down 14% since 2022",
+  "via": "watch"
+}

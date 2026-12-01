@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-06",
+  "kind": "announcement",
+  "lang": "en",
+  "points": [
+    "OpenAI claims 81 new high-severity Firefox flaws; Mozilla's Firefox 159 advisory credits OpenAI for 41 high CVEs",
+    "Claims 948 working Linux privilege-escalation exploits; ExploitGym 48.5% vs 32.1% for GPT-5.6 Cyber",
+    "Access only for vetted Daybreak Red customers via API and Codex"
+  ],
+  "read": "Tech Monitor, 9 Nov 2026; Mozilla MFSA 2026-118 (27 Oct 2026)",
+  "score": 66,
+  "seen": "2026-11-10T00:34:26Z",
+  "src": {
+    "name": "Tech Monitor",
+    "type": "press",
+    "url": "https://www.techmonitor.ai/news/openai-launches-gpt-6-cyber-to-find-software-vulnerabilities"
+  },
+  "t": "ai-capability",
+  "t2": "preemptive-defence",
+  "take": "First model OpenAI rates Critical for cyber capability. Defenders gain a bug-finding tool; attackers will get similar abilities, so patch cycles must shorten. Company claims, partly confirmed by Mozilla.",
+  "title": "OpenAI: GPT-6 Cyber rated 'Critical', limited to vetted defenders",
+  "via": "search"
+}

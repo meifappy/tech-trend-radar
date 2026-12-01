@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-05",
+  "img": "https://img.helpnetsecurity.com/wp-content/uploads/2026/07/06145725/openssh-1500.webp",
+  "kind": "advisory",
+  "lang": "en",
+  "points": [
+    "CVE-2026-123158 affects OpenSSH before 10.6p2 on musl builds without PAM when password login is enabled.",
+    "Alpine shipped fixes for branches 3.16 to edge on 5 November 2026; upgrading alone does not replace the running sshd.",
+    "Previdian saw a first exploitation attempt under nine hours after the CVE and confirmed root on a honeypot."
+  ],
+  "read": "https://www.helpnetsecurity.com/?p=390599",
+  "score": 76,
+  "seen": "2026-11-10T12:34:48Z",
+  "src": {
+    "name": "Alpine Linux",
+    "type": "public",
+    "url": "https://alpinelinux.org/posts/2026-11-05-openssh-password-authentication-bypass/"
+  },
+  "t": "preemptive-defence",
+  "take": "Exploitation started within hours of disclosure. Any musl-based image without PAM, including Alpine containers and appliances, needs patching and an sshd restart now.",
+  "title": "Alpine Linux: OpenSSH 'sshole' bypass lets attackers log in without password",
+  "via": "search"
+}

@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-05",
+  "kind": "podcast",
+  "lang": "de",
+  "minor": true,
+  "points": [
+    "Episode 2 of a 3-part series: tasks shift, new expertise is needed, workload and motivation change.",
+    "Show notes say employees are negotiating limits on where AI is used in their work."
+  ],
+  "read": "https://www.podcast.de/episode/709306483/zukunft-der-arbeit-23-wie-veraendert-ki-meinen-job",
+  "score": 56,
+  "seen": "2026-11-11T12:35:11Z",
+  "src": {
+    "name": "Deutschlandfunk KI verstehen",
+    "type": "podcast",
+    "url": "https://www.podcast.de/episode/709306483/zukunft-der-arbeit-23-wie-veraendert-ki-meinen-job"
+  },
+  "t": "ai-skills",
+  "take": "Public-broadcaster series on AI at work; useful framing for HR and works-council talks as staff negotiate where AI may be used in their jobs.",
+  "title": "Deutschlandfunk KI verstehen: how AI changes jobs, workload and motivation",
+  "via": "audio"
+}

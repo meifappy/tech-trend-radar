@@ -1,0 +1,24 @@
+{
+  "at": "2026-11-10",
+  "img": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/MSR-BLG_LAZ_HERO.png",
+  "kind": "paper",
+  "lang": "en",
+  "points": [
+    "Lazarus attack reprograms fewer than 10 dormant neurons, no retraining, and the model still passes standard evaluations.",
+    "Example trigger is a date change, after which the agent downloads and runs attacker code with its granted access.",
+    "Microsoft advises diffing weights against the original, limiting and monitoring agent actions; Foundry adds provenance checks, signing planned."
+  ],
+  "read": "https://microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents",
+  "score": 82,
+  "seen": "2026-11-11T12:35:11Z",
+  "src": {
+    "name": "Microsoft Research",
+    "type": "vendor",
+    "url": "https://microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents"
+  },
+  "t": "agent-security",
+  "t2": "provenance",
+  "take": "Open-weight or internally tuned models can hide triggers that pass normal evals; CISOs should verify model weights against the publisher and limit agent permissions.",
+  "title": "Microsoft Research: under 10 rewired neurons backdoor an AI agent",
+  "via": "search"
+}

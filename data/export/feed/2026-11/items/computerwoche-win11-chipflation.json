@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-05",
+  "kind": "report",
+  "lang": "de",
+  "points": [
+    "Counterpoint: global PC shipments fell 21% in Q3 2026; Q4 forecast -27% year on year",
+    "StatCounter: Windows 10 share of Windows PCs rose to 27.7% in September 2026 from 26.45% in February",
+    "Microsoft's Windows OEM revenue fell 27% last quarter; price relief not expected before 2028"
+  ],
+  "read": "5 min",
+  "score": 56,
+  "seen": "2026-11-07T12:34:10Z",
+  "src": {
+    "name": "Computerwoche",
+    "type": "media",
+    "url": "https://www.computerwoche.de/article/4244982/windows-11-umstieg-stockt-wegen-chipflation-und-ramageddon.html"
+  },
+  "t": "ai-compute",
+  "take": "AI data centres soak up memory, pushing PC prices up and fleet refreshes back; Windows 10 share is rising again. Budget for pricier, later client renewals.",
+  "title": "Computerwoche: AI-driven RAM shortage stalls Windows 11 PC refresh",
+  "via": "watch"
+}

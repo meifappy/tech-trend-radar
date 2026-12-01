@@ -1,0 +1,24 @@
+{
+  "at": "2026-11-09",
+  "img": "https://www.cncf.io/wp-content/uploads/2026/11/Blog-Default-7.jpg",
+  "kind": "report",
+  "lang": "en",
+  "points": [
+    "Survey of 492 cloud native practitioners in September 2026; VMs average 53% of production apps, 64% at firms over 10,000 staff.",
+    "34% expanding VM use cite AI and agentic workloads; only 8% of VM users run KubeVirt.",
+    "MicroVM sandboxing used by 20% (30% plan to); confidential computing by 12% (26% plan to)."
+  ],
+  "read": "https://www.cncf.io/reports/virtual-machines-agentic-ai-and-the-mix-of-workloads/",
+  "score": 72,
+  "seen": "2026-11-10T12:34:48Z",
+  "src": {
+    "name": "CNCF / Linux Foundation Research",
+    "type": "association",
+    "url": "https://www.cncf.io/blog/2026/11/09/new-research-virtual-machines-remain-central-to-cloud-native-infrastructure-as-ai-workloads-evolve/"
+  },
+  "t": "platform-engineering",
+  "t2": "confidential-computing",
+  "take": "Platform teams must plan for VMs and containers side by side; agent workloads are pushing more isolation, not less. Broadcom co-sponsored the survey.",
+  "title": "Linux Foundation Research: VMs still run 53% of production apps",
+  "via": "search"
+}

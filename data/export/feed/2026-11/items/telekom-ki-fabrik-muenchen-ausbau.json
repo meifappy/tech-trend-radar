@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-09",
+  "kind": "announcement",
+  "lang": "de",
+  "points": [
+    "About €250 million extra investment; power expanded to 20 MW; Blackwell Ultra B300 count doubled.",
+    "First stage, opened February 2026, was fully booked after seven months, Telekom says.",
+    "Named users include Siemens, Currenta, Agile Robots and the German model Soofi."
+  ],
+  "read": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/11/ki-nachfrage-steigt-telekom-erweitert-ki-fabrik-in-muenchen",
+  "score": 58,
+  "seen": "2026-11-12T12:36:10Z",
+  "src": {
+    "name": "Deutsche Telekom Medieninformationen",
+    "type": "platform",
+    "url": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/11/ki-nachfrage-steigt-telekom-erweitert-ki-fabrik-in-muenchen"
+  },
+  "t": "sovereign-cloud",
+  "t2": "ai-compute",
+  "take": "German sovereign AI capacity sold out in seven months; Telekom adds about €250m and doubles its top GPUs. Signals scarcity for firms planning domestic AI workloads.",
+  "title": "Deutsche Telekom: Munich AI factory doubles B300 GPUs after selling out",
+  "via": "watch"
+}

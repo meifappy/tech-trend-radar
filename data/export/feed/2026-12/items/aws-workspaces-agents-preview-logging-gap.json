@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-30",
+  "seen": "2026-12-01T04:16:00Z",
+  "kind": "announcement",
+  "lang": "en",
+  "title": "AWS: WorkSpaces gets a built-in agent in preview; logs omit prompts and responses",
+  "take": "The managed desktop becomes a governed place for agents to act, but the audit trail stops at token counts. Decide what your auditors need logged before agents work on employee desktops.",
+  "points": [
+    "Preview announced the day before re:Invent: 1 role-configured agent per WorkSpace; admins choose Bedrock models per persona and connect GitHub and Asana.",
+    "Per AWS documentation cited in the analysis: 1 region only (US East, Ohio), new WorkSpaces with Power bundle or larger on Windows Server 2025.",
+    "Usage logs record WorkSpace, user, model and token counts, but not prompts, responses or connector calls; session replay is a separate public preview."
+  ],
+  "read": "https://siliconangle.com/2026/11/30/aws-reinvent-2026-the-cloud-desktop-becomes-the-control-point-for-ai-agents/",
+  "score": 56,
+  "via": "search",
+  "src": {
+    "name": "AWS (reported by SiliconANGLE)",
+    "type": "media",
+    "url": "https://siliconangle.com/2026/11/30/aws-reinvent-2026-the-cloud-desktop-becomes-the-control-point-for-ai-agents/"
+  },
+  "t": "agentic-ai"
+}

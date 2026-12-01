@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-08",
+  "img": "https://cdn.sanity.io/images/13k3ywos/production/d3056932b5ebaf7ff2f78c57cd3218c413a56cc7-1672x941.png",
+  "kind": "advisory",
+  "lang": "en",
+  "points": [
+    "Agent HTTP tools could reach the instance metadata service and return the IAM execution role's credentials.",
+    "Default role spanned all AgentCore agents in the account and region, plus Secrets Manager reads.",
+    "Reported December 2025 and January 2026; Zenity saw the broad permissions removed on 29 September 2026."
+  ],
+  "read": "https://labs.zenity.io/post/agentcorruption-how-a-single-prompt-collapsed-the-entire-cloud-security-model",
+  "score": 60,
+  "seen": "2026-11-11T00:34:25Z",
+  "src": {
+    "name": "Zenity Labs",
+    "type": "vendor",
+    "url": "https://labs.zenity.io/post/agentcorruption-how-a-single-prompt-collapsed-the-entire-cloud-security-model"
+  },
+  "t": "agent-security",
+  "take": "Prompt injection plus an over-broad default role turned one exposed agent into account-wide compromise. AWS has narrowed the role; teams on AgentCore should audit execution roles now.",
+  "title": "Zenity Labs: one prompt could take over all AWS AgentCore agents",
+  "via": "search"
+}

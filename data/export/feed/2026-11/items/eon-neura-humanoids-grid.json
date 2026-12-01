@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-05",
+  "img": "https://cache.pressmailing.net/thumbnail/highlight/903977ea-f4b2-43c2-8109-31ab33348f9d/202611_NEURA_EON_enviaM_final_01%201.jpg?crop=54,0,630,412",
+  "kind": "announcement",
+  "lang": "de",
+  "points": [
+    "E.ON, enviaM and NEURA Robotics train robots at the TUM RoboGym in Munich, then test in MITNETZ STROM's live grid",
+    "Use cases: inspecting and monitoring plant, hazardous or repetitive tasks, site security",
+    "No robot count, costs or success criteria disclosed; first results expected during 2027"
+  ],
+  "read": "E.ON SE press release (presseportal): E.ON, enviaM-Gruppe und NEURA Robotics bringen Physical AI in die Energieinfrastruktur",
+  "score": 63,
+  "seen": "2026-11-07T00:33:07Z",
+  "src": {
+    "name": "E.ON SE (Presseportal)",
+    "type": "vendor",
+    "url": "https://www.presseportal.de/pm/108695/6384531"
+  },
+  "t": "physical-ai",
+  "take": "A first German utility pilot of humanoids in critical infrastructure; E.ON keeps control of its data and trained skills. Field tests come only in 2027.",
+  "title": "E.ON and NEURA: humanoid robots to inspect German grid substations",
+  "via": "search"
+}

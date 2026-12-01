@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-02",
+  "kind": "rule",
+  "lang": "en",
+  "points": [
+    "Updated Online Access Agreement takes effect 24 November 2026; continued use means acceptance.",
+    "Requests submitted through a third-party AI tool 'may be treated as if they came directly from you'.",
+    "Customer must manage the tool's access; the bank may restrict or block certain AI tools."
+  ],
+  "read": "https://www.wellsfargo.com/online-banking/updates/",
+  "score": 73,
+  "seen": "2026-11-11T00:34:25Z",
+  "src": {
+    "name": "Wells Fargo",
+    "type": "vendor",
+    "url": "https://www.wellsfargo.com/online-banking/updates/"
+  },
+  "t": "agentic-commerce",
+  "t2": "identity-security",
+  "take": "A top US bank writes agent liability into its terms: agent requests count as the customer's own. Expect other banks to follow; disputes are now settled by contract.",
+  "title": "Wells Fargo: customers liable for what their AI agents do",
+  "via": "search"
+}

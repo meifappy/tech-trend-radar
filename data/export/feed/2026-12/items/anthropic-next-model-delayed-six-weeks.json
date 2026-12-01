@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-30",
+  "seen": "2026-12-01T04:16:00Z",
+  "kind": "announcement",
+  "lang": "en",
+  "title": "Anthropic: next model delayed by at least six weeks for security work",
+  "take": "A frontier vendor slows its own release to harden security, so announced model dates are not fixed inputs for a roadmap. Check which plans for early 2027 wait on an unreleased model and whether a second provider could carry them.",
+  "points": [
+    "Release of the next model delayed by at least 6 weeks, per a blog post by CEO Dario Amodei on 30 November; the report does not name the model.",
+    "Anthropic says it found and fixed over 18,000 security issues in its internal systems.",
+    "New rule: wait 2 weeks after training a model before using it to train successors. The report says nothing about current models, prices or API access."
+  ],
+  "read": "https://www.aljazeera.com/economy/2026/11/30/anthropic-delays-ai-model-release-to-focus-on-safer-technology",
+  "score": 56,
+  "via": "search",
+  "src": {
+    "name": "Anthropic (reported by Al Jazeera)",
+    "type": "media",
+    "url": "https://www.aljazeera.com/economy/2026/11/30/anthropic-delays-ai-model-release-to-focus-on-safer-technology"
+  },
+  "t": "model-choice",
+  "t2": "ai-capability"
+}

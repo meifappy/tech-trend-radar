@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-10",
+  "img": "https://www.eco.de/wp-content/uploads/2026/11/background_predictive_maintenance.png",
+  "kind": "report",
+  "lang": "de",
+  "points": [
+    "62% of AI-using German industrial firms adapt or combine models for their own needs (IW Consult study for eco).",
+    "Whitepaper 'Von Predictive Maintenance zu Autonomous Operations' lists five fields: legacy machines, usable data, edge/cloud, security and human control, data exchange."
+  ],
+  "read": "https://www.eco.de/presse/von-ki-piloten-zu-autonomen-produktionsprozessen-fuenf-voraussetzungen-fuer-die-industrielle-ki-der-zukunft/",
+  "score": 60,
+  "seen": "2026-11-11T12:35:11Z",
+  "src": {
+    "name": "eco Verband",
+    "type": "association",
+    "url": "https://www.eco.de/presse/von-ki-piloten-zu-autonomen-produktionsprozessen-fuenf-voraussetzungen-fuer-die-industrielle-ki-der-zukunft/"
+  },
+  "t": "physical-ai",
+  "t2": "ai-ready-data",
+  "take": "German industry is moving from predictive maintenance to AI taking production decisions; eco names legacy-machine integration and usable data as the blockers CIOs must fix first.",
+  "title": "eco: five preconditions for autonomous AI-run factory operations",
+  "via": "watch"
+}

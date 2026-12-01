@@ -1,0 +1,24 @@
+{
+  "at": "2026-11-09",
+  "img": "https://storage.googleapis.com/gweb-cloudblog-publish/images/TPUs_8tx_and_8i_Max.max-2000x2000.png",
+  "kind": "announcement",
+  "lang": "en",
+  "points": [
+    "TPU 8tx uses TPU 8t silicon with 5th-gen AMD EPYC hosts; Google claims hardware isolation of data and weights in use.",
+    "Aimed at fine-tuning, distillation and agent RL on sensitive data without moving it between clusters.",
+    "TPU 8i Max packs two TPU 8i chips per package: double compute, SRAM and HBM bandwidth."
+  ],
+  "read": "https://cloud.google.com/blog/topics/ai-infrastructure/tpu-8tx-and-tpu-8i-max",
+  "score": 66,
+  "seen": "2026-11-10T12:34:48Z",
+  "src": {
+    "name": "Google Cloud",
+    "type": "vendor",
+    "url": "https://cloud.google.com/blog/topics/ai-infrastructure/tpu-8tx-and-tpu-8i-max"
+  },
+  "t": "confidential-computing",
+  "t2": "ai-compute",
+  "take": "A hyperscaler now pitches in-use protection of data and model weights as a TPU product for regulated firms. Claims only: no attestation details, dates or prices yet.",
+  "title": "Google: TPU 8tx brings confidential computing to TPU inference and tuning",
+  "via": "search"
+}

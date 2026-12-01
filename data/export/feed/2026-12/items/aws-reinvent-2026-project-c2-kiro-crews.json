@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-30",
+  "seen": "2026-12-01T04:16:00Z",
+  "kind": "announcement",
+  "lang": "en",
+  "title": "AWS: Project C2 pairs LLMs with a theorem prover, Kiro Crews share agent skills",
+  "take": "AWS answers the verification gap in AI-written code with formal methods and shared agent memory. Vendor claims at early-access stage; worth a look for teams whose review capacity is the bottleneck.",
+  "points": [
+    "Project Code Confidence (C2) pairs LLMs with the Lean prover; AWS says it was tested on 22 open-source projects and found 9 flaws in one Rust library. Early access by application.",
+    "Kiro Crews: shared crews of coding agents that store corrections as reusable skills, across IDE, CLI, web and mobile. A reworked Amplify is 'launching soon'; no prices given.",
+    "Announced at the developer keynote on 30 November; the CEO keynote follows on 1 December at 8:30 a.m. Pacific (17:30 CET), per The Letter Two."
+  ],
+  "read": "https://siliconangle.com/2026/11/30/at-reinvent-aws-accelerates-agentic-coding-with-mathematical-bug-hunting-tools-and-self-learning-agents/",
+  "score": 56,
+  "via": "search",
+  "src": {
+    "name": "AWS (reported by SiliconANGLE)",
+    "type": "media",
+    "url": "https://siliconangle.com/2026/11/30/at-reinvent-aws-accelerates-agentic-coding-with-mathematical-bug-hunting-tools-and-self-learning-agents/"
+  },
+  "t": "ai-engineering",
+  "t2": "agentic-ai"
+}

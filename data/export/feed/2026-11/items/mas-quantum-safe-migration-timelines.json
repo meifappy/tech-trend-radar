@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-06",
+  "kind": "rule",
+  "lang": "en",
+  "points": [
+    "Proposed circular: all financial institutions need a migration plan by 31 Dec 2027, critical systems migrated by 31 Dec 2030, all others by 31 Dec 2034.",
+    "Critical infrastructure operators and systemic banks submit plans to MAS by 30 Jun 2027; CII migration due 31 Dec 2029.",
+    "Supervisory expectation, not legally binding; consultation closes 23 Nov 2026; full crypto-asset inventory required."
+  ],
+  "read": "https://www.mas.gov.sg/publications/consultations/2026/consultation-paper-on-quantum-safe-migration-guidance-and-timelines-for-the-financial-sector",
+  "score": 71,
+  "seen": "2026-11-11T12:35:11Z",
+  "src": {
+    "name": "Monetary Authority of Singapore",
+    "type": "regulator",
+    "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/trpd/2026/p019-2026-november-2026-consultation-paper-on-quantumsafe-migration-guidance-and-timelines-for-the-f.pdf"
+  },
+  "t": "quantum-safe",
+  "take": "A first financial supervisor sets concrete PQC dates and a mandatory crypto inventory; European banks and their vendors should expect DORA-era supervisors to follow.",
+  "title": "MAS: banks must finish quantum-safe migration of critical systems by 2030",
+  "via": "pdf"
+}

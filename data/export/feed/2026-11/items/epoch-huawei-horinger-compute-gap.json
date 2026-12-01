@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-06",
+  "img": "https://epoch.ai/assets/images/posts/2026/huawei-horinger-china-compute-gap/t-horinger-vs-colossus-2.png",
+  "kind": "report",
+  "lang": "en",
+  "points": [
+    "Horinger campus: about 286 MW IT power and roughly 81,000 H100-equivalents (90% CI 36k-141k)",
+    "Ascend 910C delivers about 0.76 H100-equivalents; Nvidia B200/B300 about 2.5 and 2.5x more energy-efficient",
+    "Chinese sites get about 40% of leading US sites' compute per unit of power"
+  ],
+  "read": "5 min",
+  "score": 69,
+  "seen": "2026-11-07T12:34:10Z",
+  "src": {
+    "name": "Epoch AI",
+    "type": "lab",
+    "url": "https://epoch.ai/publications/huawei-horinger-china-compute-gap"
+  },
+  "t": "ai-compute",
+  "take": "Satellite-based estimate quantifies China's compute gap: Ascend chips give far less compute per watt, so export controls still bind. Useful benchmark for sovereignty and supply-risk planning.",
+  "title": "Epoch AI: Huawei's biggest AI campus holds 7% of Colossus 2",
+  "via": "watch"
+}

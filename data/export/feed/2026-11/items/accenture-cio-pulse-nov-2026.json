@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-03",
+  "kind": "report",
+  "lang": "en",
+  "points": [
+    "300 CIOs at firms over $1bn revenue in 16 countries, fieldwork August to September 2026.",
+    "37% use agents for end-to-end orchestration; in IT operations 49% still require manual approvals.",
+    "97% saw token consumption rise (mean +47%); AI and innovation share of IT budget expected to rise from 28% to 39%."
+  ],
+  "read": "https://www.accenture.com/en/insights/ai-data/cio-pulse-survey",
+  "score": 57,
+  "seen": "2026-11-11T00:34:25Z",
+  "src": {
+    "name": "Accenture",
+    "type": "analyst",
+    "url": "https://www.accenture.com/en/insights/ai-data/cio-pulse-survey"
+  },
+  "t": "agentic-ai",
+  "t2": "ai-value",
+  "take": "Most large firms still use AI for individual productivity, not agent-run workflows; the budget shift toward AI is large, so the gap between spend and orchestration is the risk.",
+  "title": "Accenture CIO Pulse: 64% scale AI, only 7% optimised",
+  "via": "search"
+}

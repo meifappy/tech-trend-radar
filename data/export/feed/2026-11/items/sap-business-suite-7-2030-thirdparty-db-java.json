@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-10",
+  "img": "https://news.sap.com/germany/files/2026/10/14/2026-10-07_12-25-14-1920x600-1.jpg",
+  "kind": "announcement",
+  "lang": "de",
+  "points": [
+    "Standard maintenance ends 31 Dec 2027; extended maintenance and SAP's third-party database and Java 8 support agreements end 31 Dec 2030.",
+    "From 2031 only customer-specific maintenance: kernel security patches for third-party databases may stop.",
+    "Conversion from Business Suite 7 on a third-party database to S/4HANA or SAP Cloud ERP is possible only before end of 2030."
+  ],
+  "read": "https://news.sap.com/germany/2026/11/planung-fuer-zeit-nach-2030/",
+  "score": 73,
+  "seen": "2026-11-12T12:36:10Z",
+  "src": {
+    "name": "SAP News Center Deutschland",
+    "type": "vendor",
+    "url": "https://news.sap.com/germany/2026/11/planung-fuer-zeit-nach-2030/"
+  },
+  "t": "platform-engineering",
+  "take": "Hard deadline for ECC estates on Oracle, DB2 or SQL Server and NetWeaver Java: conversion paths close end of 2030, after that only greenfield.",
+  "title": "SAP: third-party database and Java support for Business Suite 7 ends 2030",
+  "via": "watch"
+}

@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-06",
+  "img": "https://d21buns5ku92am.cloudfront.net/69457/images/714670-shutterstock_2591325663%20%281%29-65561c-large-1793942512.jpg",
+  "kind": "report",
+  "lang": "de",
+  "points": [
+    "About 13bn litres a year now go to cooling, equal to a city of 275,000",
+    "Nearly 30 planned sites above 100 MW would each need 200-930m litres a year",
+    "Register reporting, required since November 2023, is incomplete; Greenpeace wants closed loops in water-scarce areas"
+  ],
+  "read": "Greenpeace press release, 6 Nov 2026 (own calculation)",
+  "score": 60,
+  "seen": "2026-11-10T00:34:26Z",
+  "src": {
+    "name": "Greenpeace Deutschland",
+    "type": "ngo",
+    "url": "https://presseportal.greenpeace.de/274244-greenpeace-rechenzentren-in-deutschland-verbrauchen-so-viel-wasser-wie-eine-grossstadt/"
+  },
+  "t": "ai-compute",
+  "take": "Water joins power as a siting and permitting constraint for German AI data centres; expect stricter reporting and closed-loop cooling conditions in dry regions.",
+  "title": "Greenpeace: German data-centre water use could double to 27bn litres",
+  "via": "search"
+}

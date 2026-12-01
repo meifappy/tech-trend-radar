@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-10",
+  "img": "https://www.cncf.io/wp-content/uploads/2026/11/Screenshot-2026-11-03-at-22.12.09.jpg",
+  "kind": "report",
+  "lang": "en",
+  "points": [
+    "54% of developers with independently managed tooling use hybrid approaches for AI workflows, versus 5% at firms with custom internal platforms.",
+    "80% of surveyed developers rate Prometheus 4 or 5 stars for maturity.",
+    "96% of current and former OpenTofu users would recommend it."
+  ],
+  "read": "6 min",
+  "score": 64,
+  "seen": "2026-11-12T00:34:13Z",
+  "src": {
+    "name": "CNCF",
+    "type": "public",
+    "url": "https://www.cncf.io/reports/the-cncf-technology-radar-q3-2026/"
+  },
+  "t": "platform-engineering",
+  "take": "CNCF and SlashData data, released at KubeCon, suggest a platform team largely decides how AI workloads are built. Useful evidence for anyone funding an internal developer platform.",
+  "title": "CNCF Technology Radar: internal platforms shape how AI infrastructure is run",
+  "via": "search"
+}

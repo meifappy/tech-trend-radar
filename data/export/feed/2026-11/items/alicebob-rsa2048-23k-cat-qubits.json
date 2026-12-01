@@ -1,0 +1,24 @@
+{
+  "at": "2026-10-29",
+  "img": "https://alice-bob.com/wp-content/uploads/2026/05/Share-image-3.jpg",
+  "kind": "paper",
+  "lang": "en",
+  "points": [
+    "RSA-2048: 22,593 physical cat qubits running 3.14 days; ECC-256 keys: 29,588 qubits in about 62 minutes",
+    "Assumes a bit-flip time of about a century; with hourly bit flips RSA-2048 needs about 45,000 qubits",
+    "Previous Alice & Bob estimate (2023) was 49,649 qubits; Gidney 2025 needed about 40x more qubits"
+  ],
+  "read": "IACR ePrint 2026/2665 and press release",
+  "score": 66,
+  "seen": "2026-11-08T12:34:00Z",
+  "src": {
+    "name": "Alice & Bob",
+    "type": "vendor",
+    "url": "https://alice-bob.com/newsroom/alice-bob-sets-record-low-for-quantum-resources-required-to-break-internet-encryption/"
+  },
+  "t": "quantum-safe",
+  "t2": "quantum",
+  "take": "Vendor preprint claims 40x fewer qubits than Google's 2025 estimate. Unreviewed, but it shrinks the hardware bar for Q-day and strengthens the case to fund PQC migration now.",
+  "title": "Alice & Bob: RSA-2048 breakable with about 23,000 cat qubits",
+  "via": "search"
+}

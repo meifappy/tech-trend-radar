@@ -1,0 +1,24 @@
+{
+  "at": "2026-11-09",
+  "img": "https://assets.claude.com/21b3240f9264f8e4c8ab1390e2702cf1401b2367.jpg",
+  "kind": "announcement",
+  "lang": "en",
+  "points": [
+    "Fable 5.2 available on AWS, Google Cloud and Azure at $8 input / $40 output per million tokens; fast mode at double price.",
+    "Anthropic claims 69.9% on FrontierSWE v2 versus 62.3% for Opus 5.5 (vendor benchmark).",
+    "Mythos 5.2 is the same model without some cyber and biology safeguards, only via verification programs or Claude Security."
+  ],
+  "read": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+  "score": 63,
+  "seen": "2026-11-12T12:36:10Z",
+  "src": {
+    "name": "Anthropic",
+    "type": "vendor",
+    "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+  },
+  "t": "model-choice",
+  "t2": "ai-capability",
+  "take": "New top model on all three hyperscalers at $8/$40 per million tokens; the unrestricted cyber variant stays gated. Anthropic claims gains on agentic coding.",
+  "title": "Anthropic: Claude Fable 5.2 released, Mythos 5.2 kept to vetted users",
+  "via": "search"
+}

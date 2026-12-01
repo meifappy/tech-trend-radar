@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-06",
+  "img": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTU2NDU3LVlGenNjSA?revision=7",
+  "kind": "announcement",
+  "lang": "en",
+  "points": [
+    "Passkey or passwordless as first MFA method is GA, rollout completes February 2027",
+    "Microsoft-provided SMS and voice delivery retires 1 February 2027; supported providers Soprano, Telesign, Infobip",
+    "Agent identity lifecycle policies (preview) disable agent identities after 60 days of inactivity by default"
+  ],
+  "read": "6 min",
+  "score": 67,
+  "seen": "2026-11-07T12:34:10Z",
+  "src": {
+    "name": "Microsoft Entra Blog",
+    "type": "vendor",
+    "url": "https://techcommunity.microsoft.com/blog/microsoft-entra-blog/what%E2%80%99s-new-in-microsoft-entra-november-2026/4556457"
+  },
+  "t": "identity-security",
+  "take": "Tenants that rely on Microsoft-sent SMS or voice codes must pick a telephony provider or move to passkeys before 1 February 2027. Plan the migration now.",
+  "title": "Microsoft Entra: passkey-first MFA GA, Microsoft SMS delivery ends February 2027",
+  "via": "search"
+}

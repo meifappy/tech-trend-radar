@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-10",
+  "img": "https://i.ytimg.com/vi/bdIoODXsu8k/maxresdefault.jpg",
+  "kind": "podcast",
+  "lang": "en",
+  "points": [
+    "In one study Claude Code recommended Resend first in 64 of 102 email-provider recommendations.",
+    "Resend's MCP server grew from about 20 tools at launch to more than 80.",
+    "Resend has 4.3 million users and 120,000 paying customers (company figures)."
+  ],
+  "read": "https://latent.space/p/resend/",
+  "score": 66,
+  "seen": "2026-11-12T12:36:10Z",
+  "src": {
+    "name": "Latent Space",
+    "type": "podcast",
+    "url": "https://latent.space/p/resend/"
+  },
+  "t": "ai-engineering",
+  "take": "Resend's CEO shows coding agents steering vendor choice and API design: what an agent recommends and can read becomes part of how software gets built.",
+  "title": "Latent Space: coding agents now pick the developer tools teams use",
+  "via": "audio"
+}

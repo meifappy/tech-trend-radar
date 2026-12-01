@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-05",
+  "img": "https://newsroom.ibm.com/image/IBM-ORNL-AMD+QEC+Ribbon+Cutting-social.jpg",
+  "kind": "announcement",
+  "lang": "en",
+  "points": [
+    "IBM's 120-qubit Nighthawk co-located with ORNL's Umbra system (AMD MI355X GPUs, EPYC CPUs) in Poughkeepsie",
+    "IBM's current result: up to 70 logical qubits and 438 hard operations (arXiv 2607.25941)",
+    "DOE Q Competition target: 100 logical qubits running 100,000 hard operations by late 2028"
+  ],
+  "read": "IBM Newsroom: Oak Ridge National Lab, IBM and AMD launch new co-design platform for quantum error correction",
+  "score": 58,
+  "seen": "2026-11-07T00:33:07Z",
+  "src": {
+    "name": "IBM Newsroom",
+    "type": "vendor",
+    "url": "https://newsroom.ibm.com/2026-11-05-oak-ridge-national-lab,-ibm,-and-amd-launch-new-co-design-platform-for-quantum-error-correction"
+  },
+  "t": "quantum",
+  "take": "Fault tolerance now hinges on fast classical decoding next to the quantum chip; IBM says the field needs a ~230-fold jump in operations by 2028.",
+  "title": "IBM, Oak Ridge and AMD: quantum computer wired to GPUs for error correction",
+  "via": "search"
+}

@@ -1,0 +1,22 @@
+{
+  "at": "2026-10-29",
+  "kind": "advisory",
+  "lang": "en",
+  "points": [
+    "Full-package core updates unpacked files to a predictable web-accessible path; an attacker winning the race could run code unauthenticated",
+    "Fixed in 7.1.4 and backported to every branch down to 4.7.39 (advisory 29 October)",
+    "Reported: CISA added it to the KEV catalog on 3 November as CVE-2026-119977 after honeypot exploitation attempts on 30 October"
+  ],
+  "read": "WordPress security advisory GHSA-4w3m-c66w-69mg",
+  "score": 68,
+  "seen": "2026-11-08T00:34:10Z",
+  "src": {
+    "name": "WordPress (GitHub security advisory)",
+    "type": "vendor",
+    "url": "https://github.com/WordPress/wordpress-develop/security/advisories/GHSA-4w3m-c66w-69mg"
+  },
+  "t": "preemptive-defence",
+  "take": "WordPress rated it Low, yet CISA lists it as exploited. Any site that ran a full core update unpatched was briefly open; verify auto-updates reached the fixed builds.",
+  "title": "WordPress: core-update race flaw allows code execution, now exploited",
+  "via": "search"
+}

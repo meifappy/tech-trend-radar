@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-05",
+  "img": "https://cdn.prod.website-files.com/68836cf9cff21bf9efa61419/693ac0977541e2da439e7454_OG%20Image%20(5).jpg",
+  "kind": "announcement",
+  "lang": "en",
+  "points": [
+    "Q3 2026 revenue $173.8M (+336% YoY); FY2026 guidance raised to $505-515M",
+    "Remaining performance obligations more than doubled to $1.2B; adjusted EBITDA loss $133.6M",
+    "Expects 110% YoY growth in quantum computing revenue, far below total growth, so acquired businesses drive most of it"
+  ],
+  "read": "Earnings press release",
+  "score": 61,
+  "seen": "2026-11-08T12:34:00Z",
+  "src": {
+    "name": "IonQ",
+    "type": "vendor",
+    "url": "https://www.ionq.com/news/ionq-announces-record-3q26-revenues-and-raises-fy2026-guidance-to-505---515-million-as-backlog-grows-to-1-2-billion"
+  },
+  "t": "quantum",
+  "take": "Quantum's largest pure-play now books real revenue, though much comes from acquisitions. A market signal that vendors are consolidating; watch backlog, not hype, when picking pilot partners.",
+  "title": "IonQ: Q3 revenue up 336% to $173.8M, backlog $1.2B",
+  "via": "market"
+}
