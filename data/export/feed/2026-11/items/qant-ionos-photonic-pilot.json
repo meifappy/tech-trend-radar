@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-09",
+  "img": "https://ml.globenewswire.com/Resource/Download/0d89b146-4792-485a-8259-6dbe46960c26",
+  "kind": "announcement",
+  "lang": "de",
+  "points": [
+    "Q.ANT's second-generation photonic NPU on thin-film lithium niobate chips runs in an IONOS data centre in Germany from November 2026.",
+    "Free for a limited number of selected participants with a concrete use case who can run a bare-metal server.",
+    "Lower energy and comparable results are company claims; no performance or energy figures were published."
+  ],
+  "read": "https://globenewswire.com/news-release/2026/11/09/3398482/0/en/q-ant-and-ionos-launch-photonic-computing-pilot.html",
+  "score": 59,
+  "seen": "2026-11-13T12:35:09Z",
+  "src": {
+    "name": "Q.ANT / IONOS",
+    "type": "vendor",
+    "url": "https://globenewswire.com/news-release/2026/11/09/3398482/0/en/q-ant-and-ionos-launch-photonic-computing-pilot.html"
+  },
+  "t": "novel-computing",
+  "take": "Photonic computing moves from lab to rentable bare-metal servers in a German data centre, letting teams test energy claims on their own workloads at no cost.",
+  "title": "Q.ANT and IONOS: first photonic processors in a German cloud pilot",
+  "via": "search"
+}

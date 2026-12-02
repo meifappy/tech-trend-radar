@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-13",
+  "kind": "announcement",
+  "lang": "en",
+  "points": [
+    "Final CHIPS R&D award of up to $100 million, announced 13 November 2026.",
+    "Funds hardware and integration to control and address tens of thousands of neutral-atom qubits.",
+    "No timeline or facility named in the announcement."
+  ],
+  "read": "2 min",
+  "score": 55,
+  "seen": "2026-11-15T00:35:29Z",
+  "src": {
+    "name": "NIST",
+    "type": "public",
+    "url": "https://www.nist.gov/news-events/news/2026/11/department-commerce-announces-finalization-chips-rd-award-atom-computing"
+  },
+  "t": "quantum",
+  "take": "Washington is funding neutral-atom machines with tens of thousands of qubits. A signal of where state money in quantum hardware is going, not yet a buying decision.",
+  "title": "US Commerce: up to 100 million dollars for Atom Computing",
+  "via": "watch"
+}

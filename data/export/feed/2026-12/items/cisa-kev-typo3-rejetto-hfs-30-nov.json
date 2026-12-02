@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-30",
+  "kind": "advisory",
+  "lang": "en",
+  "title": "CISA: exploited TYPO3 and Rejetto HFS flaws listed, deadlines 3 and 14 December",
+  "take": "TYPO3 runs many corporate and campaign sites; the flaw is only medium severity but is being exploited and the fix has been out since 17 November. Ask web teams and agencies today which TYPO3 versions are live.",
+  "points": [
+    "CVE-2026-125160 (TYPO3 core, CVSS 6.3): upload-form error messages leak storage paths and can enable XSS; fixed in 10.4.63, 11.5.57, 12.4.52, 13.4.40 and 14.3.12.",
+    "CVE-2026-61500 (Rejetto HFS, CVSS 9.3): forged admin cookie leads to code execution; patched in July 2026.",
+    "Added on 30 November; US federal deadlines 3 December (HFS) and 14 December (TYPO3). GreyNoise saw an HFS server used as a relay against Check Point management servers."
+  ],
+  "read": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+  "score": 66,
+  "via": "search",
+  "src": {
+    "name": "CISA KEV (reported by The Hacker News and SecurityWeek)",
+    "type": "media",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"
+  },
+  "t": "preemptive-defence",
+  "seen": "2026-12-02T04:16:00Z"
+}

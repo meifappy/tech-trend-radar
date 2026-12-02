@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-16",
+  "img": "https://www.tuev-verband.de/fileadmin/_processed_/2/2/csm_AdobeStock_2217336829_f846c517ae.jpeg",
+  "kind": "announcement",
+  "lang": "de",
+  "points": [
+    "CADA proposal: level 1 self-declared, levels 2 to 4 require independent audits",
+    "TÜV wants an EU-wide public register naming service, version and sovereignty level",
+    "Asks for practical tests that switching providers actually works for critical services"
+  ],
+  "read": "3 min",
+  "score": 64,
+  "seen": "2026-11-16T12:29:35Z",
+  "src": {
+    "name": "TÜV-Verband",
+    "type": "association",
+    "url": "https://www.tuev-verband.de/pressemitteilungen/tuev-verband-fordert-einheitliche-eu-pruefkriterien-fuer-cloud-dienste"
+  },
+  "t": "sovereign-cloud",
+  "take": "The Commission's Cloud and AI Development Act plans four sovereignty levels; how they are audited will decide whether 'sovereign' labels mean anything in procurement.",
+  "title": "TÜV-Verband: sovereign cloud claims under CADA need independent audits",
+  "via": "watch"
+}

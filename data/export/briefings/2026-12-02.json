@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-02",
+  "lang": "de",
+  "title": "Jeder Agent bekommt einen Ausweis",
+  "segments": [
+    {
+      "text": "Guten Morgen. Es ist Mittwoch, der 2. Dezember. Der rote Faden heute: der Ausweis. In Las Vegas gibt Amazon Web Services jedem KI-Agenten eine eigene, prüfbare Identität. Und in Europa müssen sich seit heute auch ältere KI-Systeme ausweisen, nämlich in dem, was sie erzeugen. Dazu zwei ausgenutzte Sicherheitslücken, ein Datenleck im Drogeriehandel und ein neues Modell von Amazon.",
+      "kind": "intro"
+    },
+    {
+      "text": "Die Hauptrede von AWS-Chef Matt Garman hatte ein Thema: Agenten als eigene Art von Nutzern. Die eigenen Seiten von AWS ließen sich heute nicht öffnen. Wir stützen uns auf die Berichte von SiliconANGLE und ITPro.\n\nDanach hat AWS am Dienstag einen Dienst namens IAM for Agents freigegeben. Jeder Agent und jeder Unteragent erhält eine überprüfbare Identität. Ein zweiter Dienst, Greenlight, sucht mit mathematischen Verfahren nach Lücken und Widersprüchen in den Regeln, die für Agenten gelten. Ein dritter, Assurance, soll prüfen, ob Agenten diese Regeln einhalten. Hinzu kommt ein Zugangspunkt für Modelle, der Kosten begrenzt und Anfragen auf Modelle verteilt. Das alles sind Angaben des Herstellers. Regionen, Preise und Reifegrad nennen die Berichte nicht.\n\nBemerkenswert ist das Muster. Vor zwei Wochen hat Microsoft Agenten mit eigener Identität und eine zentrale Verwaltung vorgestellt. Jetzt zieht AWS nach. Die Kontrolle über Agenten wird zur Funktion der Plattform.\n\nZu entscheiden ist: Welche Teile der Agentensteuerung bauen die eigenen Plattformteams noch selbst? Und wer führt künftig das Verzeichnis aller Agenten, wenn sie in zwei Clouds laufen?",
+      "kind": "story",
+      "head": "AWS: Jeder Agent bekommt eine Identität",
+      "t": "agentic-ai",
+      "news": [
+        "aws-reinvent-2026-iam-for-agents-greenlight",
+        "ms-ignite-2026-agent365-autopilot"
+      ]
+    },
+    {
+      "text": "Heute ist der 2. Dezember, und damit greift die nächste Stufe der europäischen KI-Verordnung. Anbieter generativer Systeme, die schon vor August auf dem Markt waren, müssen deren Ergebnisse jetzt maschinenlesbar kennzeichnen. Am selben Tag gelten neue Verbote.\n\nWie die Kommission die Transparenzpflichten liest, steht seit dem 12. November im Amtsblatt. Die Leitlinien sind nicht bindend, aber sie ordnen die Rollen. Der Anbieter sorgt dafür, dass Menschen wissen, wenn sie mit einer KI sprechen, und dass erzeugte Inhalte als solche erkennbar markiert sind. Der Betreiber legt offen, wenn Bilder oder Videos täuschend echt wirken. Drei Klarstellungen sind für Unternehmen nützlich. Wer nur eine Agentur beauftragt, wird dadurch nicht zum Betreiber. Wer ein generatives System selbst baut und einsetzt, ist beides zugleich. Und Plattformen, die Inhalte nur bereitstellen, sind keine Betreiber.\n\nZu prüfen ist: In welcher Rolle steht das Unternehmen bei jedem Chatbot und jedem Bildwerkzeug? Und liegt vom Lieferanten schriftlich vor, dass er kennzeichnet?",
+      "kind": "story",
+      "head": "KI-Verordnung: Heute gilt die Kennzeichnung",
+      "t": "ai-governance",
+      "news": [
+        "ec-ai-act-article-50-guidelines-oj-c-2026-6005",
+        "ai-act-2-dec-2026-labelling-and-bans"
+      ]
+    },
+    {
+      "text": "Die amerikanische Sicherheitsbehörde CISA hat am Montag zwei Lücken als aktiv ausgenutzt eingestuft. So berichten es The Hacker News und SecurityWeek. Die erste steckt im Redaktionssystem TYPO3. Fehlermeldungen beim Hochladen von Dateien verraten Speicherpfade, und das kann weitere Angriffe auf die Seite ermöglichen. Die Schwere ist nur mittel, aber Korrekturen gibt es seit dem 17. November. Die zweite Lücke ist kritisch und betrifft den Dateiserver Rejetto HFS. Sie ist seit Juli behoben.\n\nDazu passt eine Meldung der Lebensmittel Zeitung vom Montag. Ein Angriff auf einen amerikanischen Dienstleister für Produktbewertungen hat Kundendaten von dm und Rossmann offengelegt. Wir konnten nur den frei lesbaren Anfang öffnen. Name und Umfang kennen wir nicht.\n\nZu prüfen ist: Welche TYPO3-Seiten betreiben eigene Teams und Agenturen, und auf welchem Stand? Und welche kleinen Dienstleister im Onlineshop halten Kundendaten?",
+      "kind": "story",
+      "head": "TYPO3, HFS und ein Leck beim Dienstleister",
+      "t": "preemptive-defence",
+      "news": [
+        "cisa-kev-typo3-rejetto-hfs-30-nov",
+        "lz-dm-rossmann-data-leak-ratings-provider"
+      ]
+    },
+    {
+      "text": "Kurz notiert. Amazon hat in Las Vegas ein eigenes Modell mit offenen Gewichten vorgestellt. Es heißt Ergo und ist für Programmieraufgaben und Wissensarbeit gedacht. ITPro beschreibt es als nicht ganz so stark wie die besten geschlossenen Modelle.\n\nAußerdem kommen Modelle von OpenAI aus der Reihe GPT-6 auf die Plattform Bedrock. Welche Variante zuerst, darin unterscheiden sich die Berichte. Nach der gestrigen Verschiebung bei Anthropic wächst damit die Auswahl an anderer Stelle.",
+      "kind": "short",
+      "head": "Kurz notiert",
+      "news": [
+        "aws-reinvent-2026-ergo-open-weight-gpt6-bedrock",
+        "anthropic-next-model-delayed-six-weeks"
+      ]
+    },
+    {
+      "text": "Der Blick nach vorn. Morgen, am Donnerstag, endet die Frist der amerikanischen Bundesbehörden für die Lücke in HFS. Für TYPO3 läuft sie bis Montag, den 14. Dezember. Beide Termine binden hier niemanden, sind aber ein guter Maßstab. Die Messe von AWS dauert noch bis Freitag. Sobald die eigenen Seiten des Anbieters zu Preisen und Regionen lesbar sind, tragen wir das nach.",
+      "kind": "outlook",
+      "head": "Der Blick nach vorn",
+      "t": "preemptive-defence"
+    },
+    {
+      "text": "Das war Ihr Morning Briefing. Die Quellen zu jedem Kapitel finden Sie direkt darunter im Radar. Morgen früh geht es weiter. Einen guten Mittwoch.",
+      "kind": "outro"
+    }
+  ],
+  "at": "2026-12-02T04:16:00Z"
+}

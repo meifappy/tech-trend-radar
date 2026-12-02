@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-10",
+  "kind": "report",
+  "lang": "en",
+  "points": [
+    "AI software revenue above 200 billion dollars in 2026, about double 2024.",
+    "Generative AI software up 139% year on year; generative AI to overtake predictive AI as the largest segment by 2028.",
+    "Agentic AI forecast at 104% CAGR 2025-2031; overall AI software at 30% CAGR."
+  ],
+  "read": "https://www.01net.it/omdia-ai-software-revenue-to-surpass-200-billion-in-2026-amid-generative-ai-surge/",
+  "score": 59,
+  "seen": "2026-11-13T12:35:09Z",
+  "src": {
+    "name": "Omdia",
+    "type": "analyst",
+    "url": "https://www.01net.it/omdia-ai-software-revenue-to-surpass-200-billion-in-2026-amid-generative-ai-surge/"
+  },
+  "t": "ai-value",
+  "take": "Vendor revenue doubling in two years means enterprise AI spend is real and rising fast; agentic software is the fastest-growing line CIOs will be billed for.",
+  "title": "Omdia: AI software revenue passes 200 billion dollars in 2026",
+  "via": "market"
+}

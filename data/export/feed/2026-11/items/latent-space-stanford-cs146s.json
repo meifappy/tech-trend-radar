@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-08",
+  "kind": "podcast",
+  "lang": "en",
+  "points": [
+    "Stanford CS146S assignments could be solved with one agent prompt, so the second run added real open-source patches reviewed by maintainers.",
+    "The ten-week syllabus covers context engineering, MCP tool design, skills, agentic code review, security and background agents.",
+    "Show notes cite a Faros study: high-AI teams merged 98% more PRs while review time rose 91%."
+  ],
+  "read": "https://latent.space/p/cs146s/",
+  "score": 62,
+  "seen": "2026-11-13T12:35:09Z",
+  "src": {
+    "name": "Latent Space",
+    "type": "podcast",
+    "url": "https://latent.space/p/cs146s/"
+  },
+  "t": "ai-engineering",
+  "t2": "ai-skills",
+  "take": "A university course rebuilt around coding agents shows what engineers now need to learn: context, tools, agent-ready codebases and review, not typing code.",
+  "title": "Latent Space: how Stanford teaches AI-native software engineering",
+  "via": "audio"
+}

@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-10",
+  "kind": "advisory",
+  "lang": "en",
+  "points": [
+    "Mior (CVE-2026-0462, CVSS 5.9) affects EPYC 7003 to 9005; ETH Zurich researchers, presented at ACM CCS 2026.",
+    "Fixes are host-side: SEV firmware dated 12 Aug 2026, OEM platform firmware planned for December, embedded EPYC Feb 2027.",
+    "Confidential GPU setups anchored on SEV-SNP hosts inherit the risk; CSA advises rotating keys released to unpatched hosts."
+  ],
+  "read": "5 min",
+  "score": 81,
+  "seen": "2026-11-15T00:35:29Z",
+  "src": {
+    "name": "AMD Product Security",
+    "type": "vendor",
+    "url": "https://www.amd.com/en/resources/product-security/bulletin/amd-sb-3059.html"
+  },
+  "t": "confidential-computing",
+  "take": "A malicious host can forge attestation and read or alter confidential VM memory. Ask cloud providers for patch status and make verifiers enforce minimum TCB values.",
+  "title": "AMD: Mior and Skyfall break SEV-SNP confidential VM protections",
+  "via": "search"
+}

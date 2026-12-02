@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-30",
+  "kind": "report",
+  "lang": "de",
+  "title": "Lebensmittel Zeitung: attack on US ratings provider exposes dm and Rossmann shopper data",
+  "take": "A small marketing supplier becomes the breach: review and rating widgets hold customer data too. Check which such providers sit in your own shop and app and what the contracts say about breach notification.",
+  "points": [
+    "A cyberattack on 1 US technology provider of product ratings compromised shopper data of dm and Rossmann (report of 30 November).",
+    "A 3rd drugstore chain, Müller, is also a customer of that provider.",
+    "dm has informed customers in several countries; provider name, data types and numbers are behind the paywall and were not read."
+  ],
+  "read": "https://www.lebensmittelzeitung.net/tech-logistik/nachrichten/cybersecurity-dm-und-rossmann-melden-datenlecks-194623",
+  "score": 56,
+  "via": "watch",
+  "src": {
+    "name": "Lebensmittel Zeitung",
+    "type": "media",
+    "url": "https://www.lebensmittelzeitung.net/tech-logistik/nachrichten/cybersecurity-dm-und-rossmann-melden-datenlecks-194623"
+  },
+  "t": "preemptive-defence",
+  "seen": "2026-12-02T04:16:00Z"
+}

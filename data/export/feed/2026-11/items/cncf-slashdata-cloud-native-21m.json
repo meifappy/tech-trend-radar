@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-10",
+  "img": "https://www.cncf.io/wp-content/uploads/2026/11/Press-Release-Images-for-Site-9.jpg",
+  "kind": "report",
+  "lang": "en",
+  "points": [
+    "21.2 million cloud native developers in Q3 2026, about 41% of all developers (15.6 million a year earlier).",
+    "93% work at organisations with DevOps standardisation or an internal developer platform, up from 77%.",
+    "67% of cloud native developers build AI into services versus 38% of others."
+  ],
+  "read": "4 min",
+  "score": 60,
+  "seen": "2026-11-15T00:35:29Z",
+  "src": {
+    "name": "CNCF",
+    "type": "association",
+    "url": "https://www.cncf.io/announcements/2026/11/10/cncf-and-slashdata-report-finds-cloud-native-developers-are-more-ai-ready-global-population-surpasses-21-million/"
+  },
+  "t": "platform-engineering",
+  "take": "Platform standardisation is now the norm, and cloud native teams adopt AI faster. Useful evidence when sizing a platform team for AI and agent workloads.",
+  "title": "CNCF and SlashData: 93% of developers work with internal platforms",
+  "via": "watch"
+}

@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-12",
+  "kind": "advisory",
+  "lang": "de",
+  "points": [
+    "Incidents EX1550543 and MO1550821: Microsoft said servers failed automated health checks; it tested a configuration change and restarted affected servers.",
+    "Microsoft ruled out a traffic surge and a cyberattack; restored servers could become unresponsive again under load, recovery ran past ten hours.",
+    "German association eco called for redundancy, alternative providers and emergency plans in companies and public administration."
+  ],
+  "read": "https://borncity.com/blog/2026/11/12/outlook-com-und-outlook-exchange-online-gestoert/",
+  "score": 68,
+  "seen": "2026-11-13T12:35:09Z",
+  "src": {
+    "name": "Borns IT- und Windows-Blog",
+    "type": "press",
+    "url": "https://borncity.com/blog/2026/11/12/outlook-com-und-outlook-exchange-online-gestoert/"
+  },
+  "t": "sovereign-cloud",
+  "take": "A day-long outage of a single SaaS provider halted mail and collaboration worldwide, a live test of exit, fallback and concentration-risk plans that NIS-2 and DORA ask for.",
+  "title": "Microsoft 365: global Exchange Online outage takes down Outlook and Teams",
+  "via": "search"
+}

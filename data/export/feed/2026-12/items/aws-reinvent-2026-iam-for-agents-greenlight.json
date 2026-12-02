@@ -1,0 +1,23 @@
+{
+  "at": "2026-12-01",
+  "kind": "announcement",
+  "lang": "en",
+  "title": "AWS: IAM for Agents gives every agent a verifiable identity; Greenlight checks agent rules",
+  "take": "After Microsoft, the second hyperscaler makes agent identity and rule checking a platform feature, so own-built agent governance needs a reason to exist. Status, regions and prices are not in the reports; verify before planning.",
+  "points": [
+    "IAM for Agents, released 1 December per SiliconANGLE: verifiable identities for every agent and sub-agent and for workloads.",
+    "Greenlight uses automated reasoning to find gaps and conflicts in agent rules; AWS Assurance audits agent compliance; Continuum extends to agents and the supply chain.",
+    "Also announced: Bedrock Gateway with cost controls and model routing, and AWS Context for context graphs at no charge; 2 reports opened, AWS's own pages could not be."
+  ],
+  "read": "https://siliconangle.com/2026/12/01/agents-at-the-center-aws-unveils-technology-structure-for-supporting-its-growing-autonomous-customers/",
+  "score": 61,
+  "via": "search",
+  "src": {
+    "name": "AWS (reported by SiliconANGLE and ITPro)",
+    "type": "media",
+    "url": "https://siliconangle.com/2026/12/01/agents-at-the-center-aws-unveils-technology-structure-for-supporting-its-growing-autonomous-customers/"
+  },
+  "t": "agentic-ai",
+  "t2": "identity-security",
+  "seen": "2026-12-02T04:16:00Z"
+}

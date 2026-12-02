@@ -1,0 +1,24 @@
+{
+  "at": "2026-11-10",
+  "img": "https://www.bafin.de/SharedDocs/Bilder/DE/Portraits/Branson/bild_p_branson.jpg?__blob=normal&v=2",
+  "kind": "announcement",
+  "lang": "de",
+  "points": [
+    "BaFin President Branson told Bitkom's Digital Finance conference that especially critical systems should migrate to quantum-resistant algorithms by 2030.",
+    "He urged firms to act immediately and review their cryptographic procedures, citing harvest-now-decrypt-later attacks.",
+    "AI use and AI-agent risks must sit inside ICT risk management under DORA, with risk-based patching of internet-facing systems."
+  ],
+  "read": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Reden/re_261110_digital_finance_konferenz_bitkom_p.html",
+  "score": 80,
+  "seen": "2026-11-13T12:35:09Z",
+  "src": {
+    "name": "BaFin",
+    "type": "regulator",
+    "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Reden/re_261110_digital_finance_konferenz_bitkom_p.html"
+  },
+  "t": "quantum-safe",
+  "t2": "agent-security",
+  "take": "Germany's financial supervisor now states a 2030 target for critical systems and ties it to DORA, so bank CISOs need a crypto inventory and migration plan in 2027 budgets.",
+  "title": "BaFin: banks should move critical systems to post-quantum crypto by 2030",
+  "via": "search"
+}

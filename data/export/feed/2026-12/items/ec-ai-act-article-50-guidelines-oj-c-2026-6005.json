@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-12",
+  "kind": "rule",
+  "lang": "en",
+  "title": "EU Commission: Article 50 transparency guidelines in the Official Journal (C/2026/6005)",
+  "take": "The Commission's reading of who must disclose and mark AI content is now citable, on the day the marking duty reaches systems already on the market. Sort every chatbot and content generator into provider or deployer and get the vendor's confirmation in writing.",
+  "points": [
+    "Guidelines on Article 50 of Regulation (EU) 2024/1689, published 12 November 2026 as C/2026/6005; non-binding by their own recital 5.",
+    "2 roles: providers tell people they are talking to AI and mark output machine-readably; deployers disclose deepfakes and AI-written public-interest text.",
+    "Recitals 14 to 16: commissioning an agency does not make a company a deployer; building and using its own generator makes it both; platforms are not deployers."
+  ],
+  "read": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ%3AC_202606005",
+  "score": 78,
+  "via": "search",
+  "src": {
+    "name": "European Commission (EUR-Lex)",
+    "type": "public",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ%3AC_202606005"
+  },
+  "t": "ai-governance",
+  "t2": "provenance",
+  "seen": "2026-12-02T04:16:00Z"
+}

@@ -1,0 +1,23 @@
+{
+  "at": "2026-10",
+  "kind": "advisory",
+  "lang": "en",
+  "points": [
+    "Recommends SPDX or CycloneDX; about 73% of surveyed organisations already use one",
+    "Maps BSI TR-03183-2 data fields to CISA minimum elements",
+    "Not a legal interpretation of the CRA and sets no fixed deadlines"
+  ],
+  "read": "30 min",
+  "score": 60,
+  "seen": "2026-11-16T12:29:35Z",
+  "src": {
+    "name": "ENISA",
+    "type": "public",
+    "url": "https://www.enisa.europa.eu/sites/default/files/2026-10/ENISA%20Technical%20Advisory%20-%20Software%20Bill%20of%20Materials%20-%20v1.10.pdf"
+  },
+  "t": "provenance",
+  "t2": "cyber-rules",
+  "take": "A non-binding EU baseline for SBOMs: build-time generation, transitive dependencies and regeneration on every release, mapped to BSI and CISA field lists.",
+  "title": "ENISA: technical advisory sets out SBOM practice for CRA manufacturers",
+  "via": "pdf"
+}

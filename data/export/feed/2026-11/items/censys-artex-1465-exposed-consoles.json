@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-05",
+  "img": "https://censys.com/wp-content/uploads/Glowing-Fibers-of-the-Data-Tree-1030x526.png",
+  "kind": "report",
+  "lang": "en",
+  "points": [
+    "Censys counted 1,465 hosts running an exposed ARTEX console in early November 2026",
+    "Microsoft says China-aligned Storm-0940 used ARTEX to try sign-ins on over 2,250 tenants",
+    "155 ARTEX hosts (10.6%) also ran other attack tooling such as Cobalt Strike"
+  ],
+  "read": "8 min",
+  "score": 76,
+  "seen": "2026-11-16T12:29:35Z",
+  "src": {
+    "name": "Censys ARC",
+    "type": "vendor",
+    "url": "https://censys.com/blog/artex-agentic-asbestos"
+  },
+  "t": "preemptive-defence",
+  "take": "An open-source AI pentest agent is now standard attacker kit; defenders should hunt for its consoles and expect intrusions that move in hours.",
+  "title": "Censys: 1,465 exposed ARTEX consoles show agentic hacking at scale",
+  "via": "search"
+}

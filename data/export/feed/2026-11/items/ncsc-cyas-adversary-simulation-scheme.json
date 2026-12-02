@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-11",
+  "kind": "announcement",
+  "lang": "en",
+  "points": [
+    "The Cyber Adversary Simulation (CyAS) scheme assures providers against an NCSC standard; tests start with reconnaissance and bespoke attack plans.",
+    "Built with Cyber Oversight Bodies (regulators, lead departments); complements the Cyber Assessment Framework and the Cyber Resilience Audit scheme.",
+    "Launched as a minimum viable product to test demand before a fuller operating model."
+  ],
+  "read": "https://www.ncsc.gov.uk/news/ncsc-scheme-help-critical-organisations-test-their-cyber-defences",
+  "score": 61,
+  "seen": "2026-11-17T00:34:14Z",
+  "src": {
+    "name": "NCSC (UK)",
+    "type": "regulator",
+    "url": "https://www.ncsc.gov.uk/news/ncsc-scheme-help-critical-organisations-test-their-cyber-defences"
+  },
+  "t": "preemptive-defence",
+  "take": "UK regulators now get a common standard for realistic attack simulation beyond pen tests; a template for how NIS2 supervisors may expect CNI defences to be proven.",
+  "title": "NCSC: new assured adversary-simulation scheme for critical organisations",
+  "via": "watch"
+}

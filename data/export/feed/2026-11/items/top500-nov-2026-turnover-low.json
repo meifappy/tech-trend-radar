@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-16",
+  "kind": "report",
+  "lang": "en",
+  "points": [
+    "68th list: only 27 new systems (5.4%), the lowest ever; total performance up 4.4% to 19.57 EFlop/s",
+    "LineShine (Shenzhen) leads at 2.198 EFlop/s; JUPITER Booster 5th at 1.000 EFlop/s",
+    "Green500 leader KAIROS (Toulouse) at 73.28 GFlop/s per watt; DKRZ Levante GPU 3rd"
+  ],
+  "read": "TOP500 list release",
+  "score": 65,
+  "seen": "2026-11-18T00:34:40Z",
+  "src": {
+    "name": "TOP500",
+    "type": "platform",
+    "url": "https://www.top500.org/news/top500-leadership-holds-steady-new-system-turnover-falls-historic-low/"
+  },
+  "t": "ai-compute",
+  "take": "Public supercomputer build-out is stalling as capacity goes to private AI clusters; Germany's JUPITER stays Europe's only exascale system at rank five.",
+  "title": "TOP500: top ten unchanged, new-system turnover at record low",
+  "via": "market"
+}

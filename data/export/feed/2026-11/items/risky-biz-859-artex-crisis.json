@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-11",
+  "kind": "podcast",
+  "lang": "en",
+  "points": [
+    "WorkOS says an attacker used ARTEX AI to breach an internal sales app",
+    "Show notes cite NBC: top cyber firms are turning away some victims",
+    "Microsoft's November patch release fixed nearly 1,100 vulnerabilities"
+  ],
+  "read": "70 min",
+  "score": 57,
+  "seen": "2026-11-16T12:29:35Z",
+  "src": {
+    "name": "Risky Business",
+    "type": "podcast",
+    "url": "https://risky.biz/RB859/"
+  },
+  "t": "preemptive-defence",
+  "take": "With Chris Krebs: AI attack tooling is now routine and response capacity is the bottleneck, so retainers and rehearsed playbooks matter more.",
+  "title": "Risky Business #859: AI-driven breach wave strains incident responders",
+  "via": "audio"
+}

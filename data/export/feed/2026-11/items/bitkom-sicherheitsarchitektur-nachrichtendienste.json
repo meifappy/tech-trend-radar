@@ -1,0 +1,24 @@
+{
+  "at": "2026-11-12",
+  "dup": "bundestag-cybersicherheitsgesetz-beschlossen",
+  "img": "https://www.bitkom.org/sites/main/files/styles/facebook/public/2024-10/milada-vigerova-sokxmJodPFs-unsplash.jpg?h=c660f560&itok=VCVC65MX",
+  "kind": "announcement",
+  "lang": "de",
+  "points": [
+    "BKA, Bundespolizei and BSI may block traffic and alter or delete data on attackers' servers",
+    "Intelligence services get operational powers in cyberspace and new company cooperation duties",
+    "Bitkom puts annual cyberattack damage to German business above 160 billion euros"
+  ],
+  "read": "3 min",
+  "score": 58,
+  "seen": "2026-11-16T12:29:35Z",
+  "src": {
+    "name": "Bitkom",
+    "type": "association",
+    "url": "https://www.bitkom.org/Presse/Presseinformation/Bitkom-zu-Gesetzentwuerfen-fuer-neue-deutsche-Sicherheitsarchitektur"
+  },
+  "t": "cyber-rules",
+  "take": "Beyond the cybersecurity law, the intelligence reform adds company duties to inform and cooperate; Bitkom warns reported vulnerabilities may reach the services.",
+  "title": "Bitkom: new security laws give intelligence services operational cyber powers",
+  "via": "watch"
+}

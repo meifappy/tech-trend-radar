@@ -1,0 +1,24 @@
+{
+  "at": "2026-11-13",
+  "img": "https://bmds.bund.de/fileadmin/_processed_/8/9/csm_250516_BMDS_Bundestag-20_dc820f0cea.jpg",
+  "kind": "announcement",
+  "lang": "de",
+  "points": [
+    "About 1.52 billion euros core budget plus about 3.75 billion from the infrastructure special fund (SVIK).",
+    "About 75 million euros added for NIS-2 implementation including the KOSI-Bund centre; about 81 million for federal cybersecurity in the core budget.",
+    "155 million for the EUDI wallet, about 190 million for sovereign data infrastructure, 80 million for AI applications."
+  ],
+  "read": "https://bmds.bund.de/aktuelles/pressemitteilungen/detail/haushalt-2027-53-milliarden-euro-fuer-die-digitale-zukunft-deutschlands",
+  "score": 70,
+  "seen": "2026-11-13T12:35:09Z",
+  "src": {
+    "name": "BMDS",
+    "type": "public",
+    "url": "https://bmds.bund.de/aktuelles/pressemitteilungen/detail/haushalt-2027-53-milliarden-euro-fuer-die-digitale-zukunft-deutschlands"
+  },
+  "t": "cyber-rules",
+  "t2": "sovereign-cloud",
+  "take": "The federal digital budget sets the money behind NIS-2 enforcement, the EUDI wallet and sovereign data infrastructure, which shapes public-sector demand and supplier opportunities in 2027.",
+  "title": "BMDS: 2027 digital budget of 5.3 billion euros, extra 75 million for NIS-2",
+  "via": "watch"
+}

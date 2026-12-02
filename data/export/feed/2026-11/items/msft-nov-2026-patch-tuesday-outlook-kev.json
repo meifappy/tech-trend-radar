@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-10",
+  "kind": "advisory",
+  "lang": "en",
+  "points": [
+    "CVE-2026-124194: Outlook connects to an attacker host without warning, exposing authentication data.",
+    "63 critical and over 1,000 important CVEs in the release (Qualys count).",
+    "Added to CISA's Known Exploited Vulnerabilities catalogue with a 24 November 2026 due date."
+  ],
+  "read": "4 min",
+  "score": 70,
+  "seen": "2026-11-15T00:35:29Z",
+  "src": {
+    "name": "Qualys Threat Research",
+    "type": "analyst",
+    "url": "https://blog.qualys.com/vulnerabilities-threat-research/2026/11/10/microsoft-patch-tuesday-november-2026-security-update-review"
+  },
+  "t": "preemptive-defence",
+  "take": "An exploited Outlook flaw leaks credentials when a crafted message is opened. US agencies must patch by 24 November; treat it as the priority in this very large release.",
+  "title": "Microsoft: November patches fix exploited Outlook zero-day, KEV deadline 24 November",
+  "via": "search"
+}

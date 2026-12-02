@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-12",
+  "kind": "announcement",
+  "lang": "en",
+  "points": [
+    "Huang resigned as President, CEO and board member effective immediately; no reason is stated in Nvidia's 8-K release of 12 November 2026.",
+    "CFO Colette Kress serves as interim CEO while keeping the CFO role; the board will consider internal and external candidates.",
+    "Board chair Harvey Jones says operations, customer commitments and the product roadmap continue \"without interruption\"."
+  ],
+  "read": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm",
+  "score": 76,
+  "seen": "2026-11-17T00:34:14Z",
+  "src": {
+    "name": "Nvidia (SEC Form 8-K)",
+    "type": "vendor",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm"
+  },
+  "t": "ai-compute",
+  "take": "The dominant AI-accelerator supplier lost its founder-CEO overnight; GPU-dependent roadmaps should note added vendor and supply-policy risk while the board searches for a successor.",
+  "title": "Nvidia: Jensen Huang resigns as CEO, CFO Colette Kress interim",
+  "via": "audio"
+}

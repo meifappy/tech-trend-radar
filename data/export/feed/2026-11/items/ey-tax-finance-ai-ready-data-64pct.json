@@ -1,0 +1,24 @@
+{
+  "at": "2026-11-11",
+  "img": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/campaigns/tfo-survey/images/ey-rear-view-of-young-woman-standing-above-the-city-at-dawn-background.jpg",
+  "kind": "report",
+  "lang": "en",
+  "points": [
+    "64% of 1,600 CFOs and tax leaders in 30 jurisdictions name insufficient AI-ready data as the top AI barrier; only 16% rate their data handling highly effective.",
+    "Among weak performers, 61% cite data silos and 52% poor data quality.",
+    "77% expect AI agents to benefit the tax function, up from 21% a year earlier, yet 71% remain nascent or exploratory."
+  ],
+  "read": "https://ey.com/en_gl/newsroom/2026/11/ai-ambition-outpaces-data-readiness-in-tax-and-finance-functions-ey-study-finds",
+  "score": 60,
+  "seen": "2026-11-17T00:34:14Z",
+  "src": {
+    "name": "EY",
+    "type": "analyst",
+    "url": "https://ey.com/en_gl/newsroom/2026/11/ai-ambition-outpaces-data-readiness-in-tax-and-finance-functions-ey-study-finds"
+  },
+  "t": "ai-ready-data",
+  "t2": "agentic-ai",
+  "take": "A 1,600-leader survey puts data readiness, not models, as the main brake on AI in finance and tax, even as agent expectations jump.",
+  "title": "EY: 64% of finance leaders say missing AI-ready data blocks AI",
+  "via": "search"
+}
