@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-03",
+  "kind": "report",
+  "lang": "en",
+  "title": "CloudZero: 87% of US finance chiefs raise 2027 AI budgets, 61% cannot justify the spend",
+  "take": "Budgets rise faster than the ability to explain them, and the people saying so are CFOs. Being able to show AI cost per product and team before the next budget round is the cheapest defence; note this is a vendor survey from a cost-management firm.",
+  "points": [
+    "Survey of 252 senior finance leaders at US companies (79% CFOs), fielded August to September 2026.",
+    "87% are increasing FY2027 AI budgets; 61% say they already spend more on AI than they can justify.",
+    "Only 23% both allocate and measure AI spend. The page is undated (metadata last modified 3 November 2026) and its last part was read as a summary."
+  ],
+  "read": "https://www.cloudzero.com/fy2027-ai-spend-survey-report/",
+  "score": 61,
+  "via": "search",
+  "src": {
+    "name": "CloudZero",
+    "type": "platform",
+    "url": "https://www.cloudzero.com/fy2027-ai-spend-survey-report/"
+  },
+  "t": "ai-value",
+  "seen": "2026-12-03T04:15:00Z"
+}

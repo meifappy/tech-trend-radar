@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-03",
+  "lang": "de",
+  "title": "Gerücht, Versprechen, Beleg",
+  "segments": [
+    {
+      "text": "Guten Morgen. Es ist Donnerstag, der 3. Dezember. Der rote Faden heute: Was ist belegt, und was ist nur behauptet? Ein Gerücht über geknackte Verschlüsselung macht die Runde, und das Bundesamt prüft. Amazon verspricht Agenten, die Unternehmensdaten endlich verstehen. Und Finanzchefs geben zu, dass sie ihre Ausgaben für KI kaum noch begründen können. Dazu neue Warnungen des CERT-Bund und eine Frist, die heute endet.",
+      "kind": "intro"
+    },
+    {
+      "text": "Beginnen wir mit dem Gerücht. Im Netz heißt es, ein führendes KI-Labor habe das Verschlüsselungsverfahren RSA mit 2048 Bit gebrochen. Elon Musk hat das am Montag befeuert. Er habe es von mehreren Leuten gehört, schrieb er. Belege nannte er nicht. So berichtet es t-online am Dienstag mit Material der Agenturen. Der Digitalverband Bitkom nennt die Gerüchte unbestätigt. Das Bundesamt für Sicherheit in der Informationstechnik erklärt, seine Fachleute prüften den Sachverhalt intensiv.\n\nBelegt ist etwas anderes, und das ist kaum weniger bemerkenswert. Anthropic hat am Montag mitgeteilt, mit einem noch unveröffentlichten Modell Schwächen in einigen Standards der Post-Quanten-Kryptografie gefunden zu haben. Also in jenen Verfahren, die RSA einmal ablösen sollen. Praktische Folgen für heutige Systeme gebe es nicht, sagt das Unternehmen. Eine Prüfgruppe für Kryptografie-Vorfälle sieht das laut Bericht genauso.\n\nDie Lehre daraus ist keine Panik, sondern Beweglichkeit. Wer Verfahren schnell tauschen kann, muss nicht wissen, welches zuerst fällt.\n\nZu prüfen ist: Gibt es ein Verzeichnis, wo RSA im Einsatz ist, von den Zertifikaten bis zu den Anbindungen der Filialen und Lieferanten? Und lässt sich ein Verfahren dort austauschen, ohne das System neu zu bauen?",
+      "kind": "story",
+      "head": "Verschlüsselung: Ein Gerücht und ein Befund",
+      "t": "quantum-safe",
+      "news": [
+        "rsa-2048-rumour-anthropic-pqc-weaknesses-bsi-checking",
+        "bafin-branson-pqc-2030"
+      ]
+    },
+    {
+      "text": "In Las Vegas ging es am Mittwoch um Daten. Die eigenen Seiten von AWS haben wir wieder nicht gelesen. Wir stützen uns auf ITPro, auf eine Mitschrift der Rede bei Investing.com und auf einen Bericht aus der Entwicklergemeinde.\n\nIm Mittelpunkt steht ein Dienst namens Context. Er verbindet Kataloge, Datenbanken und Dokumentenablagen zu einem Netz aus Begriffen und Beziehungen. Agenten sollen daraus ablesen, was eine Kennzahl im Unternehmen bedeutet und welche Quelle gilt. Laut zwei Berichten ist der Dienst allgemein verfügbar, einem davon zufolge auch in der Region Irland. Das Anlegen und Speichern dieser Netze ist für die Datendienste von AWS kostenlos. Was Abfragen und fremde Quellen kosten, steht nirgends. AWS führt die Bank BBVA an. Dort sei die Trefferquote bei einer Risikobewertung in frühen Tests von 54 auf 89 Prozent gestiegen. Das ist eine Angabe des Kunden, keine unabhängige Messung.\n\nDaneben gibt es Vorschauen für Entwickler. Die Datenbank Aurora erlaubt Abzweigungen, also abgeschottete Kopien der Produktion für Tests und für Programmieragenten. Und der Abfragedienst Athena läuft künftig auf der offenen Technik DuckDB. AWS verspricht bis zu doppeltes Tempo und bis zu halbe Kosten bei großen Datenmengen.\n\nDas trifft einen wunden Punkt im Handel. Laut EHI halten Altsysteme und Datenqualität die Händler beim Einsatz von Agenten zurück.\n\nZu entscheiden ist: Wo liegt die verbindliche Beschreibung der eigenen Daten, im eigenen Katalog oder beim Cloud-Anbieter? Der Einstieg ist kostenlos. Wie teuer ein späterer Wechsel wäre, sollte man vorher klären.",
+      "kind": "story",
+      "head": "AWS: Eine Landkarte der Daten für Agenten",
+      "t": "ai-ready-data",
+      "news": [
+        "aws-reinvent-2026-context-agent-data-layer",
+        "aws-reinvent-2026-aurora-branching-athena-duckdb",
+        "ehi-ki-integration-handel-2026"
+      ]
+    },
+    {
+      "text": "Zum Geld. Der Kostenspezialist CloudZero hat 252 Finanzchefs amerikanischer Unternehmen befragt, im August und September. Es ist die Umfrage eines Anbieters, der an dem Thema verdient. Aufschlussreich sind die Zahlen trotzdem. Fast neun von zehn erhöhen ihr KI-Budget für das kommende Geschäftsjahr. Zugleich sagen sechs von zehn, sie gäben schon heute mehr für KI aus, als sie begründen können. Und nicht einmal jedes vierte Unternehmen ordnet diese Ausgaben zu und misst sie auch.\n\nZu prüfen ist: Lassen sich die eigenen KI-Kosten je Produkt und Team ausweisen? Wer das vor der nächsten Budgetrunde kann, verhandelt mit Zahlen statt mit Hoffnungen.",
+      "kind": "story",
+      "head": "KI-Budgets: Mehr Geld, wenig Nachweis",
+      "t": "ai-value",
+      "news": [
+        "cloudzero-fy2027-ai-spend-survey-finance-leaders"
+      ]
+    },
+    {
+      "text": "Kurz notiert. Der CERT-Bund hat am Mittwoch neue Warnungen veröffentlicht. Als hoch stuft er mehrere Schwachstellen im Ticketsystem Zammad und im Verwaltungswerkzeug Salt ein. Mittlere Einstufungen gibt es für die Zutrittssteuerung Access Manager von dormakaba und für die Virtualisierungsbibliothek libvirt. Gelesen haben wir nur die Liste, nicht die einzelnen Warnungen.\n\nUnd heute endet die Frist der amerikanischen Bundesbehörden für die kritische Lücke im Dateiserver HFS.",
+      "kind": "short",
+      "head": "Kurz notiert",
+      "news": [
+        "cert-bund-2-dec-zammad-salt-dormakaba-libvirt",
+        "cisa-kev-typo3-rejetto-hfs-30-nov"
+      ]
+    },
+    {
+      "text": "Der Blick nach vorn. Das Ergebnis der Prüfung beim Bundesamt steht aus. Sobald es eine Einschätzung gibt, hören Sie sie hier. Anthropic will sein nächstes Modell nun im Januar statt im November bringen. Die Messe von AWS endet morgen, am Freitag. Und für TYPO3 bleibt Montag, der 14. Dezember, der Maßstab.",
+      "kind": "outlook",
+      "head": "Der Blick nach vorn",
+      "t": "quantum-safe"
+    },
+    {
+      "text": "Das war Ihr Morning Briefing. Die Quellen zu jedem Kapitel finden Sie direkt darunter im Radar. Morgen früh geht es weiter. Einen guten Donnerstag.",
+      "kind": "outro"
+    }
+  ],
+  "at": "2026-12-03T04:15:00Z"
+}

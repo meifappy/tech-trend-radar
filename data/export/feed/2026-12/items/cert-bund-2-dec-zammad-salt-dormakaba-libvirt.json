@@ -1,0 +1,22 @@
+{
+  "at": "2026-12-02",
+  "kind": "advisory",
+  "lang": "de",
+  "title": "CERT-Bund: new advisories for Zammad, SaltStack Salt, dormakaba Access Manager and libvirt",
+  "take": "Four products that sit in service desks, server automation, door access and virtualisation. Check which of them run in your estate, including at service providers and in building access, and read the full advisories.",
+  "points": [
+    "2 December: Zammad, several vulnerabilities, rated high (WID-SEC-2026-4933); SaltStack Salt, several vulnerabilities, rated high (WID-SEC-2026-4932).",
+    "dormakaba Access Manager, several vulnerabilities, rated medium (WID-SEC-2026-4934); libvirt, code execution with administrator rights, rated medium (WID-SEC-2026-4935).",
+    "Only the list on the BSI home page was read: 0 CVE ids, versions or exploitation status are known from this run."
+  ],
+  "read": "https://www.bsi.bund.de/",
+  "score": 64,
+  "via": "watch",
+  "src": {
+    "name": "BSI (CERT-Bund)",
+    "type": "public",
+    "url": "https://www.bsi.bund.de/"
+  },
+  "t": "preemptive-defence",
+  "seen": "2026-12-03T04:15:00Z"
+}

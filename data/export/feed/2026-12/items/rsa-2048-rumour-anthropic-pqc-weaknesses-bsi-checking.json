@@ -1,0 +1,23 @@
+{
+  "at": "2026-12-01",
+  "kind": "announcement",
+  "lang": "de",
+  "title": "t-online: RSA-2048 rumour unproven; Anthropic reports weaknesses in post-quantum standards",
+  "take": "Do not act on a rumour, but treat it as a drill: both today's RSA and its planned successors can turn out weaker than assumed. What protects you is crypto-agility, so check whether an inventory of RSA use exists and whether algorithms can be swapped without rebuilding systems.",
+  "points": [
+    "Rumour that a leading AI lab broke RSA-2048: Elon Musk wrote on X on Monday 30 November that he heard it from several people, with 0 evidence; Bitkom calls it unverified, the BSI says its crypto experts are checking intensively.",
+    "Anthropic said on 30 November it found weaknesses in some post-quantum cryptography standards using an unreleased model; it says there is no practical impact on current systems and that a cryptography incident review group agrees. Findings were shared in mid-November.",
+    "Anthropic's next model moves from November to January, a delay of at least 6 weeks. No CVE ids or affected standards are named in the report."
+  ],
+  "read": "https://www.t-online.de/digital/aktuelles/id_101554008/ki-elon-musk-befeuert-geruechte-um-geknackte-verschluesselung.html",
+  "score": 71,
+  "via": "search",
+  "src": {
+    "name": "t-online (with afp and dpa material)",
+    "type": "media",
+    "url": "https://www.t-online.de/digital/aktuelles/id_101554008/ki-elon-musk-befeuert-geruechte-um-geknackte-verschluesselung.html"
+  },
+  "t": "quantum-safe",
+  "t2": "ai-capability",
+  "seen": "2026-12-03T04:15:00Z"
+}

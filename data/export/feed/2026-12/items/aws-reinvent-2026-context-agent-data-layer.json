@@ -1,0 +1,23 @@
+{
+  "at": "2026-12-02",
+  "kind": "announcement",
+  "lang": "en",
+  "title": "AWS: Context maps company data for agents; graph creation free for AWS data stores",
+  "take": "AWS wants the business meaning of data (terms, relations, which source counts) to live in its own managed layer, free at the entry. Decide where the binding description of your data lives before agent teams adopt it by default, and ask what queries and non-AWS sources will cost.",
+  "points": [
+    "Unveiled on 1 December and explained in the Data and AI keynote on 2 December; two secondary pages call it generally available, one lists 3 regions including Europe (Ireland). No AWS page was read.",
+    "Creating and storing context graphs is free for eligible AWS database and analytics services; prices for outside sources and agent queries are not stated. Snowflake and Databricks catalogues are in preview.",
+    "Customer claim relayed by AWS: BBVA loan-risk accuracy rose from 54% to 89% in early tests. The rule checker Greenlight, which builds on Context, is in preview."
+  ],
+  "read": "https://www.itpro.com/it-infrastructure/live/aws-re-invent-2026-all-the-news-updates-and-announcements-from-the-day-one-keynote",
+  "score": 63,
+  "via": "search",
+  "src": {
+    "name": "AWS (reported by ITPro, Investing.com transcript and DEV Community)",
+    "type": "media",
+    "url": "https://www.itpro.com/it-infrastructure/live/aws-re-invent-2026-all-the-news-updates-and-announcements-from-the-day-one-keynote"
+  },
+  "t": "ai-ready-data",
+  "t2": "agentic-ai",
+  "seen": "2026-12-03T04:15:00Z"
+}

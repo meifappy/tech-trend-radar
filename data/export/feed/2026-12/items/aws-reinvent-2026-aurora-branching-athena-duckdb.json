@@ -1,0 +1,22 @@
+{
+  "at": "2026-12-02",
+  "kind": "announcement",
+  "lang": "en",
+  "title": "AWS: Aurora database branching and Athena on DuckDB enter preview",
+  "take": "Database branches give developers and coding agents isolated copies of production, and DuckDB becomes the common SQL engine across AWS analytics. Both are previews with vendor numbers only; worth a test by platform teams, not yet a planning basis.",
+  "points": [
+    "Aurora PostgreSQL database branching (preview): isolated copies of production databases with data masking; data groups put more than 1,000 databases in 1 cluster, each with its own encryption key.",
+    "Athena on DuckDB (preview): AWS claims up to 2x faster and up to 50% cheaper on large datasets; no named benchmark. DuckDB is to follow in EMR and Redshift.",
+    "Open-source release of the distributed DuckDB engine is planned for 2027; Aurora PostgreSQL to S3 Tables replication (Iceberg, within minutes) is also in preview."
+  ],
+  "read": "https://www.investing.com/news/transcripts/aws-at-reinvent-2026-data-becomes-the-ai-battleground-93CH-5062392",
+  "score": 58,
+  "via": "search",
+  "src": {
+    "name": "AWS (reported by Investing.com transcript and ITPro)",
+    "type": "media",
+    "url": "https://www.investing.com/news/transcripts/aws-at-reinvent-2026-data-becomes-the-ai-battleground-93CH-5062392"
+  },
+  "t": "platform-engineering",
+  "seen": "2026-12-03T04:15:00Z"
+}
