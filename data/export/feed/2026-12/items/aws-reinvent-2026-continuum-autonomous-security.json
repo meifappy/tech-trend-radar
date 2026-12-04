@@ -1,0 +1,23 @@
+{
+  "at": "2026-12-01",
+  "seen": "2026-12-04T04:13:00Z",
+  "kind": "announcement",
+  "lang": "en",
+  "title": "AWS: Continuum security service works autonomously; continuous pen testing available",
+  "take": "AWS turns frontier cyber models into a managed defence service, mostly still behind gated previews. Decide whether continuous, machine-run penetration tests fit your release process and who acts on the findings; the figures are vendor claims.",
+  "points": [
+    "5 parts on Amazon's page: Continuum for agents, Continuum for threats and a unified web app in gated preview, software supply chain blocking in preview, continuous penetration testing generally available.",
+    "AWS says the service uses Anthropic's Mythos and OpenAI's GPT-6 Cyber and draws on 200 billion events per minute; eWeek adds coverage of malicious packages, agent skills and MCP servers.",
+    "With it: GPT-6 Cyber on Bedrock for eligible customers and up to 25 million dollars in AWS credits across the programme. Amazon's page gives no day for any item; eWeek is dated 1 December."
+  ],
+  "read": "https://www.aboutamazon.com/md/news/aws/aws-re-invent-2026-ai-news-updates",
+  "score": 63,
+  "via": "search",
+  "src": {
+    "name": "Amazon News (with eWeek)",
+    "type": "platform",
+    "url": "https://www.aboutamazon.com/md/news/aws/aws-re-invent-2026-ai-news-updates"
+  },
+  "t": "preemptive-defence",
+  "t2": "agent-security"
+}

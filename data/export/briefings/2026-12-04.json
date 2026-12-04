@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-04",
+  "lang": "de",
+  "title": "Erst die Pflicht, dann die Kür",
+  "segments": [
+    {
+      "text": "Guten Morgen. Es ist Freitag, der 4. Dezember. Der rote Faden heute: erst die Pflicht, dann die Kür. Die Präsidentin des Bundesamts für Sicherheit in der Informationstechnik sagt, schon beim Basisschutz hapere es. Amazon verkauft derweil die Kür, nämlich eine Abwehr, die selbstständig arbeitet. Dazu kommt ein Werkzeug, das Ausgaben für KI hart begrenzt. Und am Ende ein Blick auf Speicherpreise, Telefonnummern und neue Einkaufshelfer.",
+      "kind": "intro"
+    },
+    {
+      "text": "Beginnen wir mit der Pflicht. Claudia Plattner, die Präsidentin des Bundesamts, hat dem Handelsblatt ein Interview gegeben. Es erscheint in der heutigen Ausgabe. Gelesen haben wir die Meldung der Nachrichtenagentur dts von gestern Abend, nicht das Gespräch selbst.\n\nPlattner hält Unternehmen, Behörden und Betreiber kritischer Infrastrukturen für unzureichend vorbereitet auf Angriffe, die von KI getrieben sind. Die Schwäche sieht sie aber nicht bei raffinierter Technik. Schon beim Basisschutz gebe es erhebliche Defizite. Sie nennt drei Dinge: Netze, die nicht in Abschnitte getrennt sind. Sicherheitsupdates, die verfügbar sind und nicht eingespielt werden. Und den Umgang mit Passwörtern und Zugangsdaten. Große Konzerne wüssten in der Regel, was sie tun. Kleineren fehlten oft Leute und Wissen.\n\nDann der Satz, der aufhorchen lässt. Das Bundesamt will zunächst helfen. Wer aber auf wiederholte Ansprache nicht reagiert, muss mit einer Reaktion rechnen. Gegen Betreiber kritischer Infrastrukturen habe das Amt bereits Bußgeldverfahren eingeleitet. Zahlen dazu nennt die Meldung nicht.\n\nZu prüfen ist: Wie steht es um die drei genannten Punkte in den Filialen, in der Logistik und bei den Dienstleistern? Und wer antwortet, wenn das Bundesamt anklopft?",
+      "kind": "story",
+      "head": "BSI: Die Lücken liegen im Fundament",
+      "t": "cyber-rules",
+      "news": [
+        "bsi-plattner-basisschutz-defizite-bussgeldverfahren",
+        "bsi-agentic-offensive-frameworks-warning"
+      ]
+    },
+    {
+      "text": "Nun zur Kür. Auf seiner Hausmesse in Las Vegas hat AWS einen Sicherheitsdienst namens Continuum vorgestellt. Diesmal haben wir Amazons eigene Nachrichtenseite gelesen, dazu einen Bericht von eWeek vom Dienstag. Einen Tag nennt Amazon für keine der Neuheiten.\n\nContinuum soll Bedrohungen selbstständig aufspüren und auch die eigenen KI-Agenten eines Unternehmens im Blick behalten. Die meisten Teile laufen als geschlossene Vorschau, also nur für ausgewählte Kunden. Allgemein verfügbar ist bisher ein Baustein: der fortlaufende Penetrationstest. Eine Sperre für schädliche Softwarepakete ist in der Vorschau. Nach Angaben von AWS arbeitet der Dienst mit den Sicherheitsmodellen von Anthropic und OpenAI. Er stütze sich auf zweihundert Milliarden Ereignisse pro Minute. Das ist eine Angabe des Herstellers, keine unabhängige Messung.\n\nBemerkenswert ist die Richtung. Die Angreifer nutzen KI bereits im großen Stil, davor hat das Bundesamt Ende November gewarnt. Jetzt wird die Gegenseite zum Produkt aus der Cloud.\n\nZu entscheiden ist: Passt ein Test, der ständig läuft, zum eigenen Ablauf für neue Versionen? Und wer arbeitet die Funde ab? Ein Werkzeug, das Lücken schneller findet, als Teams sie schließen, hilft wenig.",
+      "kind": "story",
+      "head": "AWS Continuum: Abwehr, die selbst handelt",
+      "t": "preemptive-defence",
+      "news": [
+        "aws-reinvent-2026-continuum-autonomous-security",
+        "bsi-agentic-offensive-frameworks-warning"
+      ]
+    },
+    {
+      "text": "Die zweite Neuheit von AWS betrifft das Geld. Gestern ging es hier um Finanzchefs, die ihre Ausgaben für KI kaum begründen können. AWS liefert nun ein Werkzeug dazu. Es heißt Bedrock Gateway und läuft als geschlossene Vorschau.\n\nDamit lassen sich Grenzen in Dollar setzen, je Nutzer, je Gruppe oder je Rolle. Ist die Grenze erreicht, werden Anfragen gestoppt. Änderungen werden protokolliert. Dazu kommt eine Funktion, die innerhalb einer Modellfamilie das passende Modell wählt. Laut eWeek spricht AWS von vierzig bis fünfzig Prozent weniger Kosten bei vergleichbarer Qualität, gemessen in frühen eigenen Tests. Was das Werkzeug selbst kostet, steht nirgends.\n\nZu prüfen ist: Wo wäre ein harter Stopp sinnvoll, und wo wäre er gefährlich? Ein Agent im Kundendienst, der am Monatsende verstummt, ist kein Sparerfolg.",
+      "kind": "story",
+      "head": "Bedrock Gateway: Ein Deckel für KI-Kosten",
+      "t": "ai-value",
+      "news": [
+        "aws-reinvent-2026-bedrock-gateway-spend-limits",
+        "cloudzero-fy2027-ai-spend-survey-finance-leaders"
+      ]
+    },
+    {
+      "text": "Kurz notiert. Die Marktforscher von TrendForce erwarten, dass Arbeitsspeicher noch länger teuer bleibt. Die Preise steigen nach ihrer Prognose im kommenden Jahr langsamer und fallen erst ab Anfang 2028 auf breiter Front. Es ist eine Prognose, und sie hängt an der Nachfrage der Rechenzentren.\n\nDie FIDO-Allianz arbeitet an einem Standard, der den Besitz einer Telefonnummer ohne SMS-Code nachweist. Das berichtet der Fachdienst Biometric Update. Einen Zeitplan gibt es nicht.\n\nUnd die Lebensmittel Zeitung meldet: Die persönlichen Assistenten von OpenAI, genannt Dots, sind in Europa angekommen und geben auch Einkaufstipps. Lesen konnten wir nur den Vorspann.",
+      "kind": "short",
+      "head": "Kurz notiert",
+      "news": [
+        "trendforce-dram-contract-prices-2028-decline-risk",
+        "fido-phone-number-possession-verification-standard",
+        "lz-openai-dots-shopping-assistants-europe"
+      ]
+    },
+    {
+      "text": "Der Blick nach vorn. Die Messe von AWS geht heute zu Ende. Das Ergebnis der Prüfung beim Bundesamt zum Gerücht um RSA steht weiter aus. Für die Lücke in TYPO3 bleibt Montag, der 14. Dezember, der Maßstab. Und wer das Interview mit der Präsidentin des Bundesamts ganz lesen will, findet es heute im Handelsblatt.",
+      "kind": "outlook",
+      "head": "Der Blick nach vorn",
+      "t": "cyber-rules"
+    },
+    {
+      "text": "Das war Ihr Morning Briefing. Die Quellen zu jedem Kapitel finden Sie direkt darunter im Radar. Morgen früh geht es weiter. Einen guten Freitag.",
+      "kind": "outro"
+    }
+  ],
+  "at": "2026-12-04T04:13:00Z"
+}

@@ -1,0 +1,23 @@
+{
+  "at": "2026-12-01",
+  "seen": "2026-12-04T04:13:00Z",
+  "kind": "announcement",
+  "lang": "en",
+  "title": "AWS: Bedrock Gateway sets dollar limits per user, group or role; smart routing in preview",
+  "take": "Hard spending limits for model use move into the platform itself, which is what product-based cost allocation needs. Test in the preview whether a stop at the limit is acceptable for customer-facing agents, and treat the savings figure as an AWS claim.",
+  "points": [
+    "Gateway and smart routing are both in gated preview: dollar limits per user, group or IAM role, requests stop at the limit, changes are logged in CloudTrail.",
+    "Smart routing picks a model within a model family; eWeek reports 40 to 50% lower inference cost at comparable quality in early AWS tests. No price for the gateway is given.",
+    "Alongside: AI Cost Governance and AgentCore cost visibility; AWS claims more than 300,000 organisations run inference on Bedrock. Amazon's page gives no day; eWeek is dated 1 December."
+  ],
+  "read": "https://www.aboutamazon.com/md/news/aws/aws-re-invent-2026-ai-news-updates",
+  "score": 63,
+  "via": "search",
+  "src": {
+    "name": "Amazon News (with eWeek)",
+    "type": "platform",
+    "url": "https://www.aboutamazon.com/md/news/aws/aws-re-invent-2026-ai-news-updates"
+  },
+  "t": "ai-value",
+  "t2": "model-choice"
+}

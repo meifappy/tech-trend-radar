@@ -1,0 +1,22 @@
+{
+  "at": "2026-12-03",
+  "seen": "2026-12-04T04:13:00Z",
+  "kind": "announcement",
+  "lang": "en",
+  "title": "FIDO Alliance: standard in the works to verify phone number possession without SMS codes",
+  "take": "A carrier-backed, cryptographic proof could one day replace the SMS code in sign-up, second factor and account recovery. Nothing to buy yet and no timeline; note it for the roadmap of customer accounts and loyalty apps.",
+  "points": [
+    "3 December 2026: FIDO reposts a Biometric Update report on a Phone Number Possession Verification specification and the design basis for a matching API.",
+    "Proofs are cryptographic and bound to the requesting site; services can rely on the carrier without collecting the phone number. 3 uses named: account opening, second factor, account recovery.",
+    "83% of US adults who use multi-factor sign-in rely on SMS codes, the page says; it builds on concepts from Google and other members. Working group and timeline are not stated."
+  ],
+  "read": "https://fidoalliance.org/biometric-update-fido-is-developing-a-standard-for-verifying-phone-number-possession/",
+  "score": 57,
+  "via": "search",
+  "src": {
+    "name": "FIDO Alliance (repost of Biometric Update)",
+    "type": "public",
+    "url": "https://fidoalliance.org/biometric-update-fido-is-developing-a-standard-for-verifying-phone-number-possession/"
+  },
+  "t": "identity-security"
+}

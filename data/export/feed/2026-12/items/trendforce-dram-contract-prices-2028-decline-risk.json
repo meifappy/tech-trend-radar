@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-30",
+  "seen": "2026-12-04T04:13:00Z",
+  "kind": "report",
+  "lang": "en",
+  "title": "TrendForce: DRAM price rises to narrow in 2027, decline across the board from 2028",
+  "take": "The memory squeeze has a forecast end date, but not soon: prices keep rising, more slowly, through 2027. Do not sign long hardware or cloud price commitments at today's peak without a clause for falling memory costs. This is a forecast, not a measurement.",
+  "points": [
+    "Base case of 30 November 2026: conventional DRAM contract price increases narrow through 2027, may level off in the second half, and fall in all product categories from the first quarter of 2028; the bear case sees the turn in the fourth quarter of 2027.",
+    "Chinese cloud providers began cutting server DRAM demand early in the fourth quarter of 2026; North American providers absorbed the freed supply.",
+    "Related TrendForce figure of 1 December: third-quarter 2026 DRAM revenue rose 24.5% on the quarter. The full report costs 2,500 dollars; only the press text and free summary were read, with 0 quarterly price percentages."
+  ],
+  "read": "https://iconnect007.com/article/152544/dram-contract-prices-face-2028-decline-risks-amid-supply-chain-caution/152541/ein",
+  "score": 70,
+  "via": "search",
+  "src": {
+    "name": "TrendForce (press text, read at iConnect007)",
+    "type": "consultancy",
+    "url": "https://www.trendforce.com/research/download/RP261126CM"
+  },
+  "t": "ai-compute"
+}

@@ -1,0 +1,23 @@
+{
+  "at": "2026-12-03",
+  "seen": "2026-12-04T04:13:00Z",
+  "kind": "announcement",
+  "lang": "de",
+  "title": "BSI: major gaps in basic protection, fine proceedings against KRITIS operators begun",
+  "take": "Germany's cyber authority says the basics, not AI defence, are the weak point, and that it has started to fine operators. Check segmentation, patch status and credential handling in stores, logistics and at suppliers before the supervisor asks.",
+  "points": [
+    "3 December 2026, 22:54: dts agency text on a Handelsblatt interview with BSI president Claudia Plattner for the Friday edition; companies, authorities and KRITIS operators are called insufficiently prepared for AI-driven attacks.",
+    "3 basic gaps named: network segmentation, installing available security updates, handling of passwords and credentials; smaller firms often lack staff and know-how.",
+    "NIS-2 duties apply in Germany since December 2025; the BSI says it helps first, reacts when repeated contact gets no answer, and has already opened fine proceedings against KRITIS operators. 0 figures on cases are given."
+  ],
+  "read": "https://www.finanznachrichten.de/nachrichten-2026-12/70301153-bsi-beklagt-defizite-beim-basisschutz-vor-cyberangriffen-003.htm",
+  "score": 66,
+  "via": "search",
+  "src": {
+    "name": "BSI (reported by dts via FinanzNachrichten, from a Handelsblatt interview)",
+    "type": "media",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70301153-bsi-beklagt-defizite-beim-basisschutz-vor-cyberangriffen-003.htm"
+  },
+  "t": "cyber-rules",
+  "t2": "preemptive-defence"
+}

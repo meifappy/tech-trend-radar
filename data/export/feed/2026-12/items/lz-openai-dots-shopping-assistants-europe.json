@@ -1,0 +1,22 @@
+{
+  "at": "2026-12-03",
+  "seen": "2026-12-04T04:13:00Z",
+  "kind": "announcement",
+  "lang": "de",
+  "title": "Lebensmittel Zeitung: OpenAI's Dots assistants reach Europe and suggest what to buy",
+  "take": "Personal assistants that recommend products are now in front of German shoppers, according to the trade paper. Check how your own range, prices and availability appear to such assistants; details sit behind the paywall and were not read.",
+  "points": [
+    "3 December 2026: LZ reports that Dots, personal AI assistants from OpenAI built on ChatGPT, have arrived in Europe and also give shopping suggestions.",
+    "The lead says some functions available in Germany could already matter for retail; the paper tested them in a chat. Only the lead was readable: 0 retailers, launch dates or figures are confirmed.",
+    "LZ links 2 earlier German cases next to the article: Otto's ChatGPT plugin and Knuspr's ChatGPT connection (neither opened)."
+  ],
+  "read": "https://www.lebensmittelzeitung.net/tech-logistik/nachrichten/agentic-commerce-so-sollen-dots-kunden-beim-shoppen-helfen-194720",
+  "score": 56,
+  "via": "watch",
+  "src": {
+    "name": "Lebensmittel Zeitung (paywalled, lead only)",
+    "type": "media",
+    "url": "https://www.lebensmittelzeitung.net/tech-logistik/nachrichten/agentic-commerce-so-sollen-dots-kunden-beim-shoppen-helfen-194720"
+  },
+  "t": "agentic-commerce"
+}
