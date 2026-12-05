@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-30",
+  "seen": "2026-12-05T04:13:00Z",
+  "kind": "report",
+  "lang": "de",
+  "title": "Borncity: Nextcloud reports five-fold interest as European cloud switching grows",
+  "take": "Demand for European alternatives is rising, but a switch takes one to two years, so the option has to be prepared long before it is needed. These are relayed vendor claims from a round-up without linked sources; use them as a prompt to test your own exit plan, not as market data.",
+  "points": [
+    "Nextcloud reports roughly 5 times the interest since the start of the second Trump term; T-Systems more than 4 times since mid-2025 (both claims, relayed by Borncity on 30 November 2026).",
+    "Migrations usually take 12 to 24 months; Mecklenburg-Vorpommern is moving more than 50,000 public employees from Microsoft to a Nextcloud-based state platform run by DVZ M-V.",
+    "A Council progress report of 26 November proposes 12 instead of 6 months for designating data-centre acceleration zones under the Cloud and AI Development Act; a Microsoft mail outage on 13 November is cited as a driver."
+  ],
+  "read": "https://borncity.com/news/cloud-wechsel-in-europa-nextcloud-interesse-steigt-auf-das-fuenffache/",
+  "score": 57,
+  "via": "search",
+  "src": {
+    "name": "Nextcloud and T-Systems (reported by Borncity, AI-assisted round-up)",
+    "type": "media",
+    "url": "https://borncity.com/news/cloud-wechsel-in-europa-nextcloud-interesse-steigt-auf-das-fuenffache/"
+  },
+  "t": "sovereign-cloud"
+}

@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-24",
+  "seen": "2026-12-05T04:13:00Z",
+  "kind": "report",
+  "lang": "de",
+  "title": "VerkehrsRundschau: ID Logistics says humanoids are 2 to 3 years from small-scale use",
+  "take": "A logistics operator's own account puts humanoid robots well short of warehouse work today: too weak, too slow, too expensive. For distribution centres the nearer question is which tasks need no legs at all; watch, do not budget.",
+  "points": [
+    "A humanoid costs about 100,000 euros today; experts expect 20,000 to 30,000 euros for legged models in the medium term (guest article by the head of ID Logistics Germany, 24 November 2026).",
+    "The firm's test robot lifts up to 3 kg; about 32% of experts in a Fraunhofer IML study want at least 5 kg, 62% of firms see no need to act now, and 90 to 95% of logistics use cases need no legs.",
+    "Its sorting trial works but runs well below manual speed; the firm expects first small-scale use in 2 to 3 years, broad use in 5, and a safety standard from ISO in 2028. The study itself was not opened."
+  ],
+  "read": "https://www.verkehrsrundschau.de/nachrichten/transport-logistik/was-humanoide-leisten-3936525",
+  "score": 56,
+  "via": "search",
+  "src": {
+    "name": "VerkehrsRundschau (guest article by ID Logistics Germany)",
+    "type": "media",
+    "url": "https://www.verkehrsrundschau.de/nachrichten/transport-logistik/was-humanoide-leisten-3936525"
+  },
+  "t": "physical-ai"
+}

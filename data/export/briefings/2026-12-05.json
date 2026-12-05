@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-05",
+  "lang": "de",
+  "title": "Was noch nicht so weit ist",
+  "segments": [
+    {
+      "text": "Guten Morgen. Es ist Samstag, der 5. Dezember. Heute gibt es eine kürzere Ausgabe, denn der Tag ist ruhig. Und viele Seiten von Behörden ließen sich heute früh nicht öffnen. Der rote Faden: Dinge, die noch nicht so weit sind, und was man trotzdem jetzt vorbereiten kann. Es geht um den Wechsel der Cloud und um Roboter auf zwei Beinen.",
+      "kind": "intro"
+    },
+    {
+      "text": "Beginnen wir mit der Cloud. Das Fachblog Borncity hat am Montag zusammengetragen, wie stark die Nachfrage nach europäischen Alternativen wächst. Vorweg die Einordnung: Der Text ist nach eigener Angabe mit Hilfe von KI entstanden und verlinkt seine Quellen nicht. Die Zahlen sind also Angaben der Anbieter, keine Messungen.\n\nNextcloud berichtet demnach von etwa fünfmal so viel Interesse wie zu Beginn der zweiten Amtszeit von Donald Trump. Bei T-Systems sei es mehr als viermal so viel wie Mitte 2025. Als Auslöser nennt der Text auch einen Ausfall von Microsofts Mail- und Bürodiensten am 13. November.\n\nWichtiger als das Interesse ist eine andere Zahl. Ein Umzug dauert in der Regel zwölf bis vierundzwanzig Monate. Mecklenburg-Vorpommern macht es gerade vor. Das Land wechselt von Microsoft auf eine Plattform des landeseigenen Dienstleisters, die auf Nextcloud aufbaut, für mehr als fünfzigtausend Beschäftigte.\n\nZu prüfen ist: Für welche Plattformen gibt es einen Ausstiegsplan, der mehr ist als ein Absatz im Vertrag? Wer ein bis zwei Jahre braucht, muss vorbereitet sein, bevor es eilt.",
+      "kind": "story",
+      "head": "Cloud-Wechsel: Viel Interesse, lange Wege",
+      "t": "sovereign-cloud",
+      "news": [
+        "borncity-nextcloud-interest-fivefold-cloud-switch-europe"
+      ]
+    },
+    {
+      "text": "Nun ins Lager. In der VerkehrsRundschau beschreibt der Deutschlandchef des Logistikers ID Logistics, was humanoide Roboter heute leisten. Der Beitrag ist vom 24. November. Er ist ein Erfahrungsbericht aus eigener Sache, aber ein ungewöhnlich nüchterner.\n\nEin solcher Roboter kostet derzeit rund hunderttausend Euro. Das Testgerät des Unternehmens hebt bis zu drei Kilogramm. In einer Studie des Fraunhofer-Instituts für Materialfluss und Logistik, auf die sich der Autor stützt, hält etwa ein Drittel der Fachleute mindestens fünf Kilogramm für nötig. Sechs von zehn befragten Unternehmen sehen im Moment keinen Handlungsbedarf. Und neun von zehn Aufgaben in der Logistik brauchen gar keine Beine. Die Studie selbst haben wir nicht gelesen.\n\nDer eigene Versuch mit grober Sortierung funktioniert, liegt aber deutlich unter dem Tempo von Menschen. Mit ersten kleinen Serien rechnet das Unternehmen in zwei bis drei Jahren, mit breitem Einsatz in fünf. Das ist eine Erwartung, kein Befund.\n\nZu entscheiden ist heute wenig. Zu prüfen ist: Welche Handgriffe im Verteilzentrum lassen sich mit Technik ohne Beine automatisieren, die es schon gibt? Die Humanoiden gehören auf die Beobachtungsliste, nicht ins Budget.",
+      "kind": "story",
+      "head": "Humanoide im Lager: Drei Kilo sind zu wenig",
+      "t": "physical-ai",
+      "news": [
+        "verkehrsrundschau-id-logistics-humanoids-contract-logistics"
+      ]
+    },
+    {
+      "text": "Kurz notiert, und zwar das, was von der Woche offen bleibt. Das Bundesamt für Sicherheit in der Informationstechnik prüft das Gerücht um die Verschlüsselung RSA. Ein Ergebnis haben wir nicht gesehen. Die Seiten des Amts ließen sich heute allerdings auch nicht öffnen.\n\nDie Messe von AWS ist vorbei. Vieles von dem, was dort gezeigt wurde, läuft als Vorschau. Preise und europäische Regionen fehlen in den Berichten bei vielen Diensten noch.\n\nUnd zur Erinnerung: Die Marktforscher von TrendForce erwarten, dass Arbeitsspeicher erst ab 2028 auf breiter Front billiger wird. Das ist eine Prognose.",
+      "kind": "short",
+      "head": "Kurz notiert",
+      "news": [
+        "rsa-2048-rumour-anthropic-pqc-weaknesses-bsi-checking",
+        "aws-reinvent-2026-bedrock-gateway-spend-limits",
+        "trendforce-dram-contract-prices-2028-decline-risk"
+      ]
+    },
+    {
+      "text": "Der Blick nach vorn. Für die ausgenutzte Lücke im Redaktionssystem TYPO3 läuft die Frist der amerikanischen Bundesbehörden bis Montag in einer Woche, den 14. Dezember. Sie bindet hier niemanden, ist aber ein guter Maßstab. Anthropic will sein nächstes Modell im Januar bringen. Und sobald die Seiten der Behörden wieder lesbar sind, holen wir nach, was dort seit Donnerstag erschienen ist.",
+      "kind": "outlook",
+      "head": "Der Blick nach vorn",
+      "t": "preemptive-defence"
+    },
+    {
+      "text": "Das war Ihr Morning Briefing. Die Quellen zu jedem Kapitel finden Sie direkt darunter im Radar. Morgen früh geht es weiter. Ein schönes Wochenende.",
+      "kind": "outro"
+    }
+  ],
+  "at": "2026-12-05T04:13:00Z"
+}
