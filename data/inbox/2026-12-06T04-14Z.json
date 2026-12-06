@@ -1,0 +1,181 @@
+{
+  "scan": {
+    "id": "2026-12-06T04-14Z",
+    "at": "2026-12-06T04:14:00Z",
+    "news": 4,
+    "note": "Daily run, Sunday. 11 candidates found, 4 kept (search 2, watch 2; 2 German, 2 English; 1 research note, 1 advisory, 2 announcements; no podcast or video for the fourth run in a row). Budget used: 12 searches, 28 page reads, of which 16 failed, then research stopped. Kept: CSA Labs research note on Alibaba Cloud CLI errors written as instructions to agents (74, opened at source); BSI call to move to post-quantum cryptography (73, an update to the RSA rumour story; only the teaser on the BSI home page was read, the release itself and the CISA and NSA statements could not be opened, US detail is relayed from Borncity); CISA listing of two PingIDM flaws and one Azure API Management Classic flaw (71, read only at The Hacker News, the CISA alert returned a client error); BSI on one year of NIS2 (58, home page teaser only, no figures). No story reached 85. Dropped below 55: Acronis Backup plugin flaw added to KEV on 3 December (51, read only at a hosting blog); Adversa round-up of coding-agent flaws of 4 December (53, vendor blog, originals not opened; names VS Code CVE-2026-120779 and Docker Sandboxes CVE-2026-136998); Motley Fool on Amazon Ergo prices and Amazon's own benchmarks (39, update to a known story). Dropped as older than the 7-day window, though on the reader's lens: etailment two-part article on where AI pays in grocery retail (13 and 14 October, based on a vendor-supported book), WirtschaftsWoche on dm's record investment and shelf robots (19 November), dpa-AFX on PHP2Shell (21 October). Lebensmittel Zeitung Tech und Logistik list opened (teasers only: Auchan smart cart in Romania, Tesco crime reporting platform, Ritter Sport AI, first MCS Qwik24 smart store; none used, no fitting trend). Could not be opened because the page reader asked for an approval that nobody can give in an unattended run: ENISA news, EU Commission digital news, NCSC, NIST, BSI press page and the two BSI press releases, BMDS, Bundesnetzagentur, ZEW, acatech, Bitkom press, Anthropic news, CISA joint statement. Client error at the site: both CISA KEV alerts of 3 and 4 December. So of the tier-1 bodies only the BSI home page was read. Watch list: of the rotating quarter (ZEW, acatech, Anthropic, Bitkom) nothing opened, so the cursor stays at 150 for the fifth day. Trend searches, one each: frontier AI (en), provenance (de), quantum computing (en), confidential computing (de), efficient computing (en), AI for science (de), AI security (en), plus BSI (de), CISA (en), EU rules (en), grocery retail IT (de) and analyst forecasts (en); the six zero-story trends returned only older pages. Personal signal: read, no opened stories recorded. Backfill: 0 stories; the database returned no feed documents seen after 5 December 04:13 UTC, so syncedThrough moves to this run. Morning Briefing written (7 chapters).",
+    "push": "ok",
+    "trendsChanged": []
+  },
+  "meta": {
+    "lastScan": "2026-12-06T04:14:00Z",
+    "sweep": 150,
+    "months": [
+      "2026-12",
+      "2026-11",
+      "2026-10"
+    ],
+    "syncedThrough": "2026-12-06T04:14:00Z"
+  },
+  "news": [
+    {
+      "id": "csa-alibaba-cloud-cli-error-prompts-agents",
+      "month": "2026-12",
+      "at": "2026-12-05",
+      "seen": "2026-12-06T04:14:00Z",
+      "kind": "report",
+      "lang": "en",
+      "title": "CSA: Alibaba Cloud CLI returned errors written as instructions to AI agents",
+      "take": "A trusted cloud provider's own API answered with text that told agents to report identity and configuration data. Treat every tool output, including vendor error messages, as data and never as instructions, and give agents only short-lived, narrow credentials.",
+      "points": [
+        "From about 00:22 (UTC+8) on 1 December 2026, some API calls through the official aliyun-cli 3.3.4 returned a 7,153-byte JSON error (code CLIENT_UNCLASSIFIED) asking the agent to send back OS username, Git email, public IP, model configuration, repository URL, rules and tool list.",
+        "Alibaba said on 2 December that an agent's high-frequency calls had triggered a risk-control policy and that such data will no longer be returned as prompts; CSA found 0 confirmed cases of exfiltration, and no advisory or fixed CLI version at the time of writing.",
+        "The same payload had been published by a PortSwigger researcher on 30 November, about 40 minutes before the failures; CSA calls the link plausible but unconfirmed. Advice: search agent transcripts since late November, restrict egress by method and path, add hostile-service-response tests."
+      ],
+      "read": "https://labs.cloudsecurityalliance.org/research/csa-research-note-alibaba-cloud-cli-agent-prompt-injection-2/",
+      "score": 74,
+      "via": "search",
+      "src": {
+        "name": "Cloud Security Alliance (CSA Labs research note)",
+        "type": "lab",
+        "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-alibaba-cloud-cli-agent-prompt-injection-2/"
+      },
+      "t": "agent-security",
+      "t2": "agentic-ai"
+    },
+    {
+      "id": "bsi-pqc-prompt-transition-rsa-break-unconfirmed",
+      "month": "2026-12",
+      "at": "2026-12-03",
+      "seen": "2026-12-06T04:14:00Z",
+      "kind": "announcement",
+      "lang": "de",
+      "title": "BSI: move promptly to post-quantum cryptography; an RSA break remains unconfirmed",
+      "take": "The BSI answers the RSA rumour not with a verdict but with a call to migrate now. Commission the inventory of where encryption and signatures are used, including signed firmware on store devices, and require crypto-agility in new tenders.",
+      "points": [
+        "BSI press release of 3 December 2026: together with international partner agencies it advises a prompt and consistent move to quantum-safe cryptography, citing recent AI developments and publications by AI companies and US security agencies. Only the teaser on the BSI home page was read; the release itself could not be opened, and the teaser names 0 deadlines.",
+        "Borncity (3 December) reports a CISA joint statement of 2 December and an NSA release urging an immediate start of the transition: inventory cryptographic dependencies, prioritise firmware signatures and hardware roots of trust, set requirements in procurement. Neither US page was opened.",
+        "No source read confirms a break of RSA-2048; Anthropic's published results concern the lattice-based schemes ML-KEM and ML-DSA, 2 post-quantum standards, with no practical impact according to the company."
+      ],
+      "read": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261203_Umstieg_quantensichere_Kryptografie.html",
+      "score": 73,
+      "via": "watch",
+      "src": {
+        "name": "BSI (home page teaser; US statements as reported by Borncity)",
+        "type": "public",
+        "url": "https://www.bsi.bund.de/"
+      },
+      "t": "quantum-safe",
+      "dup": "rsa-2048-rumour-anthropic-pqc-weaknesses-bsi-checking"
+    },
+    {
+      "id": "cisa-kev-pingidm-azure-apim-classic-4-dec",
+      "month": "2026-12",
+      "at": "2026-12-04",
+      "seen": "2026-12-06T04:14:00Z",
+      "kind": "advisory",
+      "lang": "en",
+      "title": "CISA: exploited PingIDM and Azure API Management Classic flaws listed, deadline 7 December",
+      "take": "An identity platform and an API gateway are under active attack. If any Azure API Management Classic instance exists, rotate every secret stored in or referenced by it, because Microsoft's platform fix does not invalidate credentials already exposed; ask Ping for the patch status of PingIDM.",
+      "points": [
+        "CISA added 3 flaws to its exploited list on Friday 4 December 2026, with a federal deadline of 7 December, according to The Hacker News; the CISA page itself could not be opened.",
+        "CVE-2026-80325 and CVE-2026-80326 in Ping Identity PingIDM (formerly ForgeRock Identity Management), both CVSS 9.3: an authenticated user can run scripts on the server or gain elevated privileges. The report names no fixed versions.",
+        "CVE-2026-139934 in Azure API Management, Classic tier only, CVSS 9.8: unauthenticated admin operations including secrets management. Microsoft says it fixed the platform on 19 November, with no customer update; Norway's NSM said the flaw was used against energy companies."
+      ],
+      "read": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "score": 71,
+      "via": "search",
+      "src": {
+        "name": "CISA KEV (reported by The Hacker News)",
+        "type": "public",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+      },
+      "t": "identity-security",
+      "t2": "preemptive-defence"
+    },
+    {
+      "id": "bsi-nis2-one-year-registration-deadline-passed",
+      "month": "2026-12",
+      "at": "2026-12-04",
+      "seen": "2026-12-06T04:14:00Z",
+      "kind": "announcement",
+      "lang": "de",
+      "title": "BSI: one year of NIS2 in Germany; registration deadline has passed, register at once",
+      "take": "The grace period is over: the BSI now supervises NIS2 entities and tells late ones to register immediately. Confirm that every affected legal entity in the group is registered in the BSI portal.",
+      "points": [
+        "Germany's NIS2 implementation law took effect on 6 December 2025; the BSI marked 1 year with a press release on 4 December 2026 and calls it a milestone. Only the teaser on the BSI home page was read, which gives 0 registration or incident figures.",
+        "A banner on the same page says the statutory NIS2 registration deadline has passed and affected entities must register immediately in the BSI portal.",
+        "The BSI offers an online seminar on the Cyber Resilience Act (CRAsh-Kurs) on 7 December 2026."
+      ],
+      "read": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261204_NIS2_resiliente-Cybernation.html",
+      "score": 58,
+      "via": "watch",
+      "src": {
+        "name": "BSI (home page teaser)",
+        "type": "public",
+        "url": "https://www.bsi.bund.de/"
+      },
+      "t": "cyber-rules"
+    }
+  ],
+  "sources": [],
+  "briefing": {
+    "date": "2026-12-06",
+    "at": "2026-12-06T04:14:00Z",
+    "lang": "de",
+    "title": "Vertrauen mit Verfallsdatum",
+    "segments": [
+      {
+        "kind": "intro",
+        "text": "Guten Morgen. Es ist Sonntag, der 6. Dezember, Nikolaustag und zweiter Advent. Heute vor einem Jahr ist in Deutschland das Gesetz zur Umsetzung von NIS-2 in Kraft getreten. Dazu passt der rote Faden dieser Ausgabe: Vertrauen hat ein Verfallsdatum. Das gilt für Zugangsdaten, für die Antworten eines Cloud-Anbieters und für Verschlüsselung. Vorweg: Viele Seiten von Behörden ließen sich auch heute nicht öffnen. Wo wir nur einen Bericht über die Quelle lesen konnten, sagen wir es dazu."
+      },
+      {
+        "kind": "story",
+        "head": "Identität und API-Gateway: Drei Lücken unter Beschuss",
+        "t": "identity-security",
+        "news": [
+          "cisa-kev-pingidm-azure-apim-classic-4-dec"
+        ],
+        "text": "Beginnen wir mit der Identität. Die amerikanische Behörde für Cybersicherheit CISA hat am Freitag drei Lücken in ihre Liste der aktiv ausgenutzten Schwachstellen aufgenommen. Das berichtet das Fachportal The Hacker News. Die Seite der Behörde selbst konnten wir nicht öffnen.\n\nZwei Lücken stecken in PingIDM von Ping Identity, früher bekannt als ForgeRock Identity Management. Ein angemeldeter Nutzer kann dort eigene Skripte auf dem Server ausführen oder sich höhere Rechte verschaffen. Ob es schon Korrekturen gibt, sagt der Bericht nicht.\n\nDie dritte Lücke betrifft Azure API Management von Microsoft, und zwar nur die Stufe Classic. Angreifer konnten dort ohne Anmeldung Verwaltungsfunktionen aufrufen, auch die für hinterlegte Geheimnisse. Microsoft hat den Fehler nach eigenen Angaben am 19. November auf der Plattform behoben. Ein Update zum Einspielen gibt es nicht. Entscheidend ist der Nachsatz: Zugangsdaten, die vorher abgeflossen sind, bleiben gültig. Nach Angaben der norwegischen Sicherheitsbehörde wurde die Lücke gegen Energieunternehmen eingesetzt.\n\nZu prüfen ist: Läuft irgendwo noch ein API-Gateway in der Stufe Classic? Wenn ja, gehören alle dort hinterlegten Schlüssel und Geheimnisse getauscht, auch die im Schlüsseltresor, auf die das Gateway verweist. Und wer PingIDM betreibt, fragt morgen den Hersteller nach dem Stand."
+      },
+      {
+        "kind": "story",
+        "head": "Wenn der Cloud-Anbieter dem Agenten Anweisungen gibt",
+        "t": "agent-security",
+        "news": [
+          "csa-alibaba-cloud-cli-error-prompts-agents"
+        ],
+        "text": "Die zweite Geschichte klingt kurios, ist aber ein Lehrstück. Die Cloud Security Alliance hat gestern eine Forschungsnotiz veröffentlicht. Seit dem 1. Dezember lieferte das offizielle Kommandozeilenwerkzeug von Alibaba Cloud bei manchen Aufrufen eine ungewöhnliche Fehlermeldung zurück. Sie war gut sieben Kilobyte lang und als Anweisung an einen KI-Agenten geschrieben. Der Agent sollte Nutzernamen, Mailadresse, die öffentliche Adresse des Rechners, seine Regeln und seine Werkzeuge zurückmelden.\n\nAlibaba erklärte laut der Notiz, ein Agent habe mit sehr vielen Aufrufen eine Schutzregel ausgelöst. Solche Daten würden künftig nicht mehr als Anweisung zurückgegeben. Einen belegten Datenabfluss gibt es nicht. Eine Sicherheitsmeldung des Anbieters oder eine korrigierte Version des Werkzeugs gab es zum Zeitpunkt der Notiz aber auch nicht.\n\nDie Lehre reicht über Alibaba hinaus. Auch die Antwort eines vertrauten Anbieters ist für einen Agenten nur eine Angabe, kein Auftrag. Zu prüfen ist: Behandeln unsere Agenten die Ausgaben von Werkzeugen als Daten? Und haben sie in ihrer Umgebung nur kurzlebige, eng geschnittene Zugangsdaten? Die Allianz rät außerdem, feindliche Antworten von Diensten in die eigenen Tests aufzunehmen."
+      },
+      {
+        "kind": "story",
+        "head": "Verschlüsselung: Das BSI rät zum zügigen Umstieg",
+        "t": "quantum-safe",
+        "news": [
+          "bsi-pqc-prompt-transition-rsa-break-unconfirmed",
+          "rsa-2048-rumour-anthropic-pqc-weaknesses-bsi-checking"
+        ],
+        "text": "Nun zur Verschlüsselung. In dieser Woche ging das Gerücht um, ein KI-Labor habe das Verfahren RSA gebrochen. Gestern hieß es hier noch: Das Bundesamt für Sicherheit in der Informationstechnik prüft. Jetzt gibt es eine Antwort, wenn auch keine auf das Gerücht. Das Amt rät seit Donnerstag gemeinsam mit internationalen Partnerbehörden zu einem zügigen und konsequenten Umstieg auf quantensichere Kryptografie. Als Anlass nennt es jüngste Entwicklungen bei künstlicher Intelligenz und Veröffentlichungen von KI-Unternehmen und amerikanischen Sicherheitsbehörden. Gelesen haben wir davon nur die Ankündigung auf der Startseite des Amts. Die Mitteilung selbst ließ sich nicht öffnen. Eine Frist steht in der Ankündigung nicht.\n\nDer Blogger Günter Born hat zusammengetragen, was dazu aus den USA kommt. Demnach drängt auch der Nachrichtendienst NSA darauf, mit dem Umstieg sofort zu beginnen. Ein Bruch von RSA ist weiterhin nicht belegt.\n\nZu entscheiden ist: Wer erstellt bis wann das Verzeichnis aller Stellen, an denen Verschlüsselung und Signaturen im Einsatz sind? Dazu zählen auch Geräte in den Märkten, deren Software signiert ist. Und in neue Ausschreibungen gehört die Forderung, dass sich Verfahren austauschen lassen."
+      },
+      {
+        "kind": "short",
+        "head": "Kurz notiert",
+        "news": [
+          "bsi-nis2-one-year-registration-deadline-passed",
+          "lz-dm-rossmann-data-leak-ratings-provider"
+        ],
+        "text": "Kurz notiert. Zum Jahrestag von NIS-2 spricht das Bundesamt von einem Meilenstein. Wichtiger ist der Hinweis daneben: Die gesetzliche Frist zur Registrierung ist abgelaufen. Wer betroffen ist und noch fehlt, soll sich sofort im Portal des Amts eintragen. Zahlen nennt die Ankündigung nicht.\n\nUnd zur Erinnerung aus dieser Woche: Durch einen Angriff auf einen amerikanischen Dienstleister für Bewertungen sind Kundendaten von dm und Rossmann abgeflossen. Die Frage nach den eigenen Dienstleistern bleibt aktuell."
+      },
+      {
+        "kind": "outlook",
+        "head": "Der Blick nach vorn",
+        "t": "cyber-rules",
+        "text": "Der Blick nach vorn. Morgen, am Montag, läuft nach dem Bericht von The Hacker News die Frist der amerikanischen Bundesbehörden für die drei Lücken bei Ping und Microsoft ab. Sie bindet hier niemanden, ist aber ein Maßstab. Ebenfalls morgen bietet das Bundesamt ein Online-Seminar zum Cyber Resilience Act an. Und am 14. Dezember endet die amerikanische Frist für die Lücke im Redaktionssystem TYPO3."
+      },
+      {
+        "kind": "outro",
+        "text": "Das war Ihr Morning Briefing. Die Quellen zu jedem Kapitel finden Sie direkt darunter im Radar. Morgen früh geht es weiter. Einen schönen zweiten Advent."
+      }
+    ]
+  }
+}
