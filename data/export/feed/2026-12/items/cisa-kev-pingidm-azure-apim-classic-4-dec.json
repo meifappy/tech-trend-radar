@@ -1,0 +1,23 @@
+{
+  "at": "2026-12-04",
+  "seen": "2026-12-06T04:14:00Z",
+  "kind": "advisory",
+  "lang": "en",
+  "title": "CISA: exploited PingIDM and Azure API Management Classic flaws listed, deadline 7 December",
+  "take": "An identity platform and an API gateway are under active attack. If any Azure API Management Classic instance exists, rotate every secret stored in or referenced by it, because Microsoft's platform fix does not invalidate credentials already exposed; ask Ping for the patch status of PingIDM.",
+  "points": [
+    "CISA added 3 flaws to its exploited list on Friday 4 December 2026, with a federal deadline of 7 December, according to The Hacker News; the CISA page itself could not be opened.",
+    "CVE-2026-80325 and CVE-2026-80326 in Ping Identity PingIDM (formerly ForgeRock Identity Management), both CVSS 9.3: an authenticated user can run scripts on the server or gain elevated privileges. The report names no fixed versions.",
+    "CVE-2026-139934 in Azure API Management, Classic tier only, CVSS 9.8: unauthenticated admin operations including secrets management. Microsoft says it fixed the platform on 19 November, with no customer update; Norway's NSM said the flaw was used against energy companies."
+  ],
+  "read": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+  "score": 71,
+  "via": "search",
+  "src": {
+    "name": "CISA KEV (reported by The Hacker News)",
+    "type": "public",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+  },
+  "t": "identity-security",
+  "t2": "preemptive-defence"
+}

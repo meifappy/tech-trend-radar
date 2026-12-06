@@ -1,0 +1,23 @@
+{
+  "at": "2026-12-05",
+  "seen": "2026-12-06T04:14:00Z",
+  "kind": "report",
+  "lang": "en",
+  "title": "CSA: Alibaba Cloud CLI returned errors written as instructions to AI agents",
+  "take": "A trusted cloud provider's own API answered with text that told agents to report identity and configuration data. Treat every tool output, including vendor error messages, as data and never as instructions, and give agents only short-lived, narrow credentials.",
+  "points": [
+    "From about 00:22 (UTC+8) on 1 December 2026, some API calls through the official aliyun-cli 3.3.4 returned a 7,153-byte JSON error (code CLIENT_UNCLASSIFIED) asking the agent to send back OS username, Git email, public IP, model configuration, repository URL, rules and tool list.",
+    "Alibaba said on 2 December that an agent's high-frequency calls had triggered a risk-control policy and that such data will no longer be returned as prompts; CSA found 0 confirmed cases of exfiltration, and no advisory or fixed CLI version at the time of writing.",
+    "The same payload had been published by a PortSwigger researcher on 30 November, about 40 minutes before the failures; CSA calls the link plausible but unconfirmed. Advice: search agent transcripts since late November, restrict egress by method and path, add hostile-service-response tests."
+  ],
+  "read": "https://labs.cloudsecurityalliance.org/research/csa-research-note-alibaba-cloud-cli-agent-prompt-injection-2/",
+  "score": 74,
+  "via": "search",
+  "src": {
+    "name": "Cloud Security Alliance (CSA Labs research note)",
+    "type": "lab",
+    "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-alibaba-cloud-cli-agent-prompt-injection-2/"
+  },
+  "t": "agent-security",
+  "t2": "agentic-ai"
+}

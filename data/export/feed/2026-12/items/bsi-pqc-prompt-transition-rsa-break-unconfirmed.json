@@ -1,0 +1,23 @@
+{
+  "at": "2026-12-03",
+  "seen": "2026-12-06T04:14:00Z",
+  "kind": "announcement",
+  "lang": "de",
+  "title": "BSI: move promptly to post-quantum cryptography; an RSA break remains unconfirmed",
+  "take": "The BSI answers the RSA rumour not with a verdict but with a call to migrate now. Commission the inventory of where encryption and signatures are used, including signed firmware on store devices, and require crypto-agility in new tenders.",
+  "points": [
+    "BSI press release of 3 December 2026: together with international partner agencies it advises a prompt and consistent move to quantum-safe cryptography, citing recent AI developments and publications by AI companies and US security agencies. Only the teaser on the BSI home page was read; the release itself could not be opened, and the teaser names 0 deadlines.",
+    "Borncity (3 December) reports a CISA joint statement of 2 December and an NSA release urging an immediate start of the transition: inventory cryptographic dependencies, prioritise firmware signatures and hardware roots of trust, set requirements in procurement. Neither US page was opened.",
+    "No source read confirms a break of RSA-2048; Anthropic's published results concern the lattice-based schemes ML-KEM and ML-DSA, 2 post-quantum standards, with no practical impact according to the company."
+  ],
+  "read": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261203_Umstieg_quantensichere_Kryptografie.html",
+  "score": 73,
+  "via": "watch",
+  "src": {
+    "name": "BSI (home page teaser; US statements as reported by Borncity)",
+    "type": "public",
+    "url": "https://www.bsi.bund.de/"
+  },
+  "t": "quantum-safe",
+  "dup": "rsa-2048-rumour-anthropic-pqc-weaknesses-bsi-checking"
+}

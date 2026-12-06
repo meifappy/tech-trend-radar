@@ -1,0 +1,22 @@
+{
+  "at": "2026-12-04",
+  "seen": "2026-12-06T04:14:00Z",
+  "kind": "announcement",
+  "lang": "de",
+  "title": "BSI: one year of NIS2 in Germany; registration deadline has passed, register at once",
+  "take": "The grace period is over: the BSI now supervises NIS2 entities and tells late ones to register immediately. Confirm that every affected legal entity in the group is registered in the BSI portal.",
+  "points": [
+    "Germany's NIS2 implementation law took effect on 6 December 2025; the BSI marked 1 year with a press release on 4 December 2026 and calls it a milestone. Only the teaser on the BSI home page was read, which gives 0 registration or incident figures.",
+    "A banner on the same page says the statutory NIS2 registration deadline has passed and affected entities must register immediately in the BSI portal.",
+    "The BSI offers an online seminar on the Cyber Resilience Act (CRAsh-Kurs) on 7 December 2026."
+  ],
+  "read": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261204_NIS2_resiliente-Cybernation.html",
+  "score": 58,
+  "via": "watch",
+  "src": {
+    "name": "BSI (home page teaser)",
+    "type": "public",
+    "url": "https://www.bsi.bund.de/"
+  },
+  "t": "cyber-rules"
+}

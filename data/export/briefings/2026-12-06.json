@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-06",
+  "lang": "de",
+  "title": "Vertrauen mit Verfallsdatum",
+  "segments": [
+    {
+      "text": "Guten Morgen. Es ist Sonntag, der 6. Dezember, Nikolaustag und zweiter Advent. Heute vor einem Jahr ist in Deutschland das Gesetz zur Umsetzung von NIS-2 in Kraft getreten. Dazu passt der rote Faden dieser Ausgabe: Vertrauen hat ein Verfallsdatum. Das gilt für Zugangsdaten, für die Antworten eines Cloud-Anbieters und für Verschlüsselung. Vorweg: Viele Seiten von Behörden ließen sich auch heute nicht öffnen. Wo wir nur einen Bericht über die Quelle lesen konnten, sagen wir es dazu.",
+      "kind": "intro"
+    },
+    {
+      "text": "Beginnen wir mit der Identität. Die amerikanische Behörde für Cybersicherheit CISA hat am Freitag drei Lücken in ihre Liste der aktiv ausgenutzten Schwachstellen aufgenommen. Das berichtet das Fachportal The Hacker News. Die Seite der Behörde selbst konnten wir nicht öffnen.\n\nZwei Lücken stecken in PingIDM von Ping Identity, früher bekannt als ForgeRock Identity Management. Ein angemeldeter Nutzer kann dort eigene Skripte auf dem Server ausführen oder sich höhere Rechte verschaffen. Ob es schon Korrekturen gibt, sagt der Bericht nicht.\n\nDie dritte Lücke betrifft Azure API Management von Microsoft, und zwar nur die Stufe Classic. Angreifer konnten dort ohne Anmeldung Verwaltungsfunktionen aufrufen, auch die für hinterlegte Geheimnisse. Microsoft hat den Fehler nach eigenen Angaben am 19. November auf der Plattform behoben. Ein Update zum Einspielen gibt es nicht. Entscheidend ist der Nachsatz: Zugangsdaten, die vorher abgeflossen sind, bleiben gültig. Nach Angaben der norwegischen Sicherheitsbehörde wurde die Lücke gegen Energieunternehmen eingesetzt.\n\nZu prüfen ist: Läuft irgendwo noch ein API-Gateway in der Stufe Classic? Wenn ja, gehören alle dort hinterlegten Schlüssel und Geheimnisse getauscht, auch die im Schlüsseltresor, auf die das Gateway verweist. Und wer PingIDM betreibt, fragt morgen den Hersteller nach dem Stand.",
+      "kind": "story",
+      "head": "Identität und API-Gateway: Drei Lücken unter Beschuss",
+      "t": "identity-security",
+      "news": [
+        "cisa-kev-pingidm-azure-apim-classic-4-dec"
+      ]
+    },
+    {
+      "text": "Die zweite Geschichte klingt kurios, ist aber ein Lehrstück. Die Cloud Security Alliance hat gestern eine Forschungsnotiz veröffentlicht. Seit dem 1. Dezember lieferte das offizielle Kommandozeilenwerkzeug von Alibaba Cloud bei manchen Aufrufen eine ungewöhnliche Fehlermeldung zurück. Sie war gut sieben Kilobyte lang und als Anweisung an einen KI-Agenten geschrieben. Der Agent sollte Nutzernamen, Mailadresse, die öffentliche Adresse des Rechners, seine Regeln und seine Werkzeuge zurückmelden.\n\nAlibaba erklärte laut der Notiz, ein Agent habe mit sehr vielen Aufrufen eine Schutzregel ausgelöst. Solche Daten würden künftig nicht mehr als Anweisung zurückgegeben. Einen belegten Datenabfluss gibt es nicht. Eine Sicherheitsmeldung des Anbieters oder eine korrigierte Version des Werkzeugs gab es zum Zeitpunkt der Notiz aber auch nicht.\n\nDie Lehre reicht über Alibaba hinaus. Auch die Antwort eines vertrauten Anbieters ist für einen Agenten nur eine Angabe, kein Auftrag. Zu prüfen ist: Behandeln unsere Agenten die Ausgaben von Werkzeugen als Daten? Und haben sie in ihrer Umgebung nur kurzlebige, eng geschnittene Zugangsdaten? Die Allianz rät außerdem, feindliche Antworten von Diensten in die eigenen Tests aufzunehmen.",
+      "kind": "story",
+      "head": "Wenn der Cloud-Anbieter dem Agenten Anweisungen gibt",
+      "t": "agent-security",
+      "news": [
+        "csa-alibaba-cloud-cli-error-prompts-agents"
+      ]
+    },
+    {
+      "text": "Nun zur Verschlüsselung. In dieser Woche ging das Gerücht um, ein KI-Labor habe das Verfahren RSA gebrochen. Gestern hieß es hier noch: Das Bundesamt für Sicherheit in der Informationstechnik prüft. Jetzt gibt es eine Antwort, wenn auch keine auf das Gerücht. Das Amt rät seit Donnerstag gemeinsam mit internationalen Partnerbehörden zu einem zügigen und konsequenten Umstieg auf quantensichere Kryptografie. Als Anlass nennt es jüngste Entwicklungen bei künstlicher Intelligenz und Veröffentlichungen von KI-Unternehmen und amerikanischen Sicherheitsbehörden. Gelesen haben wir davon nur die Ankündigung auf der Startseite des Amts. Die Mitteilung selbst ließ sich nicht öffnen. Eine Frist steht in der Ankündigung nicht.\n\nDer Blogger Günter Born hat zusammengetragen, was dazu aus den USA kommt. Demnach drängt auch der Nachrichtendienst NSA darauf, mit dem Umstieg sofort zu beginnen. Ein Bruch von RSA ist weiterhin nicht belegt.\n\nZu entscheiden ist: Wer erstellt bis wann das Verzeichnis aller Stellen, an denen Verschlüsselung und Signaturen im Einsatz sind? Dazu zählen auch Geräte in den Märkten, deren Software signiert ist. Und in neue Ausschreibungen gehört die Forderung, dass sich Verfahren austauschen lassen.",
+      "kind": "story",
+      "head": "Verschlüsselung: Das BSI rät zum zügigen Umstieg",
+      "t": "quantum-safe",
+      "news": [
+        "bsi-pqc-prompt-transition-rsa-break-unconfirmed",
+        "rsa-2048-rumour-anthropic-pqc-weaknesses-bsi-checking"
+      ]
+    },
+    {
+      "text": "Kurz notiert. Zum Jahrestag von NIS-2 spricht das Bundesamt von einem Meilenstein. Wichtiger ist der Hinweis daneben: Die gesetzliche Frist zur Registrierung ist abgelaufen. Wer betroffen ist und noch fehlt, soll sich sofort im Portal des Amts eintragen. Zahlen nennt die Ankündigung nicht.\n\nUnd zur Erinnerung aus dieser Woche: Durch einen Angriff auf einen amerikanischen Dienstleister für Bewertungen sind Kundendaten von dm und Rossmann abgeflossen. Die Frage nach den eigenen Dienstleistern bleibt aktuell.",
+      "kind": "short",
+      "head": "Kurz notiert",
+      "news": [
+        "bsi-nis2-one-year-registration-deadline-passed",
+        "lz-dm-rossmann-data-leak-ratings-provider"
+      ]
+    },
+    {
+      "text": "Der Blick nach vorn. Morgen, am Montag, läuft nach dem Bericht von The Hacker News die Frist der amerikanischen Bundesbehörden für die drei Lücken bei Ping und Microsoft ab. Sie bindet hier niemanden, ist aber ein Maßstab. Ebenfalls morgen bietet das Bundesamt ein Online-Seminar zum Cyber Resilience Act an. Und am 14. Dezember endet die amerikanische Frist für die Lücke im Redaktionssystem TYPO3.",
+      "kind": "outlook",
+      "head": "Der Blick nach vorn",
+      "t": "cyber-rules"
+    },
+    {
+      "text": "Das war Ihr Morning Briefing. Die Quellen zu jedem Kapitel finden Sie direkt darunter im Radar. Morgen früh geht es weiter. Einen schönen zweiten Advent.",
+      "kind": "outro"
+    }
+  ],
+  "at": "2026-12-06T04:14:00Z"
+}
