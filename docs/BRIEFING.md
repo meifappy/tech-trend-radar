@@ -5,15 +5,53 @@ a newspaper's morning letter: one voice, a clear thread, and for every story the
 
 ## Editorial rules
 
-- Language: German, written for the ear. Short sentences, no brackets, no lists, numbers the way one says them
-  ("drei von vier", "bis Mittwoch, den 2. Dezember"). English terms only where there is no German one.
-- Length: 550 to 750 words, about four to five minutes. Five to seven chapters: greeting with the day's thread,
-  two or three main stories, "Kurz notiert", "Der Blick nach vorn", sign-off.
+The edition is heard, not read: in the car, in the kitchen, on the way to the first meeting. Write it the way a
+good podcast host talks to one listener who is short of time and knows the trade.
+
+**Language: Denglisch, the way IT people in Germany really talk.**
+- German sentences, English terms of the trade. Cloud, Agent, Release, Rollout, Patch, Deadline, Roadmap, Use Case,
+  Gateway, Secrets, Budget stay English. Never translate stiffly: "CLI-Tool", not "Kommandozeilenwerkzeug"; "CMS",
+  not "Redaktionssystem"; "Security-Update", not "Sicherheitsaktualisierung".
+- Product, company and programme names in their original form. Address the listener with "Sie".
+- No officialese and no noun chains. Verbs carry the sentence. "AWS deckelt die Kosten", not "Es erfolgt eine
+  Deckelung der Kosten durch AWS".
+
+**For the ear.**
+- One thought per sentence, rarely more than 18 words. Put the news first, the source after ("…, berichtet The
+  Hacker News").
+- No brackets, lists, slashes, URLs, CVE numbers or version strings. Say "eine kritische Lücke in PingIDM", not
+  the identifier; the identifier is in the story below the chapter.
+- Numbers as one says them, rounded, at most two per sentence: "drei von vier", "gut sechshundert Firmen",
+  "bis Montag, den 14. Dezember".
+- Vary the rhythm: a short sentence after two longer ones. A question now and then. No formula that returns every
+  day ("Zu prüfen ist", "Kurz notiert, und zwar").
+
+**Every main story has four beats.**
+1. The hook: one sentence that says why this matters to a technology leader in retail today.
+2. What happened: the fact, the number, the date, the source.
+3. What it means for stores, supply chain, platforms or budget. Concrete, not "bleibt spannend".
+4. The next step: one thing to ask, check or decide this week, in plain words, and whose desk it belongs on.
+
+**The edition has a thread.** The greeting names the day and teases the stories in two or three sentences, like a
+radio opener. Chapters hand over to each other ("Vom Budget zur Security: …"). The sign-off is one or two
+sentences, never the same two days running.
+
+**No shop talk.** Nothing about the scan itself: no pages that could not be opened, no budgets, no "wir holen
+nach". If only a report about a source was read, the attribution says so in passing ("laut Handelsblatt") and that
+is enough. What could not be verified is left out and goes into the scan note.
+
+**Rules that do not bend.**
+- Length: 550 to 750 words, about four to five minutes. Five to seven chapters: greeting, two or three main
+  stories, "Kurz notiert", "Der Blick nach vorn", sign-off.
 - Every factual claim comes from a story in the radar's feed (new that morning or from the last days) that was
-  opened at its source. Forecasts are called forecasts, vendor claims are called claims. No invented quotes.
-- Every main story ends with what a technology leader in retail should check or decide.
+  opened at its source. Forecasts are called forecasts, vendor claims are called claims, each with one short
+  word, not a paragraph. No invented quotes.
 - The site and its repository are public: never name the reader, an employer or anything personal.
 - A quiet day gets a shorter edition, never filler. No edition is better than an unverified one.
+
+**`say`: when the voice needs help.** The neural voice reads German with English terms well. Where a written
+form would still be misread, give the chapter a `say` text: the same chapter in spoken spelling ("Typo drei",
+"S A P", "Version vierzehn"). `text` stays the form one reads on the page.
 
 ## Data
 

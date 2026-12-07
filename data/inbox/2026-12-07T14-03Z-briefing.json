@@ -1,0 +1,43 @@
+{
+  "briefing": {
+    "date": "2026-12-07",
+    "at": "2026-12-07T14:03:00Z",
+    "lang": "de",
+    "title": "Speicher bleibt teuer: Was das fürs Budget heißt",
+    "segments": [
+      {
+        "kind": "intro",
+        "text": "Guten Morgen, es ist Montag, der 7. Dezember. Die Nachrichtenlage ist heute ruhig. Deshalb gibt es eine kurze Ausgabe mit einem Thema, das gerade in jede Budget-Runde gehört: Arbeitsspeicher. Er ist teuer, und er bleibt es noch eine ganze Weile. Dazu kommen zwei Security-Deadlines für diese Woche und ein Blick auf die Modell-Roadmap für Anfang 2027."
+      },
+      {
+        "kind": "story",
+        "head": "Speicherpreise: Entspannung erst 2028",
+        "t": "ai-compute",
+        "news": [
+          "trendforce-dram-contract-prices-2028-decline-risk",
+          "bitkom-speicherpreise-it-investitionen"
+        ],
+        "text": "Wer gerade Hardware fürs nächste Jahr plant, kennt das: Die Angebote fallen höher aus als gedacht. Der Treiber ist Arbeitsspeicher, denn die KI-Rechenzentren kaufen den Markt leer.\n\nJetzt gibt es eine Prognose, wie lange das so bleibt. Die Marktforscher von TrendForce erwarten: Die Preise steigen 2027 weiter, nur langsamer. In der zweiten Jahreshälfte könnten sie ein Plateau erreichen. Wirklich billiger wird es erst Anfang 2028, dann aber quer durch alle Produktgruppen. In einem zweiten Szenario kommt die Wende ein Quartal früher. Wohlgemerkt: Das ist eine Prognose, keine Messung. Aber sie gibt der Planung einen Horizont.\n\nWie stark das schon durchschlägt, zeigt eine Umfrage von Bitkom unter gut sechshundert deutschen Unternehmen. Drei von vier zahlen mehr für ihre IT-Ausstattung als vor einem Jahr. Und sie reagieren: Gut zwei Drittel der Betroffenen nutzen ihre Geräte einfach länger. Fast die Hälfte schiebt Käufe. Knapp ein Viertel legt ganze Projekte auf Eis.\n\nIm Handel ist das kein reines Rechenzentrums-Thema. Speicher steckt in jeder Kasse, in jedem Handheld und in jedem Server im Markt. Zwei Fragen gehören deshalb diese Woche auf den Tisch. Erstens, der Lifecycle: Welcher Hardware-Refresh lässt sich um ein Jahr strecken, ohne dass die Security-Updates auslaufen? Zweitens, die Verträge: Wer jetzt mehrjährig Hardware oder Cloud-Kapazität einkauft, sollte eine Preisklausel verhandeln, die sinkende Speicherkosten weitergibt. Sonst ist der Höchstpreis von heute für Jahre festgeschrieben."
+      },
+      {
+        "kind": "short",
+        "head": "Kurz notiert",
+        "news": [
+          "cisa-kev-pingidm-azure-apim-classic-4-dec",
+          "cisa-kev-typo3-rejetto-hfs-30-nov"
+        ],
+        "text": "Vom Budget zur Security, mit zwei Terminen für die Teams. Heute läuft die Frist ab, die die US-Behörde CISA ihren Bundesbehörden für drei aktiv ausgenutzte Lücken gesetzt hat. Das berichtet The Hacker News. Betroffen sind PingIDM von Ping Identity und Azure API Management im Classic-Tier. Bei Azure reicht der Fix von Microsoft allein nicht. Secrets, die vorher abgeflossen sind, bleiben gültig. Sie müssen rotiert werden.\n\nUnd nächsten Montag, am 14. Dezember, endet die Frist für die Lücke im CMS TYPO3. Die Patches gibt es seit Mitte November. Ein kurzer Check bei Web-Team und Agenturen lohnt sich."
+      },
+      {
+        "kind": "outlook",
+        "head": "Der Blick nach vorn",
+        "t": "model-choice",
+        "text": "Der Blick nach vorn geht auf die Modell-Roadmap. Anthropic verschiebt sein nächstes Modell um mindestens sechs Wochen, um an der Sicherheit zu arbeiten. Das berichtet Al Jazeera. Wer für das erste Quartal einen Use Case auf ein Modell baut, das es noch gar nicht gibt, braucht einen Plan B. Am besten mit einem zweiten Anbieter."
+      },
+      {
+        "kind": "outro",
+        "text": "Das war das Morning Briefing für heute, kurz und hoffentlich nützlich. Alle Quellen stehen unter den Kapiteln im Radar. Kommen Sie gut in die Woche."
+      }
+    ]
+  }
+}

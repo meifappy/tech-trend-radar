@@ -51,17 +51,28 @@ SAY_DE = {
 }
 
 
-def spoken(text, lang):
+# The neural voices (Edge, Azure, Gemini) speak German with English terms on their own. They only get help with
+# signs and written short forms; spelling words out letter by letter would make them sound worse.
+SAY_NEURAL_DE = {
+    'NIS2': 'NIS 2', 'NIS-2': 'NIS 2', 're:Invent': 'Re-Invent', 'TYPO3': 'Typo 3', 'KRITIS': 'Kritis', 'vs.': 'gegen',
+    'z. B.': 'zum Beispiel', 'z.B.': 'zum Beispiel', 'u. a.': 'unter anderem', 'bzw.': 'beziehungsweise', 'ca.': 'circa',
+    'd. h.': 'das heißt', 'd.h.': 'das heißt', 'Mrd.': 'Milliarden', 'Mio.': 'Millionen', 'inkl.': 'inklusive',
+    '24/7': 'rund um die Uhr', '%': ' Prozent', '&': ' und ', '§': 'Paragraf ', '€': ' Euro', '$': ' Dollar',
+}
+
+
+def spoken(text, lang, table=None):
     """The text as the voice should read it: one line, typographic marks the voice trips over removed."""
+    table = SAY_DE if table is None else table
     t = re.sub(r'\s+', ' ', str(text)).strip()
     t = t.replace('„', '').replace('“', '').replace('”', '').replace('"', '').replace('»', '').replace('«', '')
     t = t.replace('–', ', ').replace('—', ', ').replace('…', '.')
     if lang == 'de':
-        for k in sorted(SAY_DE, key=len, reverse=True):
+        for k in sorted(table, key=len, reverse=True):
             if re.match(r'^\w', k) and re.search(r'\w$', k):
-                t = re.sub(r'(?<!\w)' + re.escape(k) + r'(?!\w)', SAY_DE[k], t)
+                t = re.sub(r'(?<!\w)' + re.escape(k) + r'(?!\w)', table[k], t)
             else:
-                t = t.replace(k, SAY_DE[k])
+                t = t.replace(k, table[k])
         t = re.sub(r'(?<![\d.])(\d{1,2})\.(\d{1,2})\.(\d{1,2})(?![\d.])', r'\1 Punkt \2 Punkt \3', t)  # version 5.3.2
         t = re.sub(r'(\d)\.(\d{3})(?!\d)', r'\1\2', t)  # 12.500 is twelve thousand five hundred, not a date
     return re.sub(r'\s+', ' ', re.sub(r'\s+([,.!?])', r'\1', t)).strip()
@@ -117,8 +128,12 @@ def synth_gemini(texts, lang, tmp):
     """Gemini TTS: one request per chapter, paced for the free tier (3 requests a minute)."""
     key, voice = os.environ['GEMINI_API_KEY'], voice_of('gemini', lang)
     models = [m for m in (os.environ.get('GEMINI_TTS_MODEL'), 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-preview-tts') if m]
-    style = ('Lies den folgenden Text ruhig, klar und freundlich vor, wie ein Radiomoderator am Morgen:\n\n' if lang == 'de'
-             else 'Read the following text calmly, clearly and warmly, like a morning radio host:\n\n')
+    style = ('Du moderierst ein Tech-Briefing am Morgen für IT-Führungskräfte. Sprich natürlich, warm und zügig wie ein guter '
+             'Podcast-Host: klare Betonung, lebendige Satzmelodie, kleine Pausen zwischen den Gedanken, nie monoton. '
+             'Englische Fachbegriffe, Produkt- und Firmennamen sprichst du englisch aus, alles andere deutsch. '
+             'Lies genau diesen Text vor:\n\n' if lang == 'de'
+             else 'You host a morning tech briefing for technology leaders. Speak naturally, warmly and briskly like a good '
+                  'podcast host, with clear emphasis and short pauses between thoughts. Read exactly this text:\n\n')
     paths, model = [], None
     for i, t in enumerate(texts):
         body = json.dumps({'contents': [{'parts': [{'text': style + t}]}], 'generationConfig': {
@@ -267,12 +282,13 @@ def editions(export):
             continue
         lang = 'en' if doc.get('lang') == 'en' else 'de'
         texts = [spoken(s.get('say') or s.get('text'), lang) for s in segs]          # for Piper: spelled out
-        plain = [re.sub(r'\s+', ' ', str(s.get('say') or s.get('text'))).strip() for s in segs]  # for hosted voices
+        neural = SAY_NEURAL_DE if lang == 'de' else {}
         paras = [paragraphs(s.get('say') or s.get('text')) for s in segs]            # for the pauses between paragraphs
+        plain = [' '.join(spoken(p, lang, neural) for p in ps) for ps in paras]      # for the neural voices
         if sum(len(t) for t in texts) > MAX_CHARS:
             continue
         first = engines()[0]
-        digest = hashlib.sha256(json.dumps([3, lang, first, voice_of(first, lang), plain], ensure_ascii=False).encode('utf-8')).hexdigest()[:16]
+        digest = hashlib.sha256(json.dumps([4, lang, first, voice_of(first, lang), plain], ensure_ascii=False).encode('utf-8')).hexdigest()[:16]
         out.append({'day': day, 'doc': doc, 'lang': lang, 'texts': texts, 'plain': plain, 'paras': paras, 'hash': digest})
     return out
 
@@ -346,7 +362,7 @@ def record(e, public, audio, voices):
                 elif eng == 'azure':
                     parts, used = synth_azure(e['plain'], lang, tmp)
                 elif eng == 'edge':
-                    parts, used = synth_edge(e['paras'], lang, tmp)
+                    parts, used = synth_edge([[spoken(p, lang, SAY_NEURAL_DE if lang == 'de' else {}) for p in ps] for ps in e['paras']], lang, tmp)
                 elif eng == 'piper':
                     flat = [(i, spoken(p, lang)) for i, ps in enumerate(e['paras']) for p in ps]
                     wavs = synth_all([t for _, t in flat], ensure_voice(VOICES[lang], voices), tmp, 'p')
