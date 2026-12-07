@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-07",
+  "lang": "de",
+  "title": "Ruhiger Montag, teurer Speicher",
+  "segments": [
+    {
+      "text": "Guten Morgen. Es ist Montag, der 7. Dezember. Heute gibt es eine kurze Ausgabe. Der Grund ist einfach: Die Suche heute früh hat keine neue Meldung gebracht, die wir an der Quelle prüfen konnten und die Ihre Zeit wert wäre. Statt zu füllen, nutzen wir den ruhigen Morgen für ein Thema, das in der vergangenen Woche nur am Rand vorkam. Es gehört in die Budgetgespräche im Dezember: der Preis für Arbeitsspeicher.",
+      "kind": "intro"
+    },
+    {
+      "text": "Die Marktforscher von TrendForce haben am 30. November ihre Erwartung für Arbeitsspeicher vorgelegt. Im Grundszenario steigen die Vertragspreise im kommenden Jahr weiter, aber langsamer. In der zweiten Jahreshälfte 2027 könnten sie sich einpendeln. Erst ab dem ersten Quartal 2028 sollen sie in allen Produktgruppen fallen. In einem zweiten Szenario kommt die Wende ein Quartal früher. Wichtig ist die Einordnung: Das ist eine Prognose, keine Messung. Gelesen haben wir den Pressetext in einem Nachdruck, nicht den kostenpflichtigen Bericht.\n\nWas die Preise hierzulande schon bewirken, zeigt eine Umfrage des Digitalverbands Bitkom von Mitte November unter gut sechshundert Unternehmen. Drei von vier haben in den vergangenen zwölf Monaten mehr für ihre IT-Ausstattung bezahlt. Von den Betroffenen nutzen gut zwei Drittel ihre Geräte länger. Fast die Hälfte verschiebt Käufe. Und knapp ein Viertel legt Projekte auf Eis.\n\nFür den Handel ist das mehr als ein Thema des Rechenzentrums. Speicher steckt in Kassen, in Handgeräten und in den Servern im Markt. Zu entscheiden ist zweierlei. Erstens: Welche Erneuerung von Geräten lässt sich um ein Jahr strecken, ohne dass die Sicherheitsupdates auslaufen? Zweitens: Wer jetzt mehrjährige Verträge für Hardware oder Cloud abschließt, sollte eine Klausel verlangen, die fallende Speicherpreise weitergibt. Sonst schreibt man den Höchststand für Jahre fest.",
+      "kind": "story",
+      "head": "Arbeitsspeicher: Teuer bis 2028, sagt die Prognose",
+      "t": "ai-compute",
+      "news": [
+        "trendforce-dram-contract-prices-2028-decline-risk",
+        "bitkom-speicherpreise-it-investitionen"
+      ]
+    },
+    {
+      "text": "Kurz notiert, heute als Merkzettel für die Woche. Nach dem Bericht von The Hacker News läuft heute die Frist der amerikanischen Bundesbehörden für die Lücken in PingIDM und in Azure API Management der Stufe Classic ab. Wer am Wochenende nicht dazu kam: Die Frage nach den dort hinterlegten Schlüsseln gehört heute auf den Tisch.\n\nFür die ausgenutzte Lücke im Redaktionssystem TYPO3 gilt als Maßstab Montag, der 14. Dezember. Die korrigierten Versionen gibt es seit dem 17. November.",
+      "kind": "short",
+      "head": "Kurz notiert",
+      "news": [
+        "cisa-kev-pingidm-azure-apim-classic-4-dec",
+        "cisa-kev-typo3-rejetto-hfs-30-nov"
+      ]
+    },
+    {
+      "text": "Der Blick nach vorn. Anthropic hat sein nächstes Modell um mindestens sechs Wochen verschoben. So berichtete es Al Jazeera in der vergangenen Woche. Wer für Anfang 2027 mit einem Modell plant, das noch nicht erschienen ist, sollte einen zweiten Weg bereithalten. Und in eigener Sache: Die beiden Mitteilungen des Bundesamts für Sicherheit in der Informationstechnik von vergangener Woche ließen sich auch heute nicht öffnen. Wir holen nach, was dort steht, sobald wir es an der Quelle lesen können.",
+      "kind": "outlook",
+      "head": "Der Blick nach vorn",
+      "t": "model-choice"
+    },
+    {
+      "text": "Das war Ihr Morning Briefing, heute in kurzer Form. Die Quellen finden Sie unter den Kapiteln im Radar. Morgen früh geht es weiter. Einen guten Start in die Woche.",
+      "kind": "outro"
+    }
+  ],
+  "at": "2026-12-07T04:15:00Z"
+}
