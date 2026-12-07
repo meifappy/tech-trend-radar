@@ -13,7 +13,7 @@ src/app/*.js              app code, in load order (helpers → data → radar �
 scripts/build.mjs         joins src/ into public/index.html (static site) and dist/artifact.html (Claude artifact)
 scripts/merge_inbox.py    merges the scan deltas in data/inbox/ into data/export/ (validated JSON only)
 scripts/sync_export.py    copies a fresh full database export into data/export/ (fallback when a scan cannot push)
-scripts/make_audio.py     records the newest Morning Briefing as public/briefing/<date>.mp3 (Piper voice, chapter marks)
+scripts/make_audio.py     records the newest Morning Briefing as public/briefing/<date>.mp3 (neural voice, chapter marks)
 scripts/build_data.py     turns data/export/ into public/radar-data.json and public/archive/<YYYY-MM>.json
 data/inbox/               one small delta file per scan run, pushed by the scheduled scan
 data/audio/               length and chapter marks of each recording
@@ -57,7 +57,7 @@ what it owns.
    `data/inbox/<scan-id>.json`, with exactly what it wrote. It runs no code from this repository.
 3. The `publish-data` GitHub Action merges the inbox into `data/export/` (`scripts/merge_inbox.py`), records the
    briefing as an MP3 (`scripts/make_audio.py`: a hosted Gemini or Azure voice when its key is set as a repository
-   secret, otherwise the open-source Piper voice; see `docs/BRIEFING.md`; chapter marks in `data/audio/`), runs `scripts/build_data.py` and commits `data/export/`, `data/audio/`,
+   secret, otherwise the Edge voices via the open-source edge-tts library, then the open-source Piper voice; see `docs/BRIEFING.md`; chapter marks in `data/audio/`), runs `scripts/build_data.py` and commits `data/export/`, `data/audio/`,
    `public/radar-data.json`, `public/archive/` and `public/briefing/`. Nothing is ever deleted except recordings
    older than 14 editions (their text stays).
 4. Cloudflare redeploys on every push to `main` within a minute or two. No build command is needed.

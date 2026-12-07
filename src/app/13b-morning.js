@@ -1,7 +1,7 @@
 /* Morning Briefing: the daily spoken edition (collection briefings/<YYYY-MM-DD>). It plays the MP3 the publish job
    recorded, or reads the text with the device's own voice when there is no file (inside the Claude artifact, or on a
    day the recording failed). Chapters follow the radar: the camera flies to the trend being talked about. */
-const MB = { list: [], id: null, i: 0, playing: false, started: false, mode: '', el: null, bad: {}, frac: 0, sent: 0, parts: null, tok: 0, u: null, seek: null, base: null, cam: false, spot: null, rate: +ls.get('mbrate', 1) || 1 };
+const MB = { list: [], id: null, i: 0, playing: false, started: false, mode: '', el: null, bad: {}, frac: 0, sent: 0, parts: null, tok: 0, u: null, seek: null, tries: 0, blob: {}, swap: false, base: null, cam: false, spot: null, rate: +ls.get('mbrate', 1) || 1 };
 const TTS = (() => { try { return typeof SpeechSynthesisUtterance === 'function' && window.speechSynthesis ? window.speechSynthesis : null; } catch (e) { return null; } })();
 const RATES = [1, 1.15, 1.3, 1.5];
 if (TTS) { try { TTS.getVoices(); } catch (e) { /* voices load lazily */ } }
@@ -66,15 +66,48 @@ function mbVoice(lang) {
   const score = v => (/natural|neural|premium|enhanced|erweitert|siri/i.test(v.name) ? 8 : 0) + (/online|google/i.test(v.name) ? 2 : 0) + (/^(de-de|en-gb)$/.test(tag(v)) ? 1 : 0) + (v.default ? 1 : 0) - (/compact|espeak/i.test(v.name) ? 4 : 0);
   return vs.filter(v => tag(v).split('-')[0] === want).sort((a, b) => score(b) - score(a))[0] || null;
 }
+// A jump stays pending until the player really is there. Some browsers drop a jump made before the file can play,
+// and a host that does not answer range requests sends every jump back to the start.
+function mbSeekTry() {
+  const el = MB.el, b = mbCur();
+  if (!el || MB.seek == null) return;
+  if (Math.abs(el.currentTime - MB.seek) < 1) { MB.seek = null; return; }
+  if (el.seeking) return;
+  if (++MB.tries > 6) { if (!b || MB.blob[b.id] !== null) MB.seek = null; return; } // still loading into memory: mbSwap finishes the jump
+  try { el.currentTime = MB.seek; } catch (e) { /* not ready yet: the next event tries again */ }
+}
+// The whole recording in memory (about 1 MB): jumping between chapters then never depends on the host or the network.
+function mbFetch(b) {
+  const file = mbFile(b);
+  if (!file || MB.blob[b.id] !== undefined || typeof fetch !== 'function' || typeof URL !== 'function' || !URL.createObjectURL) return;
+  MB.blob[b.id] = null;
+  fetch(file).then(r => (r.ok ? r.blob() : Promise.reject(new Error('no file'))))
+    .then(x => { MB.blob[b.id] = URL.createObjectURL(/^audio\//.test(x.type) ? x : new Blob([x], { type: 'audio/mpeg' })); mbSwap(b); })
+    .catch(() => { MB.blob[b.id] = false; if (MB.tries > 6) MB.seek = null; });
+}
+// Switch the playing edition to the copy in memory when the host's copy cannot jump (or a jump is still waiting).
+function mbSwap(b) {
+  const el = MB.el, u = MB.blob[b.id];
+  if (!el || !u || el.dataset.id !== b.id || el.dataset.mem) return;
+  const can = el.readyState > 0 && el.seekable.length && el.seekable.end(el.seekable.length - 1) > 1;
+  if (can && MB.seek == null) return;
+  const at = MB.seek != null ? MB.seek : el.currentTime;
+  MB.swap = true;
+  MB.seek = at > .3 ? at : null; MB.tries = 0;
+  el.src = u; el.dataset.mem = '1';
+  el.defaultPlaybackRate = el.playbackRate = MB.rate;
+  if (MB.playing) { const p = el.play(); if (p && p.catch) p.catch(() => { /* the pause handler reports it */ }); }
+  setTimeout(() => { MB.swap = false; }, 800);
+}
 function mbEl() {
   if (MB.el) return MB.el;
   const el = MB.el = new Audio();
   el.preload = 'auto';
-  el.addEventListener('loadedmetadata', () => { if (MB.seek != null) { try { el.currentTime = MB.seek; } catch (e) { /* starts at the top */ } MB.seek = null; } });
+  ['loadedmetadata', 'canplay', 'playing', 'seeked'].forEach(k => el.addEventListener(k, mbSeekTry));
   el.addEventListener('timeupdate', mbTick);
   el.addEventListener('ended', mbDone);
   // Paused or resumed from the lock screen, a headset or the car.
-  el.addEventListener('pause', () => { if (MB.mode === 'file' && MB.playing && !el.ended) { MB.playing = false; mbSeg(); } });
+  el.addEventListener('pause', () => { if (MB.mode === 'file' && MB.playing && !el.ended && !MB.swap) { MB.playing = false; mbSeg(); } });
   el.addEventListener('play', () => { if (MB.mode === 'file' && !MB.playing) { MB.playing = true; mbSeg(); } });
   el.addEventListener('error', () => { const b = mbCur(); if (b && MB.mode === 'file' && el.dataset.id === b.id) mbFail(b); });
   return el;
@@ -83,7 +116,8 @@ function mbEl() {
 function mbFail(b) {
   if (MB.bad[b.id]) return;
   MB.bad[b.id] = true;
-  try { MB.el.pause(); MB.el.removeAttribute('src'); delete MB.el.dataset.id; } catch (e) { /* nothing loaded */ }
+  try { MB.el.pause(); MB.el.removeAttribute('src'); delete MB.el.dataset.id; delete MB.el.dataset.mem; } catch (e) { /* nothing loaded */ }
+  MB.seek = null;
   if (TTS) { MB.mode = 'voice'; MB.parts = null; MB.sent = 0; MB.playing = true; toast('No recording yet. Reading with this device’s voice.'); mbSpeak(); }
   else { MB.mode = ''; MB.playing = false; toast('The recording could not be loaded. The full text is below.'); }
   mbSeg();
@@ -130,8 +164,14 @@ function mbPlay() {
   MB.playing = true;
   if (MB.mode === 'file') {
     const el = mbEl();
-    if (el.dataset.id !== b.id) { el.src = file; el.dataset.id = b.id; MB.seek = mbMark(b, MB.i) || null; }
-    el.playbackRate = MB.rate;
+    if (el.dataset.id !== b.id) {
+      const mem = MB.blob[b.id];
+      el.src = mem || file; el.dataset.id = b.id;
+      if (mem) el.dataset.mem = '1'; else delete el.dataset.mem;
+      MB.seek = mbMark(b, MB.i) || null; MB.tries = 0;
+    }
+    mbFetch(b);
+    el.defaultPlaybackRate = el.playbackRate = MB.rate;
     const p = el.play();
     if (p && p.catch) p.catch(e => { if (e && e.name === 'AbortError') return; if (e && e.name === 'NotAllowedError') { MB.playing = false; mbSeg(); return; } mbFail(b); });
   } else {
@@ -153,20 +193,21 @@ function mbGo(i) {
   if (!b) return;
   MB.i = clamp(i, 0, b.segments.length - 1);
   MB.frac = 0; MB.parts = null; MB.sent = 0;
-  if (MB.el && MB.el.dataset.id === b.id) { MB.seek = null; try { MB.el.currentTime = mbMark(b, MB.i) + .01; } catch (e) { /* not seekable yet */ } }
+  if (MB.el && MB.el.dataset.id === b.id) { MB.seek = mbMark(b, MB.i) + .01; MB.tries = 0; mbSeekTry(); }
   if (MB.mode === 'voice' && MB.playing) { MB.tok++; try { TTS.cancel(); } catch (e) { /* silent already */ } setTimeout(mbSpeak, 60); }
   if (!MB.playing) mbPlay(); else mbSeg();
 }
 function mbRate() {
   MB.rate = RATES[(RATES.indexOf(MB.rate) + 1) % RATES.length] || 1;
   ls.set('mbrate', MB.rate);
-  if (MB.el) MB.el.playbackRate = MB.rate;
+  if (MB.el) MB.el.defaultPlaybackRate = MB.el.playbackRate = MB.rate;
   if (cur().page === 'morning') renderPanel(false);
 }
 function mbOpen(id) {
   if (MB.playing) mbPause();
   MB.id = id; MB.i = 0; MB.frac = 0; MB.parts = null; MB.sent = 0; MB.mode = ''; MB.started = false;
-  if (MB.el) { try { MB.el.removeAttribute('src'); delete MB.el.dataset.id; } catch (e) { /* nothing loaded */ } }
+  if (MB.el) { try { MB.el.removeAttribute('src'); delete MB.el.dataset.id; delete MB.el.dataset.mem; } catch (e) { /* nothing loaded */ } }
+  MB.seek = null;
   paintChrome();
   P.body.scrollTop = 0;
   renderPanel(true);
@@ -244,6 +285,7 @@ function pageMorning() {
     h('p', { class: 'muted', text: 'A new edition is written every morning from the stories the scan kept, and read aloud. Until the first one arrives, the radar tour plays the latest news stop by stop.' }),
     h('button', { class: 'link', type: 'button', onclick: () => briefStart() }, ic('i-play'), 'Start the radar tour')];
   const n = b.segments.length, file = !!mbFile(b), live = MB.started, old = dayDiff(ts(b.id)), top = MB.list[0] === b;
+  if (file && !(navigator.connection && navigator.connection.saveData)) mbFetch(b); // ready before the first tap
   const out = [h('header', { class: 'mb-hero' },
     h('p', { class: 'kicker', text: mbDay(b) + ' · ' + mbMinutes(b) + ' min' }),
     h('h2', { class: 'title', id: 'p-title', tabindex: '-1', text: str(b.title) || 'Morning Briefing' }),

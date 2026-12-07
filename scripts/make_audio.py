@@ -1,16 +1,20 @@
 #!/usr/bin/env python3
 """Record the Morning Briefing: turn data/export/briefings/<date>.json into public/briefing/<date>.mp3.
 
-The publish-data Action runs this after merging the inbox. It reads each chapter with Piper (an open-source
-neural voice that runs on the build machine: no account, no API key), joins the chapters with short pauses and
-notes where each one starts, so the page can show chapters and jump between them.
+The publish-data Action runs this after merging the inbox. It reads each chapter paragraph by paragraph with a
+neural voice, joins paragraphs and chapters with natural pauses, evens out the loudness and notes where each
+chapter starts, so the page can show chapters and jump between them.
 
 Voices, best first; the first one that is configured and works reads the whole edition:
   1. Gemini TTS    needs GEMINI_API_KEY (free key from Google AI Studio; the free quota is small but enough for
                    one edition a day). Voice: GEMINI_VOICE (default Charon), model: GEMINI_TTS_MODEL.
   2. Azure Speech  needs AZURE_SPEECH_KEY and AZURE_SPEECH_REGION (free tier: 0.5 million characters a month).
                    Voice: AZURE_VOICE_DE (default de-DE-FlorianMultilingualNeural).
-  3. Piper         needs nothing; the fallback when no key is set or a service fails.
+  3. Edge voices   needs nothing: the open-source edge-tts library reads with the neural voices of Microsoft Edge's
+                   "Read aloud" (no account, no key). Voice: EDGE_VOICE_DE (default de-DE-FlorianMultilingualNeural),
+                   speed: EDGE_RATE (for example +5%). It is an online service without a guarantee, so:
+  4. Piper         needs nothing and runs on the build machine; the fallback when the services above fail.
+                   EDGE_TTS=off skips step 3 and makes Piper the default.
 
   python3 scripts/make_audio.py --needed data/export public    prints yes or no: is there an edition to record?
   python3 scripts/make_audio.py data/export public [--voices .voices] [--keep 14]
@@ -20,9 +24,9 @@ the SITE_URL environment variable is set, public/briefing/feed.xml (a podcast fe
 are ever recorded, recordings older than --keep editions are deleted, and an edition whose text has not changed
 is skipped. It only reads JSON and writes audio and JSON; it never executes anything it reads.
 
-Needs: pip install piper-tts, and ffmpeg on the PATH. TTS_FAKE=1 writes silence instead of speech (for tests).
+Needs: pip install edge-tts piper-tts, and ffmpeg on the PATH. TTS_FAKE=1 writes silence instead of speech (for tests).
 """
-import base64, hashlib, json, os, re, subprocess, sys, glob, time, wave, urllib.request, urllib.error
+import asyncio, base64, hashlib, json, os, re, subprocess, sys, glob, time, wave, urllib.request, urllib.error
 from datetime import datetime, timezone
 from email.utils import format_datetime
 from xml.sax.saxutils import escape
@@ -30,7 +34,9 @@ from xml.sax.saxutils import escape
 DATE = re.compile(r'^\d{4}-\d{2}-\d{2}$')
 VOICES = {'de': os.environ.get('PIPER_VOICE_DE', 'de_DE-thorsten-high'), 'en': os.environ.get('PIPER_VOICE_EN', 'en_US-lessac-high')}
 RECORD_NEWEST = 2
-GAP = 0.7          # seconds of silence between chapters
+GAP = 0.9          # seconds of silence between chapters
+PARA_GAP = 0.4     # seconds of silence between the paragraphs of a chapter
+EDGE_VOICES = {'de': ['de-DE-FlorianMultilingualNeural', 'de-DE-ConradNeural'], 'en': ['en-GB-RyanNeural', 'en-US-AndrewMultilingualNeural']}
 MAX_CHARS = 20000  # an edition is a few minutes of speech; anything far beyond that is a mistake
 
 # How the German voice should say what it would otherwise misread. Whole words only, case-sensitive.
@@ -70,6 +76,8 @@ def engines():
         out.append('gemini')
     if os.environ.get('AZURE_SPEECH_KEY') and re.match(r'^[a-z0-9]+$', os.environ.get('AZURE_SPEECH_REGION', '')):
         out.append('azure')
+    if os.environ.get('EDGE_TTS', '').lower() not in ('off', '0', 'no'):
+        out.append('edge')
     return out + ['piper']
 
 
@@ -78,6 +86,8 @@ def voice_of(engine, lang):
         return os.environ.get('GEMINI_VOICE') or 'Charon'
     if engine == 'azure':
         return (os.environ.get('AZURE_VOICE_DE') or 'de-DE-FlorianMultilingualNeural') if lang == 'de' else (os.environ.get('AZURE_VOICE_EN') or 'en-GB-RyanNeural')
+    if engine == 'edge':
+        return os.environ.get('EDGE_VOICE_' + lang.upper()) or EDGE_VOICES[lang][0]
     return 'fake' if engine == 'fake' else VOICES[lang]
 
 
@@ -165,6 +175,78 @@ def synth_azure(texts, lang, tmp):
     return paths, 'azure:' + voice
 
 
+def read_wav(path):
+    with wave.open(path, 'rb') as wf:
+        return (wf.getnchannels(), wf.getsampwidth(), wf.getframerate()), wf.readframes(wf.getnframes())
+
+
+def join_paragraphs(groups, tmp, prefix):
+    """groups: per chapter, the WAV files of its paragraphs. Returns one WAV per chapter, paragraphs set apart by a pause."""
+    out = []
+    for i, files in enumerate(groups):
+        fmt, frames = None, []
+        for k, f in enumerate(files):
+            cur, data = read_wav(f)
+            if fmt is None:
+                fmt = cur
+            elif cur != fmt:
+                raise RuntimeError('chapter %d: paragraphs differ in audio format' % (i + 1))
+            if k:
+                frames.append(b'\x00' * (int(fmt[2] * PARA_GAP) * fmt[0] * fmt[1]))
+            frames.append(data)
+        path = os.path.join(tmp, '%s%02d.wav' % (prefix, i))
+        with wave.open(path, 'wb') as wf:
+            wf.setnchannels(fmt[0]); wf.setsampwidth(fmt[1]); wf.setframerate(fmt[2])
+            wf.writeframes(b''.join(frames))
+        out.append(path)
+    return out
+
+
+def synth_edge(paras, lang, tmp):
+    """edge-tts (open source): the neural voices of Microsoft Edge's Read aloud. One request per paragraph."""
+    import edge_tts
+    rate = os.environ.get('EDGE_RATE') or '+0%'
+    if not re.match(r'^[+-]\d{1,2}%$', rate):
+        rate = '+0%'
+    names = [os.environ.get('EDGE_VOICE_' + lang.upper())] + EDGE_VOICES[lang]
+    names = [n for i, n in enumerate(names) if n and re.match(r'^[A-Za-z]{2}-[A-Za-z]{2}-\w+$', n) and n not in names[:i]]
+
+    async def say(text, voice, path):
+        await asyncio.wait_for(edge_tts.Communicate(text, voice, rate=rate).save(path), 120)
+
+    last = None
+    for voice in names:                 # one voice for the whole edition; the next one only if this one fails
+        try:
+            groups = []
+            for i, ps in enumerate(paras):
+                files = []
+                for k, t in enumerate(ps):
+                    mp3, wav = os.path.join(tmp, 'e%02d_%02d.mp3' % (i, k)), os.path.join(tmp, 'e%02d_%02d.wav' % (i, k))
+                    for attempt in range(3):
+                        try:
+                            asyncio.run(say(t, voice, mp3))
+                            break
+                        except Exception:
+                            if attempt == 2:
+                                raise
+                            time.sleep(4 * (attempt + 1))
+                    subprocess.run(['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', '-i', mp3, '-ac', '1', '-ar', '24000',
+                                    '-c:a', 'pcm_s16le', wav], check=True, timeout=120)
+                    fmt, pcm = read_wav(wav)
+                    plausible(pcm, fmt[2], t)
+                    files.append(wav)
+                groups.append(files)
+            return join_paragraphs(groups, tmp, 'e'), 'edge:' + voice
+        except Exception as err:
+            last = err
+            print('::warning::Edge voice %s failed: %s' % (voice, str(err)[:200]))
+    raise RuntimeError(str(last))
+
+
+def paragraphs(text):
+    return [p for p in (re.sub(r'\s+', ' ', x).strip() for x in re.split(r'\n\s*\n', str(text))) if p]
+
+
 def load(path):
     with open(path, encoding='utf-8') as fh:
         return json.load(fh)
@@ -186,11 +268,12 @@ def editions(export):
         lang = 'en' if doc.get('lang') == 'en' else 'de'
         texts = [spoken(s.get('say') or s.get('text'), lang) for s in segs]          # for Piper: spelled out
         plain = [re.sub(r'\s+', ' ', str(s.get('say') or s.get('text'))).strip() for s in segs]  # for hosted voices
+        paras = [paragraphs(s.get('say') or s.get('text')) for s in segs]            # for the pauses between paragraphs
         if sum(len(t) for t in texts) > MAX_CHARS:
             continue
         first = engines()[0]
-        digest = hashlib.sha256(json.dumps([lang, first, voice_of(first, lang), plain], ensure_ascii=False).encode('utf-8')).hexdigest()[:16]
-        out.append({'day': day, 'doc': doc, 'lang': lang, 'texts': texts, 'plain': plain, 'hash': digest})
+        digest = hashlib.sha256(json.dumps([3, lang, first, voice_of(first, lang), plain], ensure_ascii=False).encode('utf-8')).hexdigest()[:16]
+        out.append({'day': day, 'doc': doc, 'lang': lang, 'texts': texts, 'plain': plain, 'paras': paras, 'hash': digest})
     return out
 
 
@@ -231,9 +314,9 @@ def ensure_voice(name, voices):
     return model
 
 
-def synth_all(texts, model, tmp):
-    """One WAV per chapter. Returns the file paths."""
-    paths = [os.path.join(tmp, 'seg%02d.wav' % i) for i in range(len(texts))]
+def synth_all(texts, model, tmp, prefix='seg'):
+    """One WAV per text. Returns the file paths."""
+    paths = [os.path.join(tmp, '%s%03d.wav' % (prefix, i)) for i in range(len(texts))]
     if os.environ.get('TTS_FAKE'):
         for p, t in zip(paths, texts):
             with wave.open(p, 'wb') as wf:
@@ -262,9 +345,16 @@ def record(e, public, audio, voices):
                     parts, used = synth_gemini(e['plain'], lang, tmp)
                 elif eng == 'azure':
                     parts, used = synth_azure(e['plain'], lang, tmp)
+                elif eng == 'edge':
+                    parts, used = synth_edge(e['paras'], lang, tmp)
+                elif eng == 'piper':
+                    flat = [(i, spoken(p, lang)) for i, ps in enumerate(e['paras']) for p in ps]
+                    wavs = synth_all([t for _, t in flat], ensure_voice(VOICES[lang], voices), tmp, 'p')
+                    parts = join_paragraphs([[w for (i, _), w in zip(flat, wavs) if i == n] for n in range(len(e['paras']))], tmp, 'seg')
+                    used = 'piper:' + VOICES[lang]
                 else:
-                    parts = synth_all(e['texts'], None if eng == 'fake' else ensure_voice(VOICES[lang], voices), tmp)
-                    used = 'piper:' + VOICES[lang] if eng == 'piper' else 'fake'
+                    parts = synth_all(e['texts'], None, tmp)
+                    used = 'fake'
                 break
             except Exception as err:
                 parts = None
@@ -295,7 +385,8 @@ def record(e, public, audio, voices):
         mp3 = os.path.join(public, 'briefing', day + '.mp3')
         title = str(e['doc'].get('title') or 'Morning Briefing')[:200]
         subprocess.run(['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', '-i', whole, '-ac', '1', '-ar', '24000',
-                        '-codec:a', 'libmp3lame', '-b:a', '48k', '-id3v2_version', '3',
+                        '-af', 'loudnorm=I=-17:TP=-1.5:LRA=11',   # even, podcast-level loudness on phone speakers and in the car
+                        '-codec:a', 'libmp3lame', '-b:a', '64k', '-id3v2_version', '3',
                         '-metadata', 'title=' + title, '-metadata', 'artist=Tech Trend Radar',
                         '-metadata', 'album=Morning Briefing', mp3 + '.tmp.mp3'], check=True, timeout=600)
         os.replace(mp3 + '.tmp.mp3', mp3)

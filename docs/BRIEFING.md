@@ -35,16 +35,23 @@ a newspaper's morning letter: one voice, a clear thread, and for every story the
 
 ## Sound
 
-- Website: `scripts/make_audio.py` records each chapter, joins them with 0.7 s pauses and stores the chapter start
-  times. The page plays the MP3 with chapters, speed, resume and lock-screen controls.
+- Website: `scripts/make_audio.py` records each chapter paragraph by paragraph, joins them with pauses (0.4 s
+  between paragraphs, 0.9 s between chapters), levels the loudness and stores the chapter start times. The page
+  plays the MP3 with chapters, speed, resume and lock-screen controls. It also keeps the recording in memory, so
+  jumping between chapters works on any host, also one that does not answer range requests.
 - Voices, best first. The first one that is configured and reads every chapter is used for the whole edition:
   1. **Gemini TTS**: repository secret `GEMINI_API_KEY` (a free key from Google AI Studio, no payment details).
      The free quota is small (about ten requests a day, three a minute); an edition needs one request per chapter,
      so the script paces itself. Optional repository variables: `GEMINI_VOICE` (default `Charon`), `GEMINI_TTS_MODEL`.
   2. **Azure AI Speech**: secret `AZURE_SPEECH_KEY` and variable `AZURE_SPEECH_REGION` (for example
      `germanywestcentral`); free tier of 0.5 million characters a month. Optional `AZURE_VOICE_DE`.
-  3. **Piper** (`de_DE-thorsten-high`): open source, needs nothing; the fallback. `SAY_DE` in the script holds its
-     pronunciations ("KI", "CISO", "NVIDIA").
+  3. **Edge voices** (the default): the open-source `edge-tts` library reads with the neural voices of Microsoft
+     Edge's "Read aloud". No account and no key. Default voice `de-DE-FlorianMultilingualNeural`; repository
+     variables `EDGE_VOICE_DE` (for example `de-DE-SeraphinaMultilingualNeural`, `de-DE-ConradNeural`,
+     `de-DE-KatjaNeural`) and `EDGE_RATE` (for example `+5%`) change it. It is an online service without a
+     guarantee; `EDGE_TTS=off` skips it.
+  4. **Piper** (`de_DE-thorsten-high`): open source, runs on the build machine, needs nothing; the fallback.
+     `SAY_DE` in the script holds its pronunciations ("KI", "CISO", "NVIDIA").
   Secrets and variables live under Settings, Secrets and variables, Actions. After adding one, run the
   `publish-data` workflow by hand (Actions, publish-data, Run workflow) to re-record the newest edition, or wait
   for the next morning. `data/audio/<date>.json` shows which voice read an edition.

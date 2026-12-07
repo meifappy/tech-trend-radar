@@ -1,7 +1,8 @@
 # Publishes new scan results. The daily scan pushes one small delta file to data/inbox/ (or, as a fallback, a full
 # export to data/export/). This job merges the inbox into data/export/ (scripts/merge_inbox.py), records the
 # Morning Briefing as an MP3 (scripts/make_audio.py: Gemini or Azure voice when a key is set as a repository
-# secret, otherwise the open-source Piper voice), builds the site
+# secret, otherwise the neural Edge voices through the open-source edge-tts library, with the open-source Piper
+# voice as the fallback), builds the site
 # data (scripts/build_data.py) and commits the results. Cloudflare redeploys on that commit. The scripts only
 # read JSON and write JSON and audio. If the recording fails, the site data is still published and the page reads
 # the briefing with the device's own voice.
@@ -31,13 +32,16 @@ jobs:
         run: python3 -I scripts/merge_inbox.py data/inbox data/export
       - name: Is there a Morning Briefing to record?
         id: need
-        env:   # optional: a hosted, natural voice. Without these the open-source Piper voice reads.
+        env:   # optional: a hosted voice with a key. Without these the Edge voices read (edge-tts), then Piper.
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_VOICE: ${{ vars.GEMINI_VOICE }}
           GEMINI_TTS_MODEL: ${{ vars.GEMINI_TTS_MODEL }}
           AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
           AZURE_SPEECH_REGION: ${{ vars.AZURE_SPEECH_REGION }}
           AZURE_VOICE_DE: ${{ vars.AZURE_VOICE_DE }}
+          EDGE_TTS: ${{ vars.EDGE_TTS }}             # optional: off = skip the Edge voices and read with Piper
+          EDGE_VOICE_DE: ${{ vars.EDGE_VOICE_DE }}   # optional: another Edge voice, e.g. de-DE-SeraphinaMultilingualNeural
+          EDGE_RATE: ${{ vars.EDGE_RATE }}           # optional: speed, e.g. +5%
         run: echo "audio=$(python3 -I scripts/make_audio.py --needed data/export public)" >> "$GITHUB_OUTPUT"
       - name: Cache the voice model
         if: steps.need.outputs.audio == 'yes'
@@ -56,8 +60,11 @@ jobs:
           AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
           AZURE_SPEECH_REGION: ${{ vars.AZURE_SPEECH_REGION }}
           AZURE_VOICE_DE: ${{ vars.AZURE_VOICE_DE }}
+          EDGE_TTS: ${{ vars.EDGE_TTS }}             # optional: off = skip the Edge voices and read with Piper
+          EDGE_VOICE_DE: ${{ vars.EDGE_VOICE_DE }}   # optional: another Edge voice, e.g. de-DE-SeraphinaMultilingualNeural
+          EDGE_RATE: ${{ vars.EDGE_RATE }}           # optional: speed, e.g. +5%
         run: |
-          python3 -m pip install --quiet --disable-pip-version-check piper-tts
+          python3 -m pip install --quiet --disable-pip-version-check edge-tts piper-tts
           command -v ffmpeg >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends ffmpeg; }
           python3 -I scripts/make_audio.py data/export public --voices .voices --keep 14
       - name: Build the site data
