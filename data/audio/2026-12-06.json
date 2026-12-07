@@ -1,17 +1,17 @@
 {
-  "file": "briefing/2026-12-06.mp3?v=bf517bcd",
-  "seconds": 294.9,
-  "bytes": 1770091,
+  "file": "briefing/2026-12-06.mp3?v=1873f4ef",
+  "seconds": 363.5,
+  "bytes": 2908747,
   "marks": [
     0.0,
-    28.05,
-    101.79,
-    169.99,
-    235.7,
-    263.94,
-    286.87
+    34.55,
+    123.74,
+    206.08,
+    287.3,
+    323.28,
+    351.75
   ],
-  "voice": "piper:de_DE-thorsten-high",
-  "hash": "bf517bcd78e7f346",
-  "at": "2026-12-06T04:16:28Z"
+  "voice": "edge:de-DE-FlorianMultilingualNeural",
+  "hash": "1873f4ef2edf067c",
+  "at": "2026-12-07T13:39:08Z"
 }
