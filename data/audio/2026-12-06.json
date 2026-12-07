@@ -1,17 +1,17 @@
 {
-  "file": "briefing/2026-12-06.mp3?v=1873f4ef",
-  "seconds": 363.5,
-  "bytes": 2908747,
+  "file": "briefing/2026-12-06.mp3?v=e9a7f44d",
+  "seconds": 362.6,
+  "bytes": 2902027,
   "marks": [
     0.0,
-    34.55,
-    123.74,
-    206.08,
-    287.3,
-    323.28,
-    351.75
+    34.43,
+    123.62,
+    205.96,
+    287.18,
+    323.01,
+    350.91
   ],
   "voice": "edge:de-DE-FlorianMultilingualNeural",
-  "hash": "1873f4ef2edf067c",
-  "at": "2026-12-07T13:39:08Z"
+  "hash": "e9a7f44dd6cece81",
+  "at": "2026-12-07T14:05:39Z"
 }

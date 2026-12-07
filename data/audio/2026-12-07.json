@@ -1,15 +1,15 @@
 {
-  "file": "briefing/2026-12-07.mp3?v=b0b71288",
-  "seconds": 204.4,
-  "bytes": 1635791,
+  "file": "briefing/2026-12-07.mp3?v=422630c4",
+  "seconds": 209.2,
+  "bytes": 1674067,
   "marks": [
     0.0,
-    29.41,
-    125.02,
-    158.48,
-    192.0
+    26.32,
+    131.57,
+    176.4,
+    198.83
   ],
   "voice": "edge:de-DE-FlorianMultilingualNeural",
-  "hash": "b0b71288e384a932",
-  "at": "2026-12-07T13:37:17Z"
+  "hash": "422630c4a66e8dda",
+  "at": "2026-12-07T14:05:11Z"
 }
