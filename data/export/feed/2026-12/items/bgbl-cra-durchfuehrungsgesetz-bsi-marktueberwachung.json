@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-25",
+  "seen": "2026-12-08T04:13:00Z",
+  "kind": "rule",
+  "lang": "de",
+  "title": "Bundesgesetzblatt: CRA implementation act promulgated, BSI is market surveillance body",
+  "take": "Germany has now named who enforces the Cyber Resilience Act: the BSI supervises the market, appoints the test bodies and runs the fine proceedings. Retailers with connected own-brand products, and buyers of connected store and warehouse equipment, have until 11 December 2027 to get reporting, support periods and supplier contracts in order.",
+  "points": [
+    "The act implementing Regulation (EU) 2024/2847, dated 20 November 2026, was promulgated on 25 November 2026 as BGBl. 2026 I Nr. 355; read at Nexvyra, which links the gazette text. The gazette page itself could not be opened.",
+    "In force since 26 November 2026: the BSI's role as notifying authority (section 66 BSIG). Everything else, including market surveillance (section 65), a consumer complaints office and fine proceedings, applies from 11 December 2027; fine levels come from Article 64 of the CRA, not from this act.",
+    "The BSI must also support small firms and open-source stewards with training and a real-world lab (section 67). A heise report on the cabinet draft put the extra staff at 95 posts, rising to 141 by 2029; the reporting duty for exploited vulnerabilities has applied since 11 September 2026."
+  ],
+  "read": "https://nexvyra.de/news/2026-11-25-cra-durchfuehrungsgesetz-bsi-marktueberwachung-bgbl-355.html",
+  "score": 59,
+  "via": "search",
+  "src": {
+    "name": "Bundesgesetzblatt (reported by Nexvyra)",
+    "type": "public",
+    "url": "https://nexvyra.de/news/2026-11-25-cra-durchfuehrungsgesetz-bsi-marktueberwachung-bgbl-355.html"
+  },
+  "t": "cyber-rules"
+}

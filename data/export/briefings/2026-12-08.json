@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-08",
+  "lang": "de",
+  "title": "Noch ein Jahr bis zum Cyber Resilience Act: Das BSI übernimmt die Aufsicht",
+  "segments": [
+    {
+      "text": "Guten Morgen, es ist Dienstag, der 8. Dezember. Die Nachrichtenlage bleibt ruhig, deshalb gibt es heute noch einmal eine kurze Ausgabe. Sie hat ein Thema, und das kommt mit Datum: Deutschland hat geregelt, wer den Cyber Resilience Act durchsetzt. Für alle, die vernetzte Produkte einkaufen oder unter eigener Marke verkaufen, läuft damit ein Countdown.",
+      "kind": "intro"
+    },
+    {
+      "text": "Smarte Steckdosen, Küchengeräte mit App, Kameras, Waagen, Kühlregler im Markt: Im Handel hängt fast alles am Netz. Wer prüft künftig, ob diese Produkte sicher sind? Seit Ende November steht das fest.\n\nDas deutsche Durchführungsgesetz zum Cyber Resilience Act steht im Bundesgesetzblatt. Verkündet wurde es am 25. November, berichtet das Fachportal Nexvyra. Das BSI wird damit zur Marktüberwachungsbehörde. Es benennt außerdem die Prüfstellen, und diese Rolle gilt schon jetzt. Dazu kommen eine Beschwerdestelle für Verbraucher und ein Reallabor, das kleineren Firmen helfen soll. Auch die Bußgeldverfahren führt künftig das BSI. Wie hoch die Bußgelder ausfallen, regelt die EU-Verordnung selbst. Der Großteil des Gesetzes greift am 11. Dezember 2027.\n\nDas klingt weit weg. Ist es aber nur zum Teil. Die Meldepflicht läuft schon seit September: Frühwarnung binnen 24 Stunden, wenn eine Lücke aktiv ausgenutzt wird. In den ersten acht Wochen gingen beim BSI gut fünfzig solcher Frühwarnungen ein. Das zeigt eine Antwort der Bundesregierung. Und nach der Lesart der EU-Kommission gilt die Meldepflicht auch für Produkte, die längst verkauft sind.\n\nFür den Handel heißt das zweierlei. Bei Eigenmarken mit Funk oder App braucht es einen Prozess, der eine Meldung in 24 Stunden schafft, gemeinsam mit dem Lieferanten. Und beim Einkauf von Technik für Märkte und Lager wird der Support-Zeitraum zum Vertragsthema. Fünf Jahre sind laut Kommission die Untergrenze, nicht der Standard. Eine Frage für diese Woche, an Einkauf und Qualitätssicherung: Welche vernetzten Produkte führen wir unter eigener Marke, und wer meldet im Ernstfall?",
+      "kind": "story",
+      "head": "Cyber Resilience Act: Das BSI wird zur Marktaufsicht",
+      "t": "cyber-rules",
+      "news": [
+        "bgbl-cra-durchfuehrungsgesetz-bsi-marktueberwachung",
+        "ec-cra-guidance-official-journal-c-2026-6013",
+        "bundestag-cra-51-early-warnings-bsi"
+      ]
+    },
+    {
+      "text": "Von den Produkten zum eigenen Haus. BSI-Präsidentin Claudia Plattner sieht die größten Lücken nicht bei KI, sondern bei den Basics. Das sagte sie dem Handelsblatt, wie die Agentur dts berichtet. Sie nennt drei: Netzwerk-Segmentierung, liegengebliebene Security-Updates und den Umgang mit Passwörtern. Gegen erste KRITIS-Betreiber laufen schon Bußgeldverfahren. Zahlen dazu nennt das BSI nicht.\n\nUnd eine Erinnerung: Die Frist für die NIS2-Registrierung ist abgelaufen. Wer betroffen ist und noch fehlt, soll sich sofort im BSI-Portal eintragen. Ein Blick auf alle Gesellschaften der Gruppe schadet nicht.",
+      "kind": "short",
+      "head": "Kurz notiert",
+      "news": [
+        "bsi-plattner-basisschutz-defizite-bussgeldverfahren",
+        "bsi-nis2-one-year-registration-deadline-passed"
+      ]
+    },
+    {
+      "text": "Der Blick nach vorn hat diesmal ein exaktes Datum. Am Freitag ist es noch genau ein Jahr, bis der Cyber Resilience Act vollständig gilt. Ein Jahr ist in der Produktentwicklung wenig. In einem Sortiments-Zyklus ist es noch weniger. Die Anforderungen gehören deshalb schon in die nächsten Lieferanten-Gespräche, nicht erst in die des kommenden Herbstes.",
+      "kind": "outlook",
+      "head": "Der Blick nach vorn",
+      "t": "cyber-rules"
+    },
+    {
+      "text": "Das war die kurze Ausgabe für heute. Die Quellen stehen wie immer unter den Kapiteln im Radar. Haben Sie einen guten Dienstag.",
+      "kind": "outro"
+    }
+  ],
+  "at": "2026-12-08T04:13:00Z"
+}
