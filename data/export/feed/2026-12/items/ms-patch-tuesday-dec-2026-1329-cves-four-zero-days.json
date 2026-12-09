@@ -1,0 +1,23 @@
+{
+  "at": "2026-12-08",
+  "kind": "advisory",
+  "lang": "en",
+  "title": "Microsoft: December Patch Tuesday fixes 1,329 flaws, four zero-days, over 100 critical",
+  "take": "A release this large cannot be tested fix by fix, so it needs an explicit order, and a decision on what goes out despite a seasonal change freeze. Put Hyper-V, Exchange, SharePoint and internet-facing Windows services first, and give Entra Connect Sync and API Management secrets to the identity team.",
+  "points": [
+    "1,329 Microsoft CVEs on 8 December 2026, the second-largest release after October's 1,413 and up from 1,094 in November (Splashtop); 105 critical by Splashtop's count, 107 by BreachNews's. Totals above 1,500 in other reports add Azure Linux CVEs from a separate guide.",
+    "4 zero-days: 2 exploited (the unpatched Exchange OWA flaw CVE-2026-145693 and Azure API Management Classic CVE-2026-139934, CVSS 9.8, where secrets must still be rotated) and 2 publicly known (Entra Connect Sync CVE-2026-20961, CVSS 7.2, and Windows Narrator CVE-2026-135312).",
+    "Splashtop's 72-hour tier: 38 critical Hyper-V flaws, critical remote code execution in Exchange and SharePoint, and Remote Desktop, DNS and RRAS. After the Entra Connect fix, watch for InvalidHardMatch sync errors. Next Patch Tuesday: 12 January 2027; no optional preview update in December. Microsoft's own pages were not opened."
+  ],
+  "read": "https://breachnews.com/research/microsoft-december-2026-patch-tuesday/",
+  "score": 66,
+  "via": "search",
+  "src": {
+    "name": "Microsoft (reported by BreachNews and Splashtop)",
+    "type": "media",
+    "url": "https://breachnews.com/research/microsoft-december-2026-patch-tuesday/"
+  },
+  "t": "preemptive-defence",
+  "t2": "identity-security",
+  "seen": "2026-12-09T04:15:00Z"
+}

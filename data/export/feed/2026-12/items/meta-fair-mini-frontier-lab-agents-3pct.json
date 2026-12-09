@@ -1,0 +1,22 @@
+{
+  "at": "2026-12-07",
+  "kind": "paper",
+  "lang": "en",
+  "title": "Meta FAIR: best agent reaches the target in 2 of 58 tries at automating LLM training",
+  "take": "A sober reference point for claims that AI will soon do AI research by itself: on long, open-ended engineering tasks today's best agents mostly fall short. Useful when judging how much unsupervised work to expect from agents on hard multi-hour tasks. Read in a report; the paper itself was not opened.",
+  "points": [
+    "Mini-Frontier-Lab, open-sourced by Meta FAIR and 4 university partners, reported by Emergent on 7 December 2026: 29 tasks across the LLM training pipeline, each taking 3 to 14 hours on 8 GPUs.",
+    "8 agent setups ran every task twice, 464 trials. Best frontier rate: Fable 5.2 in Claude Code with 3.4% (2 of 58 trials); GPT-6.2 Astra in Codex closed the largest average share of the gap, 43.7%, but hit the target once.",
+    "In a separate full-loop test, 7 agents had 54 hours each; 5 produced working chat models, which together solved 0 of 2,055 terminal-task attempts."
+  ],
+  "read": "https://emergent.sh/news/meta-fair-mini-frontier-lab-top-agent-clears",
+  "score": 56,
+  "via": "search",
+  "src": {
+    "name": "Meta FAIR (reported by Emergent)",
+    "type": "media",
+    "url": "https://emergent.sh/news/meta-fair-mini-frontier-lab-top-agent-clears"
+  },
+  "t": "ai-capability",
+  "seen": "2026-12-09T04:15:00Z"
+}

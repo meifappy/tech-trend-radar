@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-09",
+  "lang": "de",
+  "title": "Exchange unter Beschuss, der Patch fehlt: ein Rekord-Patchday mit Lücke",
+  "segments": [
+    {
+      "text": "Guten Morgen, es ist Mittwoch, der 9. Dezember. Heute geht es um Lücken, und zwar in zweierlei Sinn. Microsoft hat gestern einen der größten Patchdays seiner Geschichte geliefert. Ausgerechnet für eine Lücke in Exchange, die schon ausgenutzt wird, fehlt aber der Patch. Und zwei neue Umfragen zeigen eine Lücke ganz anderer Art: Viele Unternehmen wissen nicht mehr genau, welche KI-Agenten bei ihnen laufen.",
+      "kind": "intro"
+    },
+    {
+      "text": "Wer Exchange noch im eigenen Rechenzentrum betreibt, hat seit dieser Woche ein Problem, das sich nicht wegpatchen lässt. In Outlook im Web steckt eine Lücke, die bereits ausgenutzt wird, berichtet Help Net Security. Ein Angreifer schickt eine präparierte Mail. Öffnet jemand sie im Browser, kann fremder Code in seiner Sitzung laufen. Der Angreifer liest dann mit oder verschickt Mails im Namen des Opfers. Das BSI führt dazu seit Montag eine Sicherheitsmitteilung mit hoher Kritikalität.\n\nEin Security-Update gibt es noch nicht, auch nicht im Dezember-Paket von gestern. Microsoft bietet bisher nur eine Mitigation an. Auf aktuellen Servern der Subscription Edition greift sie automatisch, sofern der Emergency Mitigation Service aktiv ist. Ältere Stände brauchen ein Tool von Hand. Exchange 2016 und 2019 sind aus dem Support und bleiben dauerhaft verwundbar. Exchange Online ist nicht betroffen.\n\nWarum das im Handel zählt? Über Mail reden Lieferanten, Märkte und Zentrale miteinander. Ein gekapertes Postfach ist die beste Vorlage für eine gefälschte Rechnung. Die Frage für heute geht an den Betrieb der Mail-Plattform: Läuft die Mitigation nachweislich auf jedem Server? Und steht irgendwo noch ein alter Exchange, vielleicht bei einer Tochter?",
+      "kind": "story",
+      "head": "Exchange: angegriffen, aber noch ohne Patch",
+      "t": "preemptive-defence",
+      "news": [
+        "ms-exchange-owa-zero-day-cve-2026-145693-no-patch"
+      ]
+    },
+    {
+      "text": "Vom fehlenden Patch zu sehr vielen vorhandenen. Microsoft hat am Dienstag gut dreizehnhundert Schwachstellen geschlossen, mehr als hundert davon kritisch. Das melden BreachNews und Splashtop. Laut Splashtop ist es der zweitgrößte Patchday überhaupt, nur der Oktober war größer.\n\nDie Menge selbst ist die Nachricht. Niemand testet dreizehnhundert Fixes einzeln. Es braucht also eine Reihenfolge. Splashtop rät, drei Dinge binnen 72 Stunden anzugehen: die kritischen Lücken in Hyper-V, die Server für Exchange und SharePoint und alles, was Windows direkt ins Netz stellt, etwa Remote Desktop und DNS.\n\nZwei Punkte gehören auf den Tisch des Identity-Teams. Eine öffentlich bekannte Lücke steckt in Entra Connect Sync, der Brücke zwischen Active Directory und Cloud. Nach dem Update können Sync-Fehler auftreten, das sollte jemand beobachten. Und bei Azure API Management in der Classic-Variante reicht Microsofts Fix allein nicht. Abgeflossene Secrets bleiben gültig, bis man sie rotiert.\n\nIm Dezember gilt vielerorts ein Change Freeze. Gerade deshalb lohnt diese Woche eine bewusste Entscheidung: Welche Updates gehen trotzdem raus, und wer gibt sie frei?",
+      "kind": "story",
+      "head": "Patchday: gut dreizehnhundert Lücken auf einmal",
+      "t": "preemptive-defence",
+      "news": [
+        "ms-patch-tuesday-dec-2026-1329-cves-four-zero-days",
+        "cisa-kev-pingidm-azure-apim-classic-4-dec"
+      ]
+    },
+    {
+      "text": "Von den Servern zu den Agenten. Wie viele KI-Agenten arbeiten eigentlich in Ihrem Unternehmen? Die ehrliche Antwort lautet oft: ungefähr. Das legt eine Umfrage nahe, die der Software-Anbieter Dataiku beauftragt hat, berichtet ITWelt. Befragt wurden gut dreitausend KI-Verantwortliche großer Firmen, auch in Deutschland. Fast die Hälfte betreibt mehr als fünfzig Agenten produktiv. Ein vollständiges, aktuelles Inventar hat aber nicht einmal jede zweite. Und mehr als die Hälfte vermutet Agenten, von denen die IT nichts weiß. Es ist eine Auftragsstudie, die Zahlen sind Selbstauskünfte.\n\nEY kommt in einer eigenen Befragung zu einem ähnlichen Bild. Fast alle Organisationen mit Agenten mussten im vergangenen Jahr mindestens einmal eingreifen, weil etwas schiefging oder beinahe schiefging. Eine durchgehende Kontrollkette aus Überwachen, Erkennen und Zurückholen haben nur sechs Prozent.\n\nFür Produkt-Teams liegt die Aufgabe nahe. Jeder Agent braucht einen Owner, einen Zweck und einen Aus-Schalter. Ein Thema für die nächste Runde der Plattform-Verantwortlichen: Gibt es ein Register, und wer pflegt es?",
+      "kind": "story",
+      "head": "KI-Agenten: mehr im Einsatz als im Inventar",
+      "t": "agentic-ai",
+      "news": [
+        "dataiku-enterprise-ai-success-2026-agent-inventory",
+        "ey-trust-in-agentic-ai-control-chain-6pct"
+      ]
+    },
+    {
+      "text": "Wie weit kommen Agenten, wenn es richtig schwer wird? Meta und vier Universitäten haben einen Benchmark veröffentlicht, in dem Agenten selbst KI-Modelle trainieren sollen. Der beste erreichte das Ziel in zwei von 58 Versuchen, berichtet das Portal Emergent. Forschung auf eigene Faust bleibt also vorerst Menschensache.\n\nUnd noch eine Zahl aus der Dataiku-Umfrage, diesmal fürs Budget. Jede zweite Firma sagt: Mindestens ein Viertel unseres KI-Budgets floss in Projekte, die nie produktiv wurden.",
+      "kind": "short",
+      "head": "Kurz notiert",
+      "news": [
+        "meta-fair-mini-frontier-lab-agents-3pct",
+        "dataiku-enterprise-ai-success-2026-agent-inventory"
+      ]
+    },
+    {
+      "text": "Der Blick nach vorn gilt dem Kalender. Der nächste reguläre Patchday ist am 12. Januar. Wann der Fix für Exchange kommt, hat Microsoft nicht gesagt. Er kann also mitten in die Feiertage fallen. Wer jetzt klärt, wer zwischen den Jahren ein Notfall-Update einspielen darf, muss das dann nicht am Telefon tun.",
+      "kind": "outlook",
+      "head": "Der Blick nach vorn",
+      "t": "preemptive-defence"
+    },
+    {
+      "text": "Das war es für heute. Die Quellen stehen wie immer unter den Kapiteln im Radar. Kommen Sie gut durch den Mittwoch.",
+      "kind": "outro"
+    }
+  ],
+  "at": "2026-12-09T04:15:00Z"
+}

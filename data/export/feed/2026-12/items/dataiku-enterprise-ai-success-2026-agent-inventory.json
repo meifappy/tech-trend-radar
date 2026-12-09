@@ -1,0 +1,23 @@
+{
+  "at": "2026-12-08",
+  "kind": "report",
+  "lang": "de",
+  "title": "Dataiku: 47% run over 50 AI agents, only 45% have a complete inventory of them",
+  "take": "Agents are multiplying faster than the registers that should list them. Ask whether your organisation could name every production agent, its owner and its purpose, because most large firms say they could not show that to a regulator. A vendor-commissioned survey with self-reported figures; read in ITWelt's report.",
+  "points": [
+    "Enterprise AI Success Report 2026, fielded by The Harris Poll for Dataiku from 9 to 23 September 2026: 3,151 senior AI decision-makers at firms with at least 500 million dollars revenue in 9 countries including Germany.",
+    "47% run 51 or more agents in production (Germany: 63%); 92% keep an inventory but only 45% a complete and current one; 19% can map every agent to a business purpose; 57% think staff deploy agents IT does not know about; 68% could not prove every deciding model and agent to a regulator.",
+    "51% say at least a quarter of their AI budget went into projects that never reached production; 62% say disclosing real ROI would hurt credibility; 92% plan to spend more in 2027. ITWelt notes the report gives no weighting or per-country sample sizes."
+  ],
+  "read": "https://itwelt.at/news/dataiku-studie-ki-entscheider-melden-erfolge-und-fuerchten-bei-offengelegter-rendite-um-ihre-glaubwuerdigkeit/",
+  "score": 70,
+  "via": "search",
+  "src": {
+    "name": "Dataiku (reported by ITWelt.at)",
+    "type": "media",
+    "url": "https://itwelt.at/news/dataiku-studie-ki-entscheider-melden-erfolge-und-fuerchten-bei-offengelegter-rendite-um-ihre-glaubwuerdigkeit/"
+  },
+  "t": "agentic-ai",
+  "t2": "ai-value",
+  "seen": "2026-12-09T04:15:00Z"
+}

@@ -1,0 +1,23 @@
+{
+  "at": "2026-12-04",
+  "kind": "report",
+  "lang": "de",
+  "title": "EY: 99% of agent users had a problem or near-miss, 6% have a full control chain",
+  "take": "Almost every organisation running agents has already had to intervene, yet very few can monitor, detect and recover across all of them. Make the ability to stop an agent and undo its action a release criterion. Self-reported and unweighted; EY itself says the comparisons show correlation only.",
+  "points": [
+    "Trust in Agentic AI, EY with Oxford Economics, press release of 4 December 2026: 1,754 executives in 25 countries and 17 industries, all at organisations using AI agents, surveyed 17 July to 19 August 2026.",
+    "99% report at least one agent problem or near-miss in 12 months that needed intervention (severity not measured); 6% have a control chain of monitoring, detection and recovery for most or all agents; 65% can stop an agent at once; 52% monitor most agents in real time.",
+    "41% let agents make or approve material business decisions; 21% let them start financial transactions. With a control chain, 77% stopped every faulty action before it took effect, against 62% without."
+  ],
+  "read": "https://www.prnewswire.com/news-releases/ey-umfrage-unternehmen-mit-vernetzten-ki-agenten-melden-mit-hoherer-wahrscheinlichkeit-groWere-einsparungen-und-reinvestitionen-in-wachstum-302957888.html",
+  "score": 60,
+  "via": "search",
+  "src": {
+    "name": "EY (press release via PR Newswire)",
+    "type": "consultancy",
+    "url": "https://www.prnewswire.com/news-releases/ey-umfrage-unternehmen-mit-vernetzten-ki-agenten-melden-mit-hoherer-wahrscheinlichkeit-groWere-einsparungen-und-reinvestitionen-in-wachstum-302957888.html"
+  },
+  "t": "agentic-ai",
+  "t2": "agent-security",
+  "seen": "2026-12-09T04:15:00Z"
+}
