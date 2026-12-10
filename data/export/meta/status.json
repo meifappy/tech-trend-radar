@@ -10,7 +10,7 @@
     "Thoughtworks Technology Radar Vol. 34"
   ],
   "cadence": "News and a spoken Morning Briefing every morning. Ratings reviewed every quarter.",
-  "lastScan": "2026-12-09T04:15:00Z",
+  "lastScan": "2026-12-10T04:13:00Z",
   "lastTaxonomyReview": "2026-10-08",
   "lastTrendReview": "2026-10-08T06:00:00Z",
   "months": [
@@ -21,5 +21,5 @@
   "nextTaxonomyReview": "After Gartner's 2027 trends on 20 October 2026",
   "sweep": 150,
   "trendCount": 23,
-  "syncedThrough": "2026-12-09T04:15:00Z"
+  "syncedThrough": "2026-12-10T04:13:00Z"
 }

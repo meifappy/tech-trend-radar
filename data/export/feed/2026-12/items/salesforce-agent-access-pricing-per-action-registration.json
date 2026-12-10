@@ -1,0 +1,23 @@
+{
+  "at": "2026-12-04",
+  "seen": "2026-12-10T04:13:00Z",
+  "kind": "announcement",
+  "lang": "en",
+  "title": "Salesforce: outside AI agents to pay $0.01 to $0.10 per action, registration mandatory",
+  "take": "This is the first price list of a large business platform for agents that come from outside, and others may follow. Count which agents and integrations touch Salesforce today and how many actions a month they make, before metering starts. Read at an analyst's summary; Salesforce's own post could not be opened.",
+  "points": [
+    "Salesforce post of 2 December 2026, as analysed by Futurum on 4 December: enterprise agents reaching the platform through MCP servers or APIs are metered in Flex Credits, $0.01 per standard action (2 credits) and $0.10 per advanced action (20 credits), which includes any call that triggers a Flow or Apex.",
+    "Personal agents that sign in with a user's identity cost nothing extra; each licence adds a monthly action allowance to a shared pool. Every agent must register and identify itself on each request; existing personal agents by 8 March 2027.",
+    "Nothing is metered yet. Personal agents and registration became available on 8 December 2026, enterprise and partner agents follow in February 2027 with at least 30 days' notice. Weekly MCP server calls grew more than sixfold, per the quarterly results as cited by The CODEW."
+  ],
+  "read": "https://futurumgroup.com/insights/salesforce-agent-pricing-meters-outside-ai/",
+  "score": 70,
+  "via": "search",
+  "src": {
+    "name": "Salesforce (reported by Futurum Group)",
+    "type": "consultancy",
+    "url": "https://futurumgroup.com/insights/salesforce-agent-pricing-meters-outside-ai/"
+  },
+  "t": "ai-value",
+  "t2": "agentic-ai"
+}

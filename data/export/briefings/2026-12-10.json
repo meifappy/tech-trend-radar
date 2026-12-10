@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-10",
+  "lang": "de",
+  "title": "Angriffe auf alte Webserver und das Mail-Gateway, dazu die erste Preisliste für Agenten",
+  "segments": [
+    {
+      "text": "Guten Morgen, es ist Donnerstag, der 10. Dezember. Die Woche bleibt eine Patch-Woche, nur wird es heute konkreter. Eine Lücke aus dem Microsoft-Paket vom Dienstag wird bereits angegriffen, und sie trifft Webserver mit älteren Anwendungen. Dazu kommt ein Mail-Gateway von Cisco, das sich per E-Mail übernehmen lässt. Und am Ende geht es ums Geld: Salesforce nennt Preise für fremde KI-Agenten, die auf seine Plattform zugreifen.",
+      "kind": "intro"
+    },
+    {
+      "text": "Fast jedes größere Unternehmen betreibt noch Web-Anwendungen auf dem klassischen .NET Framework. Oft sind es die unauffälligen: ein Portal für Lieferanten, ein Intranet, eine Fachanwendung von vor zehn Jahren. Genau dort sitzt eine kritische Lücke mit dem Spitznamen NemesIIS. Ein Angreifer braucht kein Login. Er schickt eine präparierte Anfrage, und sein Code läuft auf dem Server.\n\nMicrosoft hat die Lücke am Dienstag geschlossen. Seit gestern wird sie aktiv ausgenutzt, schreibt der Security-Anbieter Qualys und beruft sich auf die britische Cyberbehörde NCSC. Die Firma Huntress zählt demnach Hunderte getroffene Server binnen eines Tages. Die US-Behörde CISA hat ihren Bundesbehörden eine Frist bis Samstag gesetzt.\n\nZwei Details machen die Sache unbequem. Erstens wirkt der Fix erst nach einem Neustart, und zwar auf jedem Knoten hinter dem Load Balancer. Zweitens sind laut Qualys auch Windows Server 2012 betroffen, für die Microsoft keinen Fix aufführt. Das moderne .NET ist nicht betroffen.\n\nWas heißt das für diese Woche? Die Plattform-Teams brauchen eine Liste: Welche Server in der Zentrale, in der Logistik und in den Märkten fahren noch klassisches ASP.NET? Wo der Patch sitzt, gehört der Neustart dazu. Und wo ein Server offen im Internet stand, lohnt vorher der Blick auf Webshells und unerwartete Prozesse.",
+      "kind": "story",
+      "head": "NemesIIS: ein Patch, der erst nach dem Neustart wirkt",
+      "say": "Fast jedes größere Unternehmen betreibt noch Web-Anwendungen auf dem klassischen Dot Net Framework. Oft sind es die unauffälligen: ein Portal für Lieferanten, ein Intranet, eine Fachanwendung von vor zehn Jahren. Genau dort sitzt eine kritische Lücke mit dem Spitznamen Nemesis. Ein Angreifer braucht kein Login. Er schickt eine präparierte Anfrage, und sein Code läuft auf dem Server.\n\nMicrosoft hat die Lücke am Dienstag geschlossen. Seit gestern wird sie aktiv ausgenutzt, schreibt der Security-Anbieter Qualys und beruft sich auf die britische Cyberbehörde N C S C. Die Firma Huntress zählt demnach Hunderte getroffene Server binnen eines Tages. Die US-Behörde CISA hat ihren Bundesbehörden eine Frist bis Samstag gesetzt.\n\nZwei Details machen die Sache unbequem. Erstens wirkt der Fix erst nach einem Neustart, und zwar auf jedem Knoten hinter dem Load Balancer. Zweitens sind laut Qualys auch Windows Server zwanzig zwölf betroffen, für die Microsoft keinen Fix aufführt. Das moderne Dot Net ist nicht betroffen.\n\nWas heißt das für diese Woche? Die Plattform-Teams brauchen eine Liste: Welche Server in der Zentrale, in der Logistik und in den Märkten fahren noch klassisches A S P Dot Net? Wo der Patch sitzt, gehört der Neustart dazu. Und wo ein Server offen im Internet stand, lohnt vorher der Blick auf Webshells und unerwartete Prozesse.",
+      "t": "preemptive-defence",
+      "news": [
+        "ms-nemesiis-dotnet-framework-cve-2026-142748-exploited"
+      ]
+    },
+    {
+      "text": "Von den Webservern zur Mail, schon wieder. Gestern ging es um Exchange, heute um das Gerät davor. Im Secure Email Gateway von Cisco steckt eine Lücke im Spam-Filter. Ein Angreifer schickt eine Mail mit präparierten Kopfzeilen und kann Befehle mit Root-Rechten ausführen. Ein Login braucht er nicht. Cisco weiß von laufenden Angriffen, berichtet der Sicherheitsdienstleister Rescana aus der Herstellermeldung von gestern.\n\nTückisch ist die Einstufung. Der technische Score ist nur mittel. Cisco selbst nennt die Lücke aber kritisch, weil sich Schwächen zu einer Kette verbinden lassen. Wer nur nach Score filtert, übersieht sie.\n\nDie gute Nachricht: Die Reparatur ist klein. Es braucht kein neues Betriebssystem und keinen Neustart, nur einen aktuellen Stand der Anti-Spam-Engine. Für den Cloud-Dienst müssen Kunden laut Cisco nichts tun. Die Frage an das Mail-Team passt in einen Satz: Welche Engine-Version läuft auf unseren Gateways, und hat jemand die Logs geprüft?",
+      "kind": "story",
+      "head": "Cisco: das Mail-Gateway als Einfallstor",
+      "t": "preemptive-defence",
+      "news": [
+        "cisco-secure-email-gateway-cve-2026-131530-exploited",
+        "ms-exchange-owa-zero-day-cve-2026-145693-no-patch"
+      ]
+    },
+    {
+      "text": "Vom Patchen zum Budget. Wer Agenten baut, die in fremden Systemen arbeiten, bekommt jetzt eine Preisliste dafür. Salesforce hat Anfang Dezember festgelegt, was der Zugriff fremder KI-Agenten auf die Plattform kostet. Das Analystenhaus Futurum hat die Regeln ausgewertet.\n\nEs gibt zwei Klassen. Persönliche Agenten, die sich mit der Identität eines Nutzers anmelden, kosten nichts extra. Jede Lizenz bringt ein monatliches Kontingent an Aktionen mit. Unternehmens-Agenten dagegen werden gezählt. Eine einfache Aktion kostet einen US-Cent, eine aufwendige zehn. Aufwendig ist schon jeder Aufruf, der einen Flow oder Apex auslöst.\n\nNoch läuft der Zähler nicht. Für Unternehmens-Agenten nennt Salesforce den Februar, mit mindestens dreißig Tagen Vorwarnung. Pflicht wird die Registrierung: Jeder Agent muss sich ausweisen, bei jeder Anfrage. Bestehende persönliche Agenten haben dafür Zeit bis zum 8. März.\n\nEin Cent klingt nach nichts. Ein Rechenbeispiel: Ein Agent, der nachts hunderttausend Datensätze abgleicht, kostet tausend Dollar pro Lauf. Gut möglich, dass andere Plattformen nachziehen. Das ist eine Vermutung, keine Nachricht. Die Aufgabe für Product Owner mit Salesforce-Anbindung: Welche Agenten und Integrationen greifen heute zu, und wie viele Aktionen sind das im Monat?",
+      "kind": "story",
+      "head": "Salesforce: Agenten zahlen künftig pro Aktion",
+      "t": "ai-value",
+      "news": [
+        "salesforce-agent-access-pricing-per-action-registration"
+      ]
+    },
+    {
+      "text": "Die CISA hat gestern insgesamt sechs ausgenutzte Lücken in ihren Katalog aufgenommen, berichtet das Portal Wisevoter. Neben Microsoft und Cisco stehen WhatsApp, der Linux-Kernel und zwei Produkte von F5 auf der Liste, darunter BIG-IP APM. Einzelheiten nennt der Bericht nicht. Wer F5 für den Zugang ins Netz nutzt, schaut heute in die Meldungen des Herstellers.\n\nUnd eine Zahl aus den Quartalszahlen von Salesforce, zitiert vom Branchendienst The CODEW: Die wöchentlichen Aufrufe über die MCP-Server haben sich mehr als versechsfacht.",
+      "kind": "short",
+      "head": "Kurz notiert",
+      "say": "Die CISA hat gestern insgesamt sechs ausgenutzte Lücken in ihren Katalog aufgenommen, berichtet das Portal Wisevoter. Neben Microsoft und Cisco stehen WhatsApp, der Linux-Kernel und zwei Produkte von F fünf auf der Liste, darunter Big I P A P M. Einzelheiten nennt der Bericht nicht. Wer F fünf für den Zugang ins Netz nutzt, schaut heute in die Meldungen des Herstellers.\n\nUnd eine Zahl aus den Quartalszahlen von Salesforce, zitiert vom Branchendienst The Codew: Die wöchentlichen Aufrufe über die M C P Server haben sich mehr als versechsfacht.",
+      "news": [
+        "ms-nemesiis-dotnet-framework-cve-2026-142748-exploited",
+        "salesforce-agent-access-pricing-per-action-registration"
+      ]
+    },
+    {
+      "text": "Der Blick nach vorn hat diesmal drei Termine. Am Samstag läuft die US-Frist für die beiden Lücken von heute ab. Sie bindet nur amerikanische Bundesbehörden, taugt aber als Maßstab für die eigene Eile. Am Montag will Salesforce seine Anbindung an Claude allgemein freigeben, so der Plan. Und im Februar soll das Zählen für Unternehmens-Agenten beginnen. Bis dahin sollte eine Mengenschätzung auf dem Tisch liegen.",
+      "kind": "outlook",
+      "head": "Der Blick nach vorn",
+      "t": "ai-value"
+    },
+    {
+      "text": "Soweit der Donnerstag. Alle Quellen finden Sie unter den Kapiteln im Radar. Einen guten Tag, und bis morgen.",
+      "kind": "outro"
+    }
+  ],
+  "at": "2026-12-10T04:13:00Z"
+}
