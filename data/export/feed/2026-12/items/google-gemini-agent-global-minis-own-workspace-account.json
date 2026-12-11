@@ -1,0 +1,23 @@
+{
+  "at": "2026-12-10",
+  "seen": "2026-12-11T04:16:00Z",
+  "kind": "announcement",
+  "lang": "en",
+  "title": "Google: Gemini agent available worldwide; 'minis' agents get their own Workspace account",
+  "take": "Agents can now arrive without a project: a team creates a mini and it has a mailbox and permissions. Workspace customers should settle who may create minis and whether they land in the agent inventory before the rollout completes. Vendor claims, read in a daily digest; Google's own posts could not be opened.",
+  "points": [
+    "Announced 10 December 2026, per the AI Daily Digest on DEV: the Gemini agent is generally available worldwide to organisations of all sizes, about 2 months after early access opened at Gemini at Work.",
+    "Team and personal 'minis' are in preview and roll out over the next 10 days; a team mini gets its own verified Workspace account and mail address. Admins can select Anthropic's Claude Opus 5.5 and Sonnet 5.5; OpenAI models enter preview next week.",
+    "6 native integrations are named (BigQuery, Jira, Microsoft 365, Salesforce, ServiceNow, SharePoint); in-place queries on Databricks and Snowflake are in preview. The digest gives no prices."
+  ],
+  "read": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-10-2026-google-ships-agent-coworkers-nvidias-damaging-10-q-codex-gec",
+  "score": 61,
+  "via": "search",
+  "src": {
+    "name": "Google (reported by AI Daily Digest on DEV)",
+    "type": "media",
+    "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-10-2026-google-ships-agent-coworkers-nvidias-damaging-10-q-codex-gec"
+  },
+  "t": "agentic-ai",
+  "dup": "google-gemini-agent"
+}

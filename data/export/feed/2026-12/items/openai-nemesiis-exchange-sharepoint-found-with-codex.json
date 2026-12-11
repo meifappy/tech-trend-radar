@@ -1,0 +1,23 @@
+{
+  "at": "2026-12-08",
+  "seen": "2026-12-11T04:16:00Z",
+  "kind": "announcement",
+  "lang": "en",
+  "title": "OpenAI: NemesIIS was found with Codex; Exchange exploitable without a login",
+  "take": "The .NET Framework flaw under attack is not only a matter of old web applications: Exchange and SharePoint servers belong on the same patch-and-restart list. It is also a worked example of a critical flaw found with AI tools. OpenAI's claims, read in a third-party summary.",
+  "points": [
+    "OpenAI post 'Scaling a coordinated response to critical vulnerabilities', summarised by AI/TLDR on 8 December 2026: Adam Kues of Searchlight Cyber found the chain of logic flaws using Codex and Daybreak models; fixed by Microsoft as CVE-2026-142748.",
+    "On the tested Exchange server the chain gave remote code execution with 0 credentials; on the tested SharePoint server the attacker needed an account that can add or edit site content. Older .NET Framework installations should be checked as well.",
+    "OpenAI says it verified the findings in a lab, reported them to Microsoft together with Searchlight Cyber and informed CISA, and used Codex to design temporary protections; Daybreak access widens to 4 groups: trusted researchers, security firms, open-source maintainers and operators of essential services."
+  ],
+  "read": "https://ai-tldr.dev/releases/openai-nemesiis-coordinated-vulnerability-response/",
+  "score": 56,
+  "via": "search",
+  "src": {
+    "name": "OpenAI (reported by AI/TLDR)",
+    "type": "media",
+    "url": "https://ai-tldr.dev/releases/openai-nemesiis-coordinated-vulnerability-response/"
+  },
+  "t": "preemptive-defence",
+  "dup": "ms-nemesiis-dotnet-framework-cve-2026-142748-exploited"
+}

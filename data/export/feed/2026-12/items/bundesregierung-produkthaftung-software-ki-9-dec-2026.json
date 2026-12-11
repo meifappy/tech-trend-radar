@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-26",
+  "seen": "2026-12-11T04:16:00Z",
+  "kind": "rule",
+  "lang": "de",
+  "title": "Bundesregierung: software and AI fall under product liability since 9 December",
+  "take": "Anyone who puts software into consumers' hands, or imports connected own-brand goods from outside the EU, now carries strict liability as a manufacturer. List the apps and connected products you place on the market and check supplier contracts for recourse. Details beyond the government page come from a law firm's summary, not from the gazette text.",
+  "points": [
+    "Federal government overview of 26 November 2026: the modernised product liability law applies from 9 December 2026; software and AI count as products, and importers or suppliers can be liable under conditions.",
+    "horak Rechtsanwaelte (27 October, updated 2 December 2026): promulgated on 27 October as BGBl. 2026 I Nr. 321, implementing Directive (EU) 2024/2853; applies to products placed on the market from 9 December, whether software is installed, delivered as an update or run from the cloud; open-source software outside commercial activity is excluded.",
+    "Per the same summary: the 500 euro deductible for property damage and the 85 million euro cap for personal injury are gone; loss of data not used professionally is compensable; courts can order disclosure of evidence; claims lapse after 3 years and generally expire 10 years after market placement."
+  ],
+  "read": "https://www.bundesregierung.de/breg-de/aktuelles/neuregelungen-dezember-2026-2462734",
+  "score": 78,
+  "via": "search",
+  "src": {
+    "name": "Bundesregierung",
+    "type": "public",
+    "url": "https://www.bundesregierung.de/breg-de/aktuelles/neuregelungen-dezember-2026-2462734"
+  },
+  "t": "cyber-rules",
+  "t2": "ai-governance"
+}

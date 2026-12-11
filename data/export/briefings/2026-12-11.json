@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-11",
+  "lang": "de",
+  "title": "Software haftet jetzt wie ein Produkt, und Googles Agenten bekommen eigene Konten",
+  "segments": [
+    {
+      "text": "Guten Morgen, es ist Freitag, der 11. Dezember. Heute geht es um Verantwortung. Seit Mittwoch haftet in Deutschland, wer Software herstellt, so wie der Hersteller einer Maschine. Google gibt seinen Agenten für alle Unternehmen frei und stellt ihm kleine Kollegen mit eigenem Konto zur Seite. Und die Lücke NemesIIS von gestern hat eine Vorgeschichte, die den Kreis der betroffenen Server größer macht.",
+      "kind": "intro",
+      "say": "Guten Morgen, es ist Freitag, der 11. Dezember. Heute geht es um Verantwortung. Seit Mittwoch haftet in Deutschland, wer Software herstellt, so wie der Hersteller einer Maschine. Google gibt seinen Agenten für alle Unternehmen frei und stellt ihm kleine Kollegen mit eigenem Konto zur Seite. Und die Lücke Nemesis von gestern hat eine Vorgeschichte, die den Kreis der betroffenen Server größer macht."
+    },
+    {
+      "text": "Wer eine Kunden-App herausgibt oder vernetzte Eigenmarken importiert, ist seit dieser Woche Hersteller im Sinne der Produkthaftung. Das neue Produkthaftungsrecht gilt seit Mittwoch, dem 9. Dezember. Software und KI zählen nun ausdrücklich als Produkt, schreibt die Bundesregierung in ihrer Übersicht der Neuregelungen.\n\nDie Einzelheiten hat die Kanzlei Horak zusammengefasst. Es ist egal, ob die Software lokal läuft, als Update kommt oder aus der Cloud. Die Haftung hängt nicht am Verschulden. Der Selbstbehalt von fünfhundert Euro bei Sachschäden fällt weg, der Höchstbetrag bei Personenschäden auch. Ersetzt werden jetzt auch zerstörte Daten, sofern sie nicht beruflich genutzt werden. Gerichte können anordnen, dass ein Hersteller Beweise offenlegt. Und sitzt der Hersteller außerhalb der EU, kann der Importeur verklagt werden, unter Bedingungen auch der Lieferant oder die Online-Plattform.\n\nWas heißt das im Handel? Betroffen ist, was beim Kunden landet: die App, das smarte Gerät der Eigenmarke, der Marktplatz. Das neue Recht gilt für Produkte, die seit dem 9. Dezember auf den Markt kommen. Ältere bleiben beim alten Gesetz.\n\nDer nächste Schritt gehört auf zwei Tische. Die Product Owner listen auf, welche Software und welche vernetzten Geräte das Haus an Kunden gibt. Die Rechtsabteilung prüft die Lieferantenverträge: Wer trägt den Regress, wenn ein Zulieferer den Fehler gebaut hat?",
+      "kind": "story",
+      "head": "Produkthaftung: Software ist jetzt ein Produkt",
+      "t": "cyber-rules",
+      "news": [
+        "bundesregierung-produkthaftung-software-ki-9-dec-2026"
+      ]
+    },
+    {
+      "text": "Von der Haftung für Software zu der Frage, wer für einen Agenten geradesteht. Google hat gestern seinen Gemini-Agenten weltweit freigegeben, für Unternehmen jeder Größe. Das berichtet ein Tagesüberblick auf der Entwicklerplattform DEV.\n\nNeu sind die sogenannten Minis, kleine Agenten für Teams und für einzelne Nutzer. Ein Team-Mini bekommt ein eigenes, verifiziertes Workspace-Konto und eine eigene Mail-Adresse. Die Minis sind eine Preview und sollen in den nächsten zehn Tagen ausgerollt werden. Admins können laut Bericht auch Claude-Modelle von Anthropic wählen. Angebunden sind unter anderem Jira, Salesforce, ServiceNow und Microsoft 365. Preise nennt der Bericht nicht. All das sind Angaben von Google.\n\nWarum ist das mehr als ein Release? Weil Agenten damit ohne Projekt ins Haus kommen. Ein Team legt sich einen Kollegen an, und der hat Postfach und Rechte. Dazu passt eine Zahl von dieser Woche: In einer Umfrage von Dataiku führten nur 45 Prozent der großen Firmen ein vollständiges Verzeichnis ihrer Agenten.\n\nWer Workspace nutzt, klärt deshalb vor Weihnachten zwei Dinge mit den Admins. Wer darf Minis anlegen? Und landen sie im Agenten-Inventar, mit Owner und Zweck?",
+      "kind": "story",
+      "head": "Google: der Agent für alle, und Minis mit eigenem Konto",
+      "t": "agentic-ai",
+      "news": [
+        "google-gemini-agent-global-minis-own-workspace-account",
+        "dataiku-enterprise-ai-success-2026-agent-inventory"
+      ]
+    },
+    {
+      "text": "Noch einmal zu NemesIIS, der Lücke im klassischen .NET Framework. Gestern ging es um alte Web-Anwendungen. Jetzt zeigt sich: Der Kreis ist größer. OpenAI hat beschrieben, wie die Lücke gefunden wurde. Der Forscher Adam Kues von Searchlight Cyber hat sie mit Codex und den Daybreak-Modellen aufgespürt, fasst der Dienst AI/TLDR den Beitrag zusammen.\n\nWichtiger als die Entstehung ist ein Detail. Auf dem getesteten Exchange-Server ließ sich Code ohne Login ausführen. Bei SharePoint brauchte der Angreifer ein Konto, das Inhalte bearbeiten darf. Beides sind Angaben von OpenAI.\n\nDie Liste von gestern bekommt also zwei Zeilen dazu. Das Mail-Team und das Collaboration-Team bestätigen heute, dass die Dezember-Updates auf Exchange und SharePoint sitzen und die Server neu gestartet sind.",
+      "kind": "story",
+      "head": "NemesIIS: mit KI gefunden, und auch Exchange ist betroffen",
+      "say": "Noch einmal zu Nemesis, der Lücke im klassischen Dot Net Framework. Gestern ging es um alte Web-Anwendungen. Jetzt zeigt sich: Der Kreis ist größer. OpenAI hat beschrieben, wie die Lücke gefunden wurde. Der Forscher Adam Kues von Searchlight Cyber hat sie mit Codex und den Daybreak-Modellen aufgespürt, fasst der Dienst A I T L D R den Beitrag zusammen.\n\nWichtiger als die Entstehung ist ein Detail. Auf dem getesteten Exchange-Server ließ sich Code ohne Login ausführen. Bei SharePoint brauchte der Angreifer ein Konto, das Inhalte bearbeiten darf. Beides sind Angaben von OpenAI.\n\nDie Liste von gestern bekommt also zwei Zeilen dazu. Das Mail-Team und das Collaboration-Team bestätigen heute, dass die Dezember-Updates auf Exchange und SharePoint sitzen und die Server neu gestartet sind.",
+      "t": "preemptive-defence",
+      "news": [
+        "openai-nemesiis-exchange-sharepoint-found-with-codex",
+        "ms-nemesiis-dotnet-framework-cve-2026-142748-exploited"
+      ]
+    },
+    {
+      "text": "Zur Produkthaftung noch zwei Punkte aus der Zusammenfassung der Kanzlei Horak. Open-Source-Software, die außerhalb einer geschäftlichen Tätigkeit entsteht, ist ausgenommen. Und Ansprüche verjähren nach drei Jahren. In der Regel ist zehn Jahre nach dem Marktstart Schluss.\n\nOpenAI öffnet seine Daybreak-Modelle nach eigenen Angaben für weitere Sicherheitsforscher, Security-Firmen und Betreiber wichtiger Dienste. Preise oder ein Anmeldeverfahren nennt die Zusammenfassung nicht.",
+      "kind": "short",
+      "head": "Kurz notiert",
+      "news": [
+        "bundesregierung-produkthaftung-software-ki-9-dec-2026",
+        "openai-nemesiis-exchange-sharepoint-found-with-codex"
+      ]
+    },
+    {
+      "text": "Drei Termine zum Schluss. Morgen, am Samstag, endet die US-Frist für NemesIIS. Sie bindet nur amerikanische Bundesbehörden, zeigt aber das Tempo. In der kommenden Woche sollen bei Google auch OpenAI-Modelle als Preview wählbar sein, so der Plan. Und heute in genau einem Jahr, am 11. Dezember 2027, greifen die Hauptpflichten des Cyber Resilience Act. Dann überwacht das BSI den Markt für vernetzte Produkte. Zusammen mit der neuen Produkthaftung ergibt das ein klares Bild: Wer Software in Umlauf bringt, steht dafür ein.",
+      "kind": "outlook",
+      "head": "Der Blick nach vorn",
+      "say": "Drei Termine zum Schluss. Morgen, am Samstag, endet die US-Frist für Nemesis. Sie bindet nur amerikanische Bundesbehörden, zeigt aber das Tempo. In der kommenden Woche sollen bei Google auch OpenAI-Modelle als Preview wählbar sein, so der Plan. Und heute in genau einem Jahr, am 11. Dezember 2027, greifen die Hauptpflichten des Cyber Resilience Act. Dann überwacht das BSI den Markt für vernetzte Produkte. Zusammen mit der neuen Produkthaftung ergibt das ein klares Bild: Wer Software in Umlauf bringt, steht dafür ein.",
+      "t": "cyber-rules"
+    },
+    {
+      "text": "Das war der Freitag im Radar. Die Quellen stehen unter den Kapiteln. Ein gutes Wochenende, wenn es so weit ist, und bis morgen.",
+      "kind": "outro"
+    }
+  ],
+  "at": "2026-12-11T04:16:00Z"
+}
