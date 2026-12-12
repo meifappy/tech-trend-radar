@@ -1,0 +1,23 @@
+{
+  "at": "2026-12-11",
+  "seen": "2026-12-12T04:17:00Z",
+  "kind": "announcement",
+  "lang": "en",
+  "title": "OpenAI: GPT-5 family and o3 shut down in the API on 11 December, per price log",
+  "take": "Model retirements now arrive in a steady rhythm and change both behaviour and cost. Search code and gateway configs for retired model names, and budget for the suggested successors: the replacement for GPT-5 mini is listed at four times its input price.",
+  "points": [
+    "Shut down 11 December 2026: GPT-5 ($1.25/$10 per million tokens), GPT-5 mini ($0.25/$2), GPT-5 nano and o3; suggested successors GPT-6.2 Sol ($2/$10), GPT-6.1 Terra ($1/$5) and GPT-6 Luna ($0.10/$0.50).",
+    "Google routes Gemini 4 Argon to Carbon on 15 December at the same $4/$20; the log notes Carbon may use more thinking tokens. Gemini 3.6 and 3.8 Flash double to $1.50/$7.50 on 1 January 2027.",
+    "Further dates in the log: GPT-4o and GPT-4.1 shut down 14 January 2027, Claude Opus 4.5 retires 22 January 2027. Read in a third-party log updated 11 December that cites the vendors' pages; those pages were not opened."
+  ],
+  "read": "https://aitokencost.dev/ai-api-price-changes/",
+  "score": 61,
+  "via": "search",
+  "src": {
+    "name": "OpenAI and Google (reported by the AI Token Cost price log)",
+    "type": "media",
+    "url": "https://aitokencost.dev/ai-api-price-changes/"
+  },
+  "t": "model-choice",
+  "t2": "ai-value"
+}

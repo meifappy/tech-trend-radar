@@ -1,0 +1,22 @@
+{
+  "at": "2026-12-11",
+  "seen": "2026-12-12T04:17:00Z",
+  "kind": "advisory",
+  "lang": "en",
+  "title": "CISA: exploited PAN-OS, TeamCity, Fortinet and IIS flaws added to KEV",
+  "take": "Firewalls, the build server and firewall management are all on one list of flaws under attack. Check which of the four products are in use and patch them ahead of the holiday freeze; the deadlines below come from a press report, not from CISA's page.",
+  "points": [
+    "4 additions: CVE-2026-0342 (Palo Alto PAN-OS and Panorama), CVE-2026-105519 (Windows and IIS), CVE-2026-136858 (JetBrains TeamCity, authorization bypass), CVE-2026-147577 (Fortinet FortiManager and FortiAnalyzer).",
+    "Exploitation is confirmed for the Palo Alto, Microsoft and Fortinet flaws; none for TeamCity so far (SC Media, 11 December 2026, citing Security Affairs).",
+    "Wisevoter gives CVSS 8.3, 8.1, 9.1 and 9.6, fixes in FortiManager 8.0.3 and 7.6.9, and federal deadlines of 13 and 24 December. CISA's alert, dated 10 December in its address, could not be opened."
+  ],
+  "read": "https://www.scworld.com/brief/cisa-adds-four-critical-vulnerabilities-to-known-exploited-catalog-7073",
+  "score": 66,
+  "via": "search",
+  "src": {
+    "name": "CISA (reported by SC Media and Wisevoter)",
+    "type": "media",
+    "url": "https://www.scworld.com/brief/cisa-adds-four-critical-vulnerabilities-to-known-exploited-catalog-7073"
+  },
+  "t": "preemptive-defence"
+}

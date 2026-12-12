@@ -1,0 +1,22 @@
+{
+  "at": "2026-12-08",
+  "seen": "2026-12-12T04:17:00Z",
+  "kind": "rule",
+  "lang": "de",
+  "title": "EU Commission: AWS and Azure are the first cloud gatekeepers under the DMA",
+  "take": "The two clouds most large European firms depend on now have six months to meet DMA duties, and the Data Act ends switching charges in January. Nothing changes in contracts today, but it strengthens the customer's hand: review egress fees and exit clauses before the next negotiation.",
+  "points": [
+    "Decision of 8 December 2026: Amazon (AWS) and Microsoft (Azure) designated by the qualitative route, since neither met the DMA's quantitative thresholds; 6 months to comply, about June 2027. The reports name no specific duties.",
+    "Amazon intends to appeal to the EU courts; Microsoft objects that Google Cloud was left out (Silicon Canals, 10 December). A 3rd market investigation, opened 18 November 2025, still examines whether DMA duties fit cloud.",
+    "Data Act: switching charges, including data egress charges, end on 12 January 2027 for all providers (Silicon Canals). The Commission's press release IP/26/2704 could not be opened."
+  ],
+  "read": "https://www.all-about-security.de/cloud-gatekeeper-eu-stuft-aws-und-azure-unter-dem-dma-ein/",
+  "score": 62,
+  "via": "search",
+  "src": {
+    "name": "EU Commission (reported by All About Security and Silicon Canals)",
+    "type": "media",
+    "url": "https://www.all-about-security.de/cloud-gatekeeper-eu-stuft-aws-und-azure-unter-dem-dma-ein/"
+  },
+  "t": "sovereign-cloud"
+}

@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-12",
+  "lang": "de",
+  "title": "F5-Gateway unter Beschuss, ein Nachzügler zu NemesIIS und zwei Cloud-Gatekeeper",
+  "segments": [
+    {
+      "text": "Guten Morgen, es ist Samstag, der 12. Dezember. Heute geht es um Türen. Eine steht offen: Über eine Lücke im Zugangs-Gateway von F5 kommen Angreifer ohne Login ins Netz, das BSI warnt. Eine zweite hat Microsoft beim Aufräumen nach NemesIIS selbst entdeckt. Und eine dritte will Brüssel aufsperren: AWS und Azure sind jetzt offiziell Gatekeeper.",
+      "kind": "intro"
+    },
+    {
+      "text": "Wer Filialen, Dienstleister oder das Homeoffice über BIG-IP APM von F5 ins Netz lässt, hat seit Mittwoch ein dringendes Thema. Das BSI warnt vor einer Zero-Day-Lücke in diesem Produkt, und sie wird bereits ausgenutzt. Die Bewertung: kritisch, 9,3 von zehn Punkten.\n\nAngreifer können aus der Ferne und ohne Anmeldung Code auf dem Gerät ausführen. Voraussetzung: APM ist aktiv, und ein Profil für virtuelle Desktops ist eingerichtet. F5 hat Hotfixes für die betroffenen Versionen veröffentlicht, schreibt der Blog Borncity. Wer nicht sofort patchen kann, bekommt vom Support des Herstellers iRules als Übergangslösung.\n\nWie ernst Betreiber das nehmen, zeigt Halle an der Saale. Die Stadt hat nach der Warnung vorsorglich mehrere Online-Dienste abgeschaltet, darunter ihre Website. Ob dort verwundbare Systeme liefen, hat sie nicht gesagt, berichtet it-daily.\n\nWarum die Eile? Ein Zugangs-Gateway steht vor allem anderen. Wer dort Code ausführt, steht im Netz. Und F5 warnt selbst: Angreifer können Spuren verändert haben. Die Prüfhinweise des Herstellers müssen also nicht anschlagen.\n\nDas Netzwerk-Team beantwortet deshalb noch an diesem Wochenende drei Fragen. Läuft bei uns APM mit VDI-Profil? Sitzt der Hotfix? Und sind die Geräte auf Kompromittierung geprüft, mit allen Mitteln, die F5 anbietet?",
+      "kind": "story",
+      "head": "F5: Zero-Day im Zugangs-Gateway",
+      "say": "Wer Filialen, Dienstleister oder das Homeoffice über BIG-IP A P M von F5 ins Netz lässt, hat seit Mittwoch ein dringendes Thema. Das BSI warnt vor einer Zero-Day-Lücke in diesem Produkt, und sie wird bereits ausgenutzt. Die Bewertung: kritisch, neun Komma drei von zehn Punkten.\n\nAngreifer können aus der Ferne und ohne Anmeldung Code auf dem Gerät ausführen. Voraussetzung: A P M ist aktiv, und ein Profil für virtuelle Desktops ist eingerichtet. F5 hat Hotfixes für die betroffenen Versionen veröffentlicht, schreibt der Blog Borncity. Wer nicht sofort patchen kann, bekommt vom Support des Herstellers iRules als Übergangslösung.\n\nWie ernst Betreiber das nehmen, zeigt Halle an der Saale. Die Stadt hat nach der Warnung vorsorglich mehrere Online-Dienste abgeschaltet, darunter ihre Website. Ob dort verwundbare Systeme liefen, hat sie nicht gesagt, berichtet it-daily.\n\nWarum die Eile? Ein Zugangs-Gateway steht vor allem anderen. Wer dort Code ausführt, steht im Netz. Und F5 warnt selbst: Angreifer können Spuren verändert haben. Die Prüfhinweise des Herstellers müssen also nicht anschlagen.\n\nDas Netzwerk-Team beantwortet deshalb noch an diesem Wochenende drei Fragen. Läuft bei uns A P M mit V D I Profil? Sitzt der Hotfix? Und sind die Geräte auf Kompromittierung geprüft, mit allen Mitteln, die F5 anbietet?",
+      "t": "identity-security",
+      "news": [
+        "bsi-f5-big-ip-apm-zero-day-cve-2026-145717"
+      ]
+    },
+    {
+      "text": "Von der Haustür zum Webserver. Die Woche gehörte NemesIIS, und sie endet mit einem Nachzügler. Bei der Untersuchung dieser Lücke hat Microsoft eine weitere gefunden, diesmal im Webserver IIS. Auch sie wird aktiv ausgenutzt, meldet das BSI in einer Warnung von gestern.\n\nDie Lücke lässt sich aus der Ferne und ohne Login angreifen. Je nach Konfiguration reicht der Schaden vom Datenabfluss bis zur Ausführung von Code. Betroffen sind Anwendungen, die Nutzer über die Forms Authentication von ASP.NET anmelden und Zugriffe per Konfiguration beschränken. Das BSI hält den Angriff für aufwendig und vergibt 8,1 Punkte. Microsoft selbst nennt die Lücke kritisch.\n\nEin Update gibt es. Microsoft hat es am Donnerstag außer der Reihe veröffentlicht, berichtet das Portal Wisevoter. Es kam also erst nach dem Patchday.\n\nDie Server-Liste aus dieser Woche ist damit noch nicht abgehakt. Die Teams mit klassischen ASP.NET-Anwendungen klären am Montag zwei Dinge: Welche davon nutzen Forms Authentication? Und ist das Sonder-Update dort eingespielt?",
+      "kind": "story",
+      "head": "IIS: der Nachzügler zu NemesIIS",
+      "t": "preemptive-defence",
+      "news": [
+        "bsi-ms-iis-cve-2026-105519-exploited-after-nemesiis",
+        "cisa-kev-pan-os-teamcity-fortimanager-iis-dec-2026",
+        "ms-nemesiis-dotnet-framework-cve-2026-142748-exploited"
+      ]
+    },
+    {
+      "text": "Vom Patchen zur Marktordnung. Wer einen großen Teil seiner Plattformen bei AWS oder Azure betreibt, sollte nach Brüssel schauen. Die EU-Kommission hat am Dienstag beide Dienste als Gatekeeper nach dem Digital Markets Act eingestuft. Es sind die ersten Cloud-Dienste überhaupt, berichtet das Magazin All About Security.\n\nDie Zahlen-Schwellen des Gesetzes erreichen beide nicht. Die Kommission ging deshalb den qualitativen Weg. Amazon und Microsoft haben sechs Monate, um die Pflichten zu erfüllen. Welche das im Einzelnen sind, nennen die Berichte nicht. Amazon will vor den EU-Gerichten klagen, schreibt Silicon Canals. Microsoft kritisiert, dass Google fehlt.\n\nWas ändert sich für Kunden? Heute noch nichts. Aber ein zweiter Termin liegt näher. Ab dem 12. Januar dürfen Cloud-Anbieter nach dem Data Act keine Wechselentgelte mehr verlangen, auch nicht für den Datenabzug, so Silicon Canals.\n\nEin Auftrag für Cloud-Einkauf und Plattform-Teams im Januar: Wo stehen in unseren Verträgen noch Egress-Gebühren und Wechselhürden? Das gehört in die nächste Verhandlungsrunde.",
+      "kind": "story",
+      "head": "Brüssel: AWS und Azure sind Gatekeeper",
+      "t": "sovereign-cloud",
+      "news": [
+        "ec-dma-aws-azure-first-cloud-gatekeepers"
+      ]
+    },
+    {
+      "text": "OpenAI hat gestern GPT-5 samt Mini und Nano sowie o3 in der API abgeschaltet. So steht es im Preis-Log von AI Token Cost, das sich auf OpenAIs Abkündigungsliste beruft. Wer noch alte Modellnamen im Code oder im Gateway hat, sollte heute nachsehen. Der empfohlene Nachfolger für GPT-5 mini kostet beim Input das Vierfache.\n\nDie US-Behörde CISA hat neben der IIS-Lücke drei weitere in ihre Liste ausgenutzter Schwachstellen aufgenommen. Sie stecken in PAN-OS von Palo Alto, in TeamCity von JetBrains und in FortiManager und FortiAnalyzer von Fortinet. Für Palo Alto und Fortinet sind Angriffe bestätigt, berichtet SC Media.",
+      "kind": "short",
+      "head": "Kurz notiert",
+      "news": [
+        "openai-gpt-5-o3-api-shutdown-gemini-argon-routing",
+        "cisa-kev-pan-os-teamcity-fortimanager-iis-dec-2026"
+      ]
+    },
+    {
+      "text": "Drei Termine. Am Dienstag, dem 15. Dezember, leitet Google sein Modell Gemini 4 Argon auf Carbon um. Der Preis bleibt gleich, doch laut Preis-Log kann Carbon mehr Thinking-Tokens verbrauchen, die Rechnung kann also trotzdem steigen. Am 12. Januar fallen mit dem Data Act die Wechselentgelte in der Cloud. Und etwa im Juni läuft die Frist für AWS und Azure ab. Parallel prüft die Kommission weiter, ob die Regeln des Digital Markets Act für die Cloud überhaupt passen.",
+      "kind": "outlook",
+      "head": "Der Blick nach vorn",
+      "t": "model-choice"
+    },
+    {
+      "text": "Das war der Samstag im Radar. Erst die Gateways, dann der Glühwein. Ein schönes Wochenende und bis morgen.",
+      "kind": "outro"
+    }
+  ],
+  "at": "2026-12-12T04:17:00Z"
+}
