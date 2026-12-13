@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-13",
+  "lang": "de",
+  "title": "Wenn der KI-Schutz selbst die Lücke ist, und die Patch-Liste vor dem Freeze",
+  "segments": [
+    {
+      "text": "Guten Morgen, es ist Sonntag, der 13. Dezember, der dritte Advent. Die Nachrichtenlage ist ruhig, die Ausgabe heute deshalb kürzer. Ein Thema lohnt trotzdem den Blick: Ein Produkt, das KI-Anwendungen schützen soll, wird selbst angegriffen. Danach räumen wir die Patch-Woche auf, bevor die Feiertage kommen.",
+      "kind": "intro"
+    },
+    {
+      "text": "Wer KI-Anwendungen absichert, kauft dafür gern ein eigenes Produkt. Was aber, wenn genau dieses Produkt die Lücke ist? Die US-Behörde CISA führt seit Mittwoch eine Schwachstelle in F5 AI Guardrails and Red Team in ihrem Katalog ausgenutzter Lücken. F5 hat Angriffe bestätigt, berichtet Security Affairs.\n\nEs geht um eine Server-Side Request Forgery. Der Angreifer bringt den Server dazu, in seinem Namen Anfragen an andere Systeme zu schicken, auch an interne. Zur Schwere nennt der Bericht zwei verschiedene Werte, einen mittleren und einen hohen. Auf die Zahl allein sollte man sich also nicht verlassen. US-Bundesbehörden müssen bis Mittwoch, den 23. Dezember, handeln.\n\nWarum ist das mehr als ein weiterer Patch? Guardrails sitzen zwischen Anwendern, Agenten und Modellen. Ein solches Schutzprodukt ist damit selbst ein lohnendes Ziel. Und es läuft gern unter dem Etikett KI-Plattform, nicht unter Infrastruktur.\n\nZwei Fragen für diese Woche, an das Team der KI-Plattform und an die Security. Setzen wir das F5-Produkt ein, und wenn ja: Was empfiehlt der Hersteller? Und stehen unsere KI-Gateways und Guardrails überhaupt im Inventar für das Schwachstellen-Management?",
+      "kind": "story",
+      "head": "F5 AI Guardrails: der Wächter wird angegriffen",
+      "t": "agent-security",
+      "news": [
+        "cisa-kev-f5-ai-guardrails-ssrf-exploited-9-dec"
+      ]
+    },
+    {
+      "text": "Vom Einzelfall zur Liste. Diese Woche hat ungewöhnlich viele Lücken gebracht, die bereits ausgenutzt werden. Gestern lief die US-Frist für drei davon ab: für das Zugangs-Gateway BIG-IP von F5, für NemesIIS im klassischen .NET Framework und für das Secure Email Gateway von Cisco. So steht es bei Security Affairs.\n\nJede der drei hat ihre Eigenheit. Bei F5 reicht der Hotfix nicht, die Geräte gehören auf Kompromittierung geprüft. Bei NemesIIS wirkt der Fix erst nach einem Neustart. Bei Cisco genügt ein Update des Spam-Filters, ganz ohne Neustart. Dazu kommt die zweite IIS-Lücke mit ihrem eigenen Update.\n\nViele Häuser frieren vor Weihnachten ihre Changes ein. Was bis dahin nicht eingespielt ist, bleibt über die Feiertage offen. Der Auftrag für Montagfrüh an den IT-Betrieb: eine Liste mit diesen vier Zeilen, je ein Name dahinter und ein Datum vor dem Freeze.",
+      "kind": "story",
+      "head": "Die Patch-Woche: was vor dem Freeze erledigt sein sollte",
+      "t": "preemptive-defence",
+      "news": [
+        "bsi-f5-big-ip-apm-zero-day-cve-2026-145717",
+        "ms-nemesiis-dotnet-framework-cve-2026-142748-exploited",
+        "cisco-secure-email-gateway-cve-2026-131530-exploited",
+        "bsi-ms-iis-cve-2026-105519-exploited-after-nemesiis"
+      ]
+    },
+    {
+      "text": "Bei Google läuft der Rollout der Minis weiter, der kleinen Agenten mit eigenem Workspace-Konto. Er soll bis etwa zum kommenden Wochenende durch sein, so der Tagesüberblick auf DEV. Wer Workspace nutzt, klärt vorher, wer Minis anlegen darf.\n\nAuf derselben CISA-Liste wie die F5-Lücken stehen auch WhatsApp für Android und der Linux-Kernel. Für beide nennt Security Affairs keine bestätigten Angriffe.",
+      "kind": "short",
+      "head": "Kurz notiert",
+      "news": [
+        "google-gemini-agent-global-minis-own-workspace-account",
+        "cisa-kev-f5-ai-guardrails-ssrf-exploited-9-dec"
+      ]
+    },
+    {
+      "text": "Die Termine bis Mitte Januar. Am Dienstag leitet Google sein Modell Gemini 4 Argon auf Carbon um, so das Preis-Log von AI Token Cost. Am 23. Dezember endet die US-Frist für F5 AI Guardrails. Am 12. Januar fallen mit dem Data Act die Wechselentgelte in der Cloud. Und am 14. Januar schaltet OpenAI laut Preis-Log GPT-4o und GPT-4.1 in der API ab. Wer diese Modellnamen noch im Code hat, plant den Wechsel besser vor den Feiertagen.",
+      "kind": "outlook",
+      "head": "Der Blick nach vorn",
+      "t": "model-choice"
+    },
+    {
+      "text": "Das war der kurze Sonntag im Radar. Die Liste hat Zeit bis morgen früh, der Advent nicht. Bis morgen.",
+      "kind": "outro"
+    }
+  ],
+  "at": "2026-12-13T04:13:00Z"
+}
