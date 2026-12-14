@@ -1,0 +1,23 @@
+{
+  "at": "2026-12-02",
+  "seen": "2026-12-14T04:15:00Z",
+  "kind": "report",
+  "lang": "en",
+  "title": "Gartner: 80% of enterprises to overrun AI coding tool budgets by 2027",
+  "take": "Usage-based pricing moves the cost of coding assistants from a licence line to something each team drives. Before the 2027 budget round, check whether you can see spend and use per developer and per product; this is a forecast, and Gartner warns that rigid caps cost productivity.",
+  "points": [
+    "Forecast in the Gartner report 'The Hidden Costs Undermining AI Coding ROI' of 2 December 2026: 80% of enterprises face significant budget overruns from usage-based AI coding tools by 2027.",
+    "Only 35% of software engineering leaders report significant returns on AI in software development; 30% of engineers hit their token limit five or more times in the past 12 months.",
+    "Licence discounts range from 15% to 60%, median about 26.5%. Read at Wisevoter (13 December, drawing on Benzinga); Gartner's own report was not opened."
+  ],
+  "read": "https://wisevoter.com/world/2026/12/13/gartner-ai-coding-tool-budget-overruns",
+  "score": 73,
+  "via": "market",
+  "src": {
+    "name": "Gartner (reported by Wisevoter)",
+    "type": "consultancy",
+    "url": "https://wisevoter.com/world/2026/12/13/gartner-ai-coding-tool-budget-overruns"
+  },
+  "t": "ai-value",
+  "t2": "ai-engineering"
+}

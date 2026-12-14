@@ -1,0 +1,22 @@
+{
+  "at": "2026-12-10",
+  "seen": "2026-12-14T04:15:00Z",
+  "kind": "report",
+  "lang": "en",
+  "title": "IDC: custom AI chips to outship GPUs in 2027, capacity tight all year",
+  "take": "A second analyst house sees no relief on chip and memory supply before 2028. Plan 2027 server and store hardware at high prices and keep long price commitments short or with an exit clause; these are forecasts.",
+  "points": [
+    "IDC on 10 December 2026: semiconductor revenue to rise 65% to a record 2.9 trillion dollars in 2027, memory revenue up 97% to 2.05 trillion.",
+    "Custom AI accelerator shipments double to 14.4 million units, 59% of accelerator shipments and ahead of GPUs for the first time; GPUs keep more than half of accelerator revenue.",
+    "Server CPU shipments up 50%; chipmaking capacity stays tight through 2027 with a possible correction in 2028. Read at Newsbytes.PH of 11 December; IDC's release was not opened."
+  ],
+  "read": "https://newsbytes.ph/2026/12/11/idc-sees-custom-ai-chips-overtaking-gpus-in-shipments-in-2027",
+  "score": 56,
+  "via": "market",
+  "src": {
+    "name": "IDC (reported by Newsbytes.PH)",
+    "type": "consultancy",
+    "url": "https://newsbytes.ph/2026/12/11/idc-sees-custom-ai-chips-overtaking-gpus-in-shipments-in-2027"
+  },
+  "t": "ai-compute"
+}

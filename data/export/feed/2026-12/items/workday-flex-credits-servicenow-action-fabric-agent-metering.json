@@ -1,0 +1,23 @@
+{
+  "at": "2026-12-12",
+  "seen": "2026-12-14T04:15:00Z",
+  "kind": "announcement",
+  "lang": "en",
+  "title": "Workday, ServiceNow: outside agents are metered per call, after Salesforce",
+  "take": "Two more core business platforms put a unit price on agent access, so an integration that simply ran becomes a variable cost. Count which agents and integrations call your HR and service platforms and how often, and check these second-hand figures against your own contract.",
+  "points": [
+    "Workday Flex Credits are metered per 100 Agent-Ready Tool calls: a basic data retrieval costs 5 credits for custom agents and 10 for others, an advanced transactional call 25 or 50.",
+    "ServiceNow opens its platform to external agents through Action Fabric and a generally available MCP server; headless actions consume the same Assist currency as its own assistants.",
+    "Reported for 10 to 12 December 2026 in The CODEW's overview of 14 December, citing Tray.ai of 12 December; 0 vendor pages were linked or opened."
+  ],
+  "read": "https://www.thecodew.com/2026/12/enterprise-software-watch-december-14-2026.html",
+  "score": 66,
+  "via": "search",
+  "src": {
+    "name": "Workday and ServiceNow (reported by The CODEW)",
+    "type": "media",
+    "url": "https://www.thecodew.com/2026/12/enterprise-software-watch-december-14-2026.html"
+  },
+  "t": "agentic-ai",
+  "t2": "ai-value"
+}

@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-14",
+  "lang": "de",
+  "title": "KI wird gezählt: Coding-Tools sprengen Budgets, Plattformen messen jeden Agenten-Aufruf",
+  "segments": [
+    {
+      "text": "Guten Morgen, es ist Montag, der 14. Dezember. Die Woche vor Weihnachten beginnt mit einer Frage ans Budget: Was kostet KI, wenn sie nach Verbrauch abgerechnet wird? Gartner warnt vor teuren Coding-Tools. Workday und ServiceNow setzen einen Zähler vor ihre Plattformen. Und IDC erklärt, warum Hardware auch im kommenden Jahr knapp bleibt.",
+      "kind": "intro"
+    },
+    {
+      "text": "Die Lizenz für den Coding-Assistenten war lange ein fester Posten. Das ändert sich gerade. Acht von zehn Unternehmen werden bis 2027 ihr Budget für KI-Coding-Tools deutlich überziehen. Das ist eine Prognose von Gartner aus einem Report vom 2. Dezember, berichtet Wisevoter.\n\nDer Grund: Immer mehr Tools rechnen nach Verbrauch ab. Je mehr die Teams sie nutzen, desto höher die Rechnung. Dazu kommt schwacher Code, der Reviews und Nacharbeit kostet. Nur gut ein Drittel der Engineering-Chefs sieht bisher einen deutlichen Ertrag. Und drei von zehn Entwicklern sind im letzten Jahr fünfmal oder öfter an ihr Token-Limit gestoßen.\n\nFür eine IT, die in Produkten organisiert ist, heißt das: Die Kosten entstehen im Team, nicht mehr im Einkauf. Wer sie nur zentral sieht, sieht sie zu spät. Gartner rät trotzdem von starren Deckeln ab, weil sie den Nutzen gleich mit abwürgen.\n\nDie Aufgabe für diese Woche liegt bei FinOps und der Engineering-Leitung. Lässt sich der Verbrauch pro Entwickler und pro Produkt schon auswerten? Wenn nicht, gehört das vor die Budgetrunde für 2027. Verhandeln lohnt übrigens: Die üblichen Rabatte liegen laut Gartner im Mittel bei gut einem Viertel.",
+      "kind": "story",
+      "head": "Coding-Tools: die Rechnung kommt nach Verbrauch",
+      "t": "ai-value",
+      "news": [
+        "gartner-ai-coding-tools-80pct-budget-overruns-2027"
+      ]
+    },
+    {
+      "text": "Vom Coding-Tool zur Fachanwendung, denn dort läuft derselbe Film. Nach Salesforce legen zwei weitere Plattformen fest, was fremde Agenten kosten. Workday führt Flex Credits ein und rechnet je hundert Aufrufe ab, so der Wochenüberblick von The CODEW. Ein einfacher Lesezugriff kostet fünf Credits, für nicht selbst gebaute Agenten zehn. Eine Transaktion kostet 25 oder 50.\n\nServiceNow öffnet seine Plattform ebenfalls für externe Agenten, mit einem MCP-Server, der jetzt allgemein verfügbar ist. Aktionen ohne Oberfläche verbrauchen dort dieselbe Währung wie die hauseigenen Assistenten. Die Angaben stammen aus zweiter Hand, nicht aus den Preislisten der Hersteller.\n\nWas bedeutet das? Der Agent, der im HR-System Stammdaten liest oder im Service-Portal ein Ticket anlegt, bekommt einen Stückpreis. Eine Integration, die bisher einfach lief, wird zur variablen Kostenposition. Bei Salesforce sind es ein bis zehn Cent pro Aktion, abgerechnet wird dort aber noch nicht.\n\nEine Frage an die Product Owner der HR- und Service-Plattformen: Welche Agenten und Integrationen greifen heute zu, und wie oft im Monat? Diese Zahl brauchen Sie, bevor der Account Manager sie nennt.",
+      "kind": "story",
+      "head": "Workday und ServiceNow: der Zähler vor der Plattform",
+      "say": "Vom Coding-Tool zur Fachanwendung, denn dort läuft derselbe Film. Nach Salesforce legen zwei weitere Plattformen fest, was fremde Agenten kosten. Workday führt Flex Credits ein und rechnet je hundert Aufrufe ab, so der Wochenüberblick von The Code W. Ein einfacher Lesezugriff kostet fünf Credits, für nicht selbst gebaute Agenten zehn. Eine Transaktion kostet fünfundzwanzig oder fünfzig.\n\nServiceNow öffnet seine Plattform ebenfalls für externe Agenten, mit einem M C P Server, der jetzt allgemein verfügbar ist. Aktionen ohne Oberfläche verbrauchen dort dieselbe Währung wie die hauseigenen Assistenten. Die Angaben stammen aus zweiter Hand, nicht aus den Preislisten der Hersteller.\n\nWas bedeutet das? Der Agent, der im H R System Stammdaten liest oder im Service-Portal ein Ticket anlegt, bekommt einen Stückpreis. Eine Integration, die bisher einfach lief, wird zur variablen Kostenposition. Bei Salesforce sind es ein bis zehn Cent pro Aktion, abgerechnet wird dort aber noch nicht.\n\nEine Frage an die Product Owner der H R und Service-Plattformen: Welche Agenten und Integrationen greifen heute zu, und wie oft im Monat? Diese Zahl brauchen Sie, bevor der Account Manager sie nennt.",
+      "t": "agentic-ai",
+      "news": [
+        "workday-flex-credits-servicenow-action-fabric-agent-metering",
+        "salesforce-agent-access-pricing-per-action-registration"
+      ]
+    },
+    {
+      "text": "Die US-Behörde CISA führt seit Freitag eine Lücke im Build-Tool Vite als ausgenutzt, meldet The Cyber Throne. Vite steckt in vielen Frontend-Projekten. Ein Dev-Server gehört nicht offen ins Netz, und die eingesetzte Version gehört geprüft.\n\nMorgen leitet Google sein Modell Gemini 4 Argon auf Carbon um. Der Preis bleibt gleich, doch Carbon kann mehr Thinking-Tokens verbrauchen, so das Preis-Log von AI Token Cost. Ein Blick auf die Rechnung nach der ersten Woche lohnt.",
+      "kind": "short",
+      "head": "Kurz notiert",
+      "news": [
+        "cisa-kev-vite-cve-2026-140097-11-dec",
+        "openai-gpt-5-o3-api-shutdown-gemini-argon-routing"
+      ]
+    },
+    {
+      "text": "Zum Schluss die Hardware, denn auch dort entscheidet sich das Budget. IDC erwartet für 2027 einen Rekord: Der Chip-Umsatz soll um rund zwei Drittel steigen, der mit Speicher sich fast verdoppeln. Erstmals würden mehr maßgeschneiderte KI-Chips ausgeliefert als GPUs, berichtet Newsbytes. Die Fertigung bleibt laut IDC das ganze Jahr knapp, eine Korrektur sei 2028 möglich. Das passt zu TrendForce, das sinkende Speicherpreise ebenfalls erst ab 2028 sieht. Beides sind Prognosen. Für Server und Filial-Hardware heißt das: 2027 mit hohen Preisen planen und lange Preisbindungen nur mit Ausstiegsklausel unterschreiben.",
+      "kind": "outlook",
+      "head": "Der Blick nach vorn",
+      "t": "ai-compute"
+    },
+    {
+      "text": "Das war der Montag im Radar. Drei Nachrichten, ein Muster: KI wird gezählt. Kommen Sie gut in die Woche, bis morgen.",
+      "kind": "outro"
+    }
+  ],
+  "at": "2026-12-14T04:15:00Z"
+}
