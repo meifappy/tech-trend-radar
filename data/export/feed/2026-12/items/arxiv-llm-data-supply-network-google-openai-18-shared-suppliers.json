@@ -1,0 +1,22 @@
+{
+  "at": "2026-12-09",
+  "seen": "2026-12-15T04:13:00Z",
+  "kind": "paper",
+  "lang": "en",
+  "title": "arXiv preprint: Google and OpenAI share 18 direct data suppliers, most of any pair",
+  "take": "Buying several models, now even through one Google console, does not by itself make them independent: developers lean on overlapping data and labour suppliers. Check whether the fallback in the model strategy hangs on the same platform and contract as the main model. A preprint, not peer reviewed.",
+  "points": [
+    "Preprint of 9 December 2026 by Zhao, Long and Brintrup maps 1,950 commercial supply relationships across 1,386 nodes; Google and OpenAI share 18 direct data or labour suppliers, the most of any pair. Read in CryptoSlate's report of 15 December; the preprint was not opened.",
+    "In a simulation, removing the 20 highest-scoring suppliers cut 29.4% of 327 purchasing links across a panel of 15 leading developers.",
+    "Limits named in the report: no outage probability, contract volumes or switching costs are measured, nor which data went into which model. Hook: Google lets admins enable Claude Opus 5.5 and Sonnet 5.5 next to Gemini 4; OpenAI models are due in preview the week of 14 December."
+  ],
+  "read": "https://cryptoslate.com/businesses-using-multiple-ai-models-may-be-diversifying-less-than-they-think/",
+  "score": 57,
+  "via": "search",
+  "src": {
+    "name": "arXiv preprint by Zhao, Long and Brintrup (reported by CryptoSlate)",
+    "type": "media",
+    "url": "https://cryptoslate.com/businesses-using-multiple-ai-models-may-be-diversifying-less-than-they-think/"
+  },
+  "t": "model-choice"
+}

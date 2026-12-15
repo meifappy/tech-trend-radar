@@ -1,0 +1,22 @@
+{
+  "at": "2026-12-14",
+  "seen": "2026-12-15T04:13:00Z",
+  "kind": "announcement",
+  "lang": "en",
+  "title": "Apple: Private Cloud Compute now also runs on Google Cloud with Nvidia confidential GPUs",
+  "take": "A privacy-first vendor placing its most sensitive AI workload on another company's cloud is a strong reference for confidential computing. Worth citing when sensitive data is to be processed on hyperscaler GPUs; the claims are Apple's and the system is in preview.",
+  "points": [
+    "Per Newsy Today (14 December 2026, citing Six Colors and Data Center Dynamics), Private Cloud Compute runs outside Apple's own data centres for the 1st time: on Google Cloud, with Nvidia Blackwell GPUs with Confidential Computing, Intel CPUs with TDX and Google's Titan chip.",
+    "Apple claims only cryptographically approved code runs on any node, a tamper-evident ledger tracks the hardware, and neither Apple nor Google staff can reach user data; the system is in preview and protections roll out gradually.",
+    "1 flaw has been reported so far, through Apple's test environment, with a bounty of 150,000 dollars. No Apple page was opened and the date of Apple's announcement is not given."
+  ],
+  "read": "https://www.newsy-today.com/apple-expands-private-cloud-compute-to-google-cloud-with-nvidia-gpus/",
+  "score": 56,
+  "via": "search",
+  "src": {
+    "name": "Apple (reported by Newsy Today)",
+    "type": "media",
+    "url": "https://www.newsy-today.com/apple-expands-private-cloud-compute-to-google-cloud-with-nvidia-gpus/"
+  },
+  "t": "confidential-computing"
+}

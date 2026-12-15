@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-15",
+  "lang": "de",
+  "title": "Rewe schaltet den Einkauf ohne Kasse ab, und mehrere KI-Modelle sind weniger unabhängig als gedacht",
+  "segments": [
+    {
+      "text": "Guten Morgen, es ist Dienstag, der 15. Dezember. Heute geht es um zwei Dinge, die weniger halten als versprochen. Rewe schaltet den Einkauf ohne Kasse ab. Und eine Studie fragt, wie unabhängig mehrere KI-Modelle wirklich voneinander sind. Dazu ein Signal von Apple, das Confidential Computing aus der Nische holt.",
+      "kind": "intro"
+    },
+    {
+      "text": "Kameras an der Decke, Sensoren im Regal, keine Kasse: Das war lange das Zukunftsbild für die Filiale. Rewe beendet es jetzt. Pick&Go läuft in allen sieben deutschen Märkten aus, berichtet Netzwelt.\n\nIn zwei Hamburger Märkten und in München ist die Technik seit Ende November abgeschaltet. Berlin, Köln, Hannover und Düsseldorf folgen im Januar. Die Märkte bleiben offen, mit Self-Checkout und Scan&Go. Rewe selbst sagt nur, die Lernziele seien erreicht. Mitarbeiter in Köln berichten laut Netzwelt von regelmäßigen Korrekturen von Hand. Was am Ende den Ausschlag gab, ist nicht bekannt.\n\nWas heißt das? Der Handel setzt auf die einfachere Technik. Die Zahl der Märkte mit Self-Checkout ist laut EHI in zwei Jahren um gut 140 Prozent gestiegen. Amazon ist schon im April 2024 von Just Walk Out auf smarte Einkaufswagen umgeschwenkt. Computer Vision bleibt nützlich, aber eher als Helfer an Kasse und Regal, nicht als Ersatz für beides.\n\nEine Frage für die Product Owner im Filialgeschäft: Welche Vision-Projekte auf der Roadmap haben ein klares Lernziel und ein Enddatum? Ein Pilot, der sauber endet, ist kein Scheitern. Einer ohne Abbruchkriterium wird teuer.",
+      "kind": "story",
+      "head": "Rewe: Schluss mit dem Einkauf ohne Kasse",
+      "say": "Kameras an der Decke, Sensoren im Regal, keine Kasse: Das war lange das Zukunftsbild für die Filiale. Rewe beendet es jetzt. Pick and Go läuft in allen sieben deutschen Märkten aus, berichtet Netzwelt.\n\nIn zwei Hamburger Märkten und in München ist die Technik seit Ende November abgeschaltet. Berlin, Köln, Hannover und Düsseldorf folgen im Januar. Die Märkte bleiben offen, mit Self-Checkout und Scan and Go. Rewe selbst sagt nur, die Lernziele seien erreicht. Mitarbeiter in Köln berichten laut Netzwelt von regelmäßigen Korrekturen von Hand. Was am Ende den Ausschlag gab, ist nicht bekannt.\n\nWas heißt das? Der Handel setzt auf die einfachere Technik. Die Zahl der Märkte mit Self-Checkout ist laut E H I in zwei Jahren um gut hundertvierzig Prozent gestiegen. Amazon ist schon im April 2024 von Just Walk Out auf smarte Einkaufswagen umgeschwenkt. Computer Vision bleibt nützlich, aber eher als Helfer an Kasse und Regal, nicht als Ersatz für beides.\n\nEine Frage für die Product Owner im Filialgeschäft: Welche Vision-Projekte auf der Roadmap haben ein klares Lernziel und ein Enddatum? Ein Pilot, der sauber endet, ist kein Scheitern. Einer ohne Abbruchkriterium wird teuer.",
+      "t": "physical-ai",
+      "news": [
+        "rewe-ends-pick-and-go-checkout-free-seven-stores"
+      ]
+    },
+    {
+      "text": "Von der Filiale zur Modellstrategie. Zwei Anbieter gelten als Absicherung: Fällt ein Modell aus, übernimmt das andere. Google macht das gerade bequem. Admins können im Gemini Agent die Claude-Modelle von Anthropic freischalten, OpenAI soll diese Woche als Preview folgen.\n\nEine neue Studie setzt ein Fragezeichen dahinter, berichtet CryptoSlate. Drei Forscher haben die Lieferkette für Trainingsdaten kartiert, knapp zweitausend Lieferbeziehungen. Das Ergebnis: Google und OpenAI teilen sich 18 direkte Zulieferer für Daten und Datenarbeit, mehr als jedes andere Paar. In einer Simulation fielen die zwanzig wichtigsten Zulieferer weg. Damit verschwand fast ein Drittel der Einkaufsbeziehungen von 15 führenden Entwicklern.\n\nDie Einordnung gehört dazu. Es ist ein Preprint, noch nicht begutachtet. Die Studie misst keine Ausfallwahrscheinlichkeit und sagt nicht, welche Daten in welchem Modell stecken. Sie zeigt aber: Multi-Modell heißt nicht automatisch unabhängig. Und wer zwei Modelle über dieselbe Plattform bezieht, hat ohnehin nur einen Zugang, über den beides läuft.\n\nDer Punkt für die Architektur-Runde: Wo steht in der Modellstrategie das Wort Fallback? Und hängt dieser Fallback an derselben Plattform wie das Hauptmodell? Das lässt sich in einer Stunde klären.",
+      "kind": "story",
+      "head": "Mehrere Modelle, dieselben Zulieferer",
+      "t": "model-choice",
+      "news": [
+        "arxiv-llm-data-supply-network-google-openai-18-shared-suppliers",
+        "google-gemini-agent-global-minis-own-workspace-account"
+      ]
+    },
+    {
+      "text": "Apple lässt seine Private Cloud Compute erstmals außerhalb eigener Rechenzentren laufen, nämlich in der Google Cloud. Das berichtet Newsy Today mit Verweis auf Six Colors. Zum Einsatz kommen Nvidia-GPUs mit Confidential Computing und Intel-Prozessoren mit TDX. Apple sagt, dort laufe nur kryptografisch freigegebener Code. Das System ist noch in der Preview. Wer sensible Daten auf fremden GPUs verarbeiten will, bekommt damit eine starke Referenz.\n\nUnd heute ist es so weit: Google leitet Gemini 4 Argon auf Carbon um, so das Preis-Log von AI Token Cost. Ein Blick auf den Token-Verbrauch der nächsten Tage lohnt.",
+      "kind": "short",
+      "head": "Kurz notiert",
+      "say": "Apple lässt seine Private Cloud Compute erstmals außerhalb eigener Rechenzentren laufen, nämlich in der Google Cloud. Das berichtet Newsy Today mit Verweis auf Six Colors. Zum Einsatz kommen Nvidia G P Us mit Confidential Computing und Intel-Prozessoren mit T D X. Apple sagt, dort laufe nur kryptografisch freigegebener Code. Das System ist noch in der Preview. Wer sensible Daten auf fremden G P Us verarbeiten will, bekommt damit eine starke Referenz.\n\nUnd heute ist es so weit: Google leitet Gemini vier Argon auf Carbon um, so das Preis-Log von A I Token Cost. Ein Blick auf den Token-Verbrauch der nächsten Tage lohnt.",
+      "news": [
+        "apple-private-cloud-compute-google-cloud-nvidia-confidential-gpus",
+        "openai-gpt-5-o3-api-shutdown-gemini-argon-routing"
+      ]
+    },
+    {
+      "text": "Im Januar gehen bei Rewe die letzten vier Pick&Go-Märkte vom Netz. Was bleibt, ist schon da: Scan&Go gab es laut EHI im vergangenen Jahr bei Rewe, Edeka und Kaufland in jeweils mehr als hundert Märkten. Und noch in dieser Woche sollen die OpenAI-Modelle im Gemini Agent als Preview kommen. Einen genauen Tag hat Google nicht genannt.",
+      "kind": "outlook",
+      "head": "Der Blick nach vorn",
+      "say": "Im Januar gehen bei Rewe die letzten vier Pick and Go Märkte vom Netz. Was bleibt, ist schon da: Scan and Go gab es laut E H I im vergangenen Jahr bei Rewe, Edeka und Kaufland in jeweils mehr als hundert Märkten. Und noch in dieser Woche sollen die Open A I Modelle im Gemini Agent als Preview kommen. Einen genauen Tag hat Google nicht genannt.",
+      "t": "physical-ai"
+    },
+    {
+      "text": "Das war der Dienstag im Radar. Manchmal ist weniger Technik die bessere Entscheidung, an der Kasse wie im Modell-Portfolio. Einen guten Tag und bis morgen.",
+      "kind": "outro"
+    }
+  ],
+  "at": "2026-12-15T04:13:00Z"
+}

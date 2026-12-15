@@ -1,0 +1,22 @@
+{
+  "at": "2026-12-12",
+  "seen": "2026-12-15T04:13:00Z",
+  "kind": "announcement",
+  "lang": "de",
+  "title": "Rewe: checkout-free Pick&Go ends in all 7 German stores by January, per Netzwelt",
+  "take": "Germany's most visible camera-and-sensor store format is being wound down while self-checkout and Scan&Go spread. Store vision projects should carry a stated learning goal and an end date; a pilot without an exit criterion gets expensive.",
+  "points": [
+    "Pick&Go ends in all 7 German stores that ran it: the technology was switched off on 30 November 2026 in 2 Hamburg stores and in Munich; Berlin, Cologne, Hanover and Düsseldorf follow in January 2027. The stores stay open with self-checkout and Scan&Go.",
+    "Rewe says only that its learning goals were reached (a LinkedIn post in November, per Netzwelt, which draws on Supermarktblog of 1 December); staff in Cologne reported regular manual corrections. The deciding factors are not known and no Rewe page was opened.",
+    "Context in the article: stores with self-checkout rose 143% from August 2023 to August 2025 per EHI; Rewe, Edeka and Kaufland each offered Scan&Go in more than 100 stores; Amazon moved from Just Walk Out to smart carts in April 2024."
+  ],
+  "read": "https://www.netzwelt.de/news/262004-rewe-beendet-einkauf-ohne-kasse-pickgo-scheitert-kunden-aldi-lidl-co-bedeutet.html",
+  "score": 61,
+  "via": "search",
+  "src": {
+    "name": "Rewe (reported by Netzwelt)",
+    "type": "media",
+    "url": "https://www.netzwelt.de/news/262004-rewe-beendet-einkauf-ohne-kasse-pickgo-scheitert-kunden-aldi-lidl-co-bedeutet.html"
+  },
+  "t": "physical-ai"
+}
