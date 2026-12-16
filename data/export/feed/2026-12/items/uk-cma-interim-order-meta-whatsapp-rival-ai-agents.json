@@ -1,0 +1,23 @@
+{
+  "at": "2026-12-14",
+  "seen": "2026-12-16T04:16:00Z",
+  "kind": "announcement",
+  "lang": "en",
+  "title": "UK CMA: Meta must keep rival AI agents on WhatsApp while it is investigated",
+  "take": "A competition authority treats access for outside AI agents to a messaging channel as something to protect. Anyone planning customer service or ordering through WhatsApp with a non-Meta agent should note that access terms are in dispute, so far only in the UK. Read in two digests; the reports they cite were not opened.",
+  "points": [
+    "14 December 2026: the UK Competition and Markets Authority orders Meta, as an interim measure, to let rival AI agents keep operating on WhatsApp during its investigation.",
+    "The investigation opened on 9 December and asks whether Meta unfairly favours its own AI services; the terms in force before that date continue to apply, per The Next Web as summarised by aienews.org.",
+    "Per the same report Meta had begun removing personal AI assistants from WhatsApp in most countries; 0 details of Meta's response or of an end date were readable."
+  ],
+  "read": "https://aienews.org/digest/2026-12-15/",
+  "score": 56,
+  "via": "search",
+  "src": {
+    "name": "UK CMA (reported by aienews.org and The Neuron, citing The Next Web and Reuters)",
+    "type": "media",
+    "url": "https://aienews.org/digest/2026-12-15/"
+  },
+  "t": "ai-governance",
+  "t2": "agentic-commerce"
+}

@@ -1,0 +1,22 @@
+{
+  "at": "2026-12-10",
+  "seen": "2026-12-16T04:16:00Z",
+  "kind": "announcement",
+  "lang": "de",
+  "title": "Lebensmittel Zeitung: Nestlé confirms cyberattack, employee and partner data taken",
+  "take": "Data of business partners taken at one of the largest suppliers is raw material for fake invoices and changed bank details aimed at retail buyers. Warn purchasing and accounts payable about messages in Nestlé's name and ask the supplier whether your contacts are affected; scope and figures sit behind the paywall and were not read.",
+  "points": [
+    "10 December 2026 (dpa-AFX in Lebensmittel Zeitung): Nestlé confirms a hacking attack in which unauthorised persons took company data, including data of employees and partners.",
+    "Nestlé warns of suspicious messages; 3 days earlier, on the Monday, it had spoken only of a 'cyber incident', according to the photo caption.",
+    "0 figures on records, systems or attackers are in the freely readable lead; LZ links 3 other recent retail cases next to it (dm and Rossmann, Deichmann, Hugendubel; not opened)."
+  ],
+  "read": "https://www.lebensmittelzeitung.net/tech-logistik/nachrichten/hackerattacke-nestl-bestaetigt-cyberangriff-mit-zugriff-auf-daten-194846",
+  "score": 62,
+  "via": "watch",
+  "src": {
+    "name": "Nestlé (reported by Lebensmittel Zeitung, paywalled, lead only)",
+    "type": "media",
+    "url": "https://www.lebensmittelzeitung.net/tech-logistik/nachrichten/hackerattacke-nestl-bestaetigt-cyberangriff-mit-zugriff-auf-daten-194846"
+  },
+  "t": "preemptive-defence"
+}

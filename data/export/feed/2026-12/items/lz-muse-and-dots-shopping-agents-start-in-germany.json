@@ -1,0 +1,23 @@
+{
+  "at": "2026-12-14",
+  "seen": "2026-12-16T04:16:00Z",
+  "kind": "announcement",
+  "lang": "de",
+  "title": "Lebensmittel Zeitung: Meta's Muse and OpenAI's Dots shopping agents start in Germany",
+  "take": "Agentic commerce is no longer a British or American topic: two mass-market agents now sit between German shoppers and the shop. Decide whether and on what terms outside agents may buy on your sites, and make range, prices and availability machine-readable. Only the lead was readable; the differences between the two products are behind the paywall.",
+  "points": [
+    "14 December 2026: Lebensmittel Zeitung reports that 2 companies, Meta and OpenAI, have brought their AI agents to Germany, both advertised as helping customers shop.",
+    "The 2 launches came within a few days of each other and aim at the mass market; OpenAI's Dots was first, Meta's Muse followed.",
+    "The lead speaks of decisive differences between the two but names none; 0 retailers, prices or user numbers are in the freely readable part."
+  ],
+  "read": "https://www.lebensmittelzeitung.net/tech-logistik/nachrichten/agentic-commerce-muse-und-dots-legen-in-deutschland-los-194851",
+  "score": 59,
+  "via": "watch",
+  "src": {
+    "name": "Lebensmittel Zeitung (paywalled, lead only)",
+    "type": "media",
+    "url": "https://www.lebensmittelzeitung.net/tech-logistik/nachrichten/agentic-commerce-muse-und-dots-legen-in-deutschland-los-194851"
+  },
+  "t": "agentic-commerce",
+  "dup": "lz-openai-dots-shopping-assistants-europe"
+}

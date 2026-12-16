@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-16",
+  "lang": "de",
+  "title": "Muse und Dots starten in Deutschland, und bei Nestlé fließen Partnerdaten ab",
+  "segments": [
+    {
+      "text": "Guten Morgen, es ist Mittwoch, der 16. Dezember. Heute geht es um die Frage, wer eigentlich zwischen Händler und Kunde steht. Die Shopping-Agenten von Meta und OpenAI sind in Deutschland gestartet. Bei Nestlé haben Angreifer auch Daten von Partnern mitgenommen. Und in Großbritannien bremst eine Behörde Meta bei WhatsApp.",
+      "kind": "intro"
+    },
+    {
+      "text": "Bisher war Agentic Commerce etwas, das in Großbritannien oder in den USA passiert. Seit dieser Woche steht es vor der eigenen Tür. Meta und OpenAI haben ihre KI-Agenten nach Deutschland gebracht, berichtet die Lebensmittel Zeitung.\n\nDie beiden Starts lagen nur wenige Tage auseinander, und beide zielen auf den Massenmarkt. OpenAI war mit Dots zuerst da, Meta folgt mit Muse. Beide versprechen, Kunden beim Einkaufen zu helfen. Laut dem Blatt gibt es entscheidende Unterschiede zwischen den beiden. Welche das sind, steht hinter der Paywall.\n\nWas heißt das für den Handel? Muse kauft in Großbritannien schon bei mehreren Lebensmittelhändlern ein, das hatte die Zeitung Ende November gemeldet. Und die Kunden sind so weit: Laut DHL hat fast jeder zweite Online-Shopper schon mit einem KI-Assistenten Produkte gesucht oder gekauft. Wer dort auftauchen will, braucht Sortiment, Preise und Verfügbarkeit in einer Form, die eine Maschine lesen kann.\n\nDie Entscheidung gehört auf den Tisch von E-Commerce und Plattform-Team gemeinsam: Dürfen fremde Agenten im eigenen Shop einkaufen, und zu welchen Bedingungen? Wer das nicht festlegt, überlässt die Antwort dem Agenten.",
+      "kind": "story",
+      "head": "Muse und Dots sind in Deutschland",
+      "t": "agentic-commerce",
+      "news": [
+        "lz-muse-and-dots-shopping-agents-start-in-germany",
+        "lz-openai-dots-shopping-assistants-europe",
+        "meta-muse-shopping-agent-uk-grocers",
+        "dhl-ecommerce-trends-2026-ai-price-search"
+      ]
+    },
+    {
+      "text": "Vom Kunden zum Lieferanten. Wenn bei einem der größten Hersteller Daten abfließen, landet das Problem schnell im eigenen Postfach. Nestlé hat einen Hackerangriff bestätigt, meldet die Lebensmittel Zeitung mit Verweis auf dpa.\n\nUnbefugte haben Unternehmensdaten mitgenommen, darunter Daten von Mitarbeitern und von Partnern. Zunächst hatte der Konzern nur von einem Cybervorfall gesprochen. Jetzt warnt Nestlé vor verdächtigen Nachrichten. Welche Partnerdaten es genau sind und wie viele, ist öffentlich nicht bekannt.\n\nFür den Handel ist das trotzdem konkret. Schon Namen und Kontakte reichen, um täuschend echte Mails zu bauen: eine geänderte Bankverbindung etwa oder eine angebliche Rechnung. Und es ist kein Einzelfall. Erst Ende November wurden Kundendaten von dm und Rossmann über einen Dienstleister kompromittiert.\n\nZwei Dinge für diese Woche. Einkauf und Kreditorenbuchhaltung sollten wissen, dass Nachrichten im Namen von Nestlé gerade doppelt geprüft werden. Und der CISO kann beim Hersteller nachfragen: Sind Daten unserer Ansprechpartner dabei?",
+      "kind": "story",
+      "head": "Nestlé: Angreifer nehmen Partnerdaten mit",
+      "say": "Vom Kunden zum Lieferanten. Wenn bei einem der größten Hersteller Daten abfließen, landet das Problem schnell im eigenen Postfach. Nestlé hat einen Hackerangriff bestätigt, meldet die Lebensmittel Zeitung mit Verweis auf die Nachrichtenagentur d p a.\n\nUnbefugte haben Unternehmensdaten mitgenommen, darunter Daten von Mitarbeitern und von Partnern. Zunächst hatte der Konzern nur von einem Cybervorfall gesprochen. Jetzt warnt Nestlé vor verdächtigen Nachrichten. Welche Partnerdaten es genau sind und wie viele, ist öffentlich nicht bekannt.\n\nFür den Handel ist das trotzdem konkret. Schon Namen und Kontakte reichen, um täuschend echte Mails zu bauen: eine geänderte Bankverbindung etwa oder eine angebliche Rechnung. Und es ist kein Einzelfall. Erst Ende November wurden Kundendaten von d m und Rossmann über einen Dienstleister kompromittiert.\n\nZwei Dinge für diese Woche. Einkauf und Kreditorenbuchhaltung sollten wissen, dass Nachrichten im Namen von Nestlé gerade doppelt geprüft werden. Und der CISO kann beim Hersteller nachfragen: Sind Daten unserer Ansprechpartner dabei?",
+      "t": "preemptive-defence",
+      "news": [
+        "lz-nestle-confirms-cyberattack-employee-partner-data",
+        "lz-dm-rossmann-data-leak-ratings-provider"
+      ]
+    },
+    {
+      "text": "Die britische Wettbewerbsbehörde CMA bremst Meta. Der Konzern muss fremde KI-Agenten vorerst weiter auf WhatsApp zulassen, zu den bisherigen Bedingungen. Das melden zwei KI-Newsletter mit Verweis auf Reuters und The Next Web. Die Behörde prüft seit dem 9. Dezember, ob Meta die eigenen KI-Dienste bevorzugt. Die Anordnung gilt nur vorläufig und nur in Großbritannien. Wer Kundenservice über WhatsApp mit einem fremden Agenten plant, sieht daran: Der Zugang zum Kanal ist nicht selbstverständlich.",
+      "kind": "short",
+      "head": "Kurz notiert",
+      "say": "Die britische Wettbewerbsbehörde C M A bremst Meta. Der Konzern muss fremde KI-Agenten vorerst weiter auf WhatsApp zulassen, zu den bisherigen Bedingungen. Das melden zwei KI-Newsletter mit Verweis auf Reuters und The Next Web. Die Behörde prüft seit dem 9. Dezember, ob Meta die eigenen KI-Dienste bevorzugt. Die Anordnung gilt nur vorläufig und nur in Großbritannien. Wer Kundenservice über WhatsApp mit einem fremden Agenten plant, sieht daran: Der Zugang zum Kanal ist nicht selbstverständlich.",
+      "news": [
+        "uk-cma-interim-order-meta-whatsapp-rival-ai-agents"
+      ]
+    },
+    {
+      "text": "Am 23. Dezember läuft für US-Behörden die Frist ab, die ausgenutzte Lücke in F5 AI Guardrails zu schließen. Wer das Produkt einsetzt, sollte vor den Feiertagen gepatcht haben. Und bei Muse und Dots lohnt der Blick auf die ersten Wochen: Welche Händler tauchen in den Empfehlungen auf, und welche nicht?",
+      "kind": "outlook",
+      "head": "Der Blick nach vorn",
+      "say": "Am 23. Dezember läuft für US-Behörden die Frist ab, die ausgenutzte Lücke in F fünf A I Guardrails zu schließen. Wer das Produkt einsetzt, sollte vor den Feiertagen gepatcht haben. Und bei Muse und Dots lohnt der Blick auf die ersten Wochen: Welche Händler tauchen in den Empfehlungen auf, und welche nicht?",
+      "t": "agentic-commerce"
+    },
+    {
+      "text": "Das war der Mittwoch im Radar. Ob Agent, Lieferant oder Messenger: Es lohnt sich zu wissen, wer zwischen Ihnen und Ihren Kunden steht. Kommen Sie gut durch den Tag.",
+      "kind": "outro"
+    }
+  ],
+  "at": "2026-12-16T04:16:00Z"
+}
